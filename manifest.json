@@ -12,6 +12,594 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.AppCanvas.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.AppCanvas.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.AppCanvas",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.AppCanvas.yml\" sourcestartlinenumber=\"1\">Provides an implementation of the BOOSE ICanvas interface.\nHandles all drawing operations, colour management, cursor movement,\nand bitmap creation. The drawing surface persists until explicitly cleared.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.AppLogger.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.AppLogger.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.AppLogger",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.AppLogger.yml\" sourcestartlinenumber=\"1\">Singleton logger used across the whole BOOSE app.\nDemonstrates the Singleton design pattern for the ASE assignment.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.AppVariableStorage.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.AppVariableStorage.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.AppVariableStorage",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.AppVariableStorage.yml\" sourcestartlinenumber=\"1\">Static helper storage for variables and arrays.\nUsed by parsing/legacy code that needs global checks like IntExists.\nYour interpreter uses VariableStore for actual runtime state.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.AsciiCanvasView.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.AsciiCanvasView.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.AsciiCanvasView",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.AsciiCanvasView.yml\" sourcestartlinenumber=\"1\">Text-based view of the canvas: stores a grid of characters.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Commands.AppBoolean.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Commands.AppBoolean.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Commands.AppBoolean",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Commands.AppCircle.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Commands.AppCircle.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Commands.AppCircle",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Commands.AppCircle.yml\" sourcestartlinenumber=\"1\">BOOSE command that draws a circle using the current cursor position as the center.\nThe radius can be given as a numeric literal or as an expression.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Commands.AppDrawTo.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Commands.AppDrawTo.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Commands.AppDrawTo",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Commands.AppDrawTo.yml\" sourcestartlinenumber=\"1\">Draws a line from current position to (x,y) where x,y can be expressions.\nExample: drawto 200,300 or drawto x,y</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Commands.AppInt.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Commands.AppInt.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Commands.AppInt",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Commands.AppInt.yml\" sourcestartlinenumber=\"1\">Declares or assigns an int variable.\nExamples:\nint radius = 50\nint width</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Commands.AppMoveTo.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Commands.AppMoveTo.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Commands.AppMoveTo",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Commands.AppMoveTo.yml\" sourcestartlinenumber=\"1\">BOOSE command that moves the drawing cursor to a new position without drawing.\nThe X and Y coordinates can be numeric literals or expressions.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Commands.AppPenColour.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Commands.AppPenColour.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Commands.AppPenColour",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Commands.AppPenColour.yml\" sourcestartlinenumber=\"1\">Sets the pen colour using r,g,b expressions.\nExample: pencolour 255,0,0 or pencolour red,green,blue</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Commands.AppReal.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Commands.AppReal.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Commands.AppReal",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Commands.AppReal.yml\" sourcestartlinenumber=\"1\">Declares or assigns a real (double) variable.\nExamples:\nreal length = 15.5\nreal width\nreal area = length * width</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Commands.AppRect.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Commands.AppRect.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Commands.AppRect",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Commands.AppRect.yml\" sourcestartlinenumber=\"1\">Draws a rectangle with width and height expressions.\nExample: rect 100,200 or rect width,height</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Commands.AppWrite.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Commands.AppWrite.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Commands.AppWrite",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Commands.AppWrite.yml\" sourcestartlinenumber=\"1\">Writes text or expression result to the canvas as text.\nExamples:\nwrite length * width\nwrite circ\nwrite &quot;£&quot; + price</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Commands.Apparray.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Commands.Apparray.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Commands.Apparray",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Commands.Apparray.yml\" sourcestartlinenumber=\"1\">Declares an array of ints or reals.\nExamples:\narray int nums 10\narray real prices 10,5</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Commands.Appelse.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Commands.Appelse.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Commands.Appelse",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Commands.Appelse.yml\" sourcestartlinenumber=\"1\">ELSE command for BOOSE.\nControl flow:</p>\n<ul sourcefile=\"api/BOOSEapp.Commands.Appelse.yml\" sourcestartlinenumber=\"3\">\n<li sourcefile=\"api/BOOSEapp.Commands.Appelse.yml\" sourcestartlinenumber=\"3\">If IF condition is false, MyIfCommand jumps PC to the index\nof this ELSE, so the first line inside the else block executes.</li>\n<li sourcefile=\"api/BOOSEapp.Commands.Appelse.yml\" sourcestartlinenumber=\"5\">If IF condition is true, execution reaches this ELSE naturally\nafter finishing the if-block; in that case we must skip the else\nblock by jumping to EndIndex (the matching END).\nEndIndex is set in MyParser.ResolveNesting.</li>\n</ul>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Commands.Append.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Commands.Append.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Commands.Append",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Commands.Append.yml\" sourcestartlinenumber=\"1\">Represents the generic END command used to close while/for loops, if/else blocks, and methods.\nIts behaviour depends on flags set by the parser during nesting resolution.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Commands.Appfor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Commands.Appfor.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Commands.Appfor",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Commands.Appfor.yml\" sourcestartlinenumber=\"1\">Implements the BOOSE FOR loop command, supporting ranges and optional step values.\nExample: for count = 1 to 10 step 2.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Commands.Appif.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Commands.Appif.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Commands.Appif",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Commands.Apppeek.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Commands.Apppeek.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Commands.Apppeek",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Commands.Apppeek.yml\" sourcestartlinenumber=\"1\">Copies an element from an array into a scalar variable.\nSyntax:\npeek x = nums 5\npeek y = prices 5,2</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Commands.Apppoke.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Commands.Apppoke.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Commands.Apppoke",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Commands.Apppoke.yml\" sourcestartlinenumber=\"1\">Stores a value into an array element.\nSyntax:\npoke nums 5 = 99\npoke prices 5,2 = 99.99</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Commands.Appwhile.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Commands.Appwhile.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Commands.Appwhile",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Commands.Appwhile.yml\" sourcestartlinenumber=\"1\">While command: if condition is false, skip to EndIndex (after matching end while).\nIf condition is true, fall through and execute loop body.\nEndIndex is set by the parser when it matches while/endwhile pairs.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Commands.MyFillCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Commands.MyFillCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Commands.MyFillCommand",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Commands.MyFillCommand.yml\" sourcestartlinenumber=\"1\">Toggles the fill mode used when drawing shapes by selecting the appropriate drawing strategy.\nAccepts modes such as &quot;on&quot;, &quot;off&quot;, &quot;true&quot;, &quot;false&quot;, &quot;1&quot;, and &quot;0&quot;.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Commands.MyIntAssignCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Commands.MyIntAssignCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Commands.MyIntAssignCommand",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Commands.MyIntAssignCommand.yml\" sourcestartlinenumber=\"1\">Handles integer assignments like: width = 2 * radius\n(used by MyParser for non-declaration lines)</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Commands.MyRealAssignCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Commands.MyRealAssignCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Commands.MyRealAssignCommand",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Commands.MyRealAssignCommand.yml\" sourcestartlinenumber=\"1\">Handles real assignments like: length = length * width\n(used by MyParser for non-declaration lines)</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Commands.MyTriangleCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Commands.MyTriangleCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Commands.MyTriangleCommand",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Commands.MyTriangleCommand.yml\" sourcestartlinenumber=\"1\">Custom TRI command that draws a triangle defined by three coordinate points.\nAccepts six numeric values or expressions: x1 y1 x2 y2 x3 y3.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Commands.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Commands.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Commands",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.FileTypeChoice.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.FileTypeChoice.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.FileTypeChoice",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.FileTypeChoice.yml\" sourcestartlinenumber=\"1\">Specifies which type of file the user wants to work with.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.FileTypeDialog.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.FileTypeDialog.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.FileTypeDialog",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.FileTypeDialog.yml\" sourcestartlinenumber=\"1\">Represents a custom dialog allowing the user to choose\nwhether to save/load BOOSE code or image files.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.FilledDrawStrategy.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.FilledDrawStrategy.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.FilledDrawStrategy",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.FilledDrawStrategy.yml\" sourcestartlinenumber=\"1\">Draws shapes filled (Strategy implementation).</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Form1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Form1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Form1",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Form1.yml\" sourcestartlinenumber=\"1\">Main Windows Forms UI for the BOOSE interpreter application.\nHosts the code editor, canvas, debug output, and menu commands.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.IDrawStrategy.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.IDrawStrategy.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.IDrawStrategy",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.IDrawStrategy.yml\" sourcestartlinenumber=\"1\">GoF Strategy pattern: defines how shapes are drawn.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Interpreter.AppCommandFactory.UnknownCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Interpreter.AppCommandFactory.UnknownCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Interpreter.AppCommandFactory.UnknownCommand",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Interpreter.AppCommandFactory.UnknownCommand.yml\" sourcestartlinenumber=\"1\">Fallback command used when a script references an unknown or unsupported command name.\nLogs a meaningful error message instead of throwing an exception.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Interpreter.AppCommandFactory.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Interpreter.AppCommandFactory.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Interpreter.AppCommandFactory",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Interpreter.AppCommandFactory.yml\" sourcestartlinenumber=\"1\">Factory responsible for creating concrete BOOSE command objects from parsed command names and parameters.\nEncapsulates the mapping between script keywords and <xref href=\"BOOSEapp.Interpreter.ICommand\" data-throw-if-not-resolved=\"false\"></xref> implementations.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Interpreter.AppParser.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Interpreter.AppParser.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Interpreter.AppParser",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Interpreter.AppParser.yml\" sourcestartlinenumber=\"1\">Simple line-based parser that converts BOOSE script lines\ninto ICommand instances using MyCommandFactory.\nHandles:</p>\n<ul sourcefile=\"api/BOOSEapp.Interpreter.AppParser.yml\" sourcestartlinenumber=\"4\">\n<li sourcefile=\"api/BOOSEapp.Interpreter.AppParser.yml\" sourcestartlinenumber=\"4\">Declarations: int/real/boolean/array</li>\n<li sourcefile=\"api/BOOSEapp.Interpreter.AppParser.yml\" sourcestartlinenumber=\"5\">Assignments:  width = 2*radius, length = length * width</li>\n<li sourcefile=\"api/BOOSEapp.Interpreter.AppParser.yml\" sourcestartlinenumber=\"6\">Drawing: moveto/drawto/circle/rect/pencolour/write</li>\n<li sourcefile=\"api/BOOSEapp.Interpreter.AppParser.yml\" sourcestartlinenumber=\"7\">Arrays: array/peek/poke</li>\n<li sourcefile=\"api/BOOSEapp.Interpreter.AppParser.yml\" sourcestartlinenumber=\"8\">Control flow: if/else/while/for/end</li>\n<li sourcefile=\"api/BOOSEapp.Interpreter.AppParser.yml\" sourcestartlinenumber=\"9\">Methods: method/call</li>\n</ul>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Interpreter.ExecutionContext.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Interpreter.ExecutionContext.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Interpreter.ExecutionContext",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Interpreter.ExecutionContext.yml\" sourcestartlinenumber=\"1\">Represents the complete runtime state of a BOOSE program during execution.\nHolds variables, the canvas, the list of commands, and control-flow information.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Interpreter.ExpressionEvaluator.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Interpreter.ExpressionEvaluator.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Interpreter.ExpressionEvaluator",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Interpreter.ExpressionEvaluator.yml\" sourcestartlinenumber=\"1\">Provides helper methods for evaluating numeric and boolean expressions in BOOSE scripts.\nPerforms simple variable substitution and delegates arithmetic to DataTable.Compute.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Interpreter.ICommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Interpreter.ICommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Interpreter.ICommand",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Interpreter.ICommand.yml\" sourcestartlinenumber=\"1\">Represents a single executable BOOSE command in the interpreter.\nImplementations encapsulate the logic to perform one operation against an <xref href=\"BOOSEapp.Interpreter.ExecutionContext\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Interpreter.IVariableStore.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Interpreter.IVariableStore.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Interpreter.IVariableStore",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Interpreter.IVariableStore.yml\" sourcestartlinenumber=\"1\">Defines the contract for a variable store used by the BOOSE interpreter.\nSupports scalar ints, reals, bools and multidimensional arrays.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Interpreter.VariableStore.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Interpreter.VariableStore.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Interpreter.VariableStore",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Interpreter.VariableStore.yml\" sourcestartlinenumber=\"1\">Instance-based variable store used by ExecutionContext (implements IVariableStore).\nEach ExecutionContext gets its own VariableStore.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Interpreter.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Interpreter.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Interpreter",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.OutlineDrawStrategy.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.OutlineDrawStrategy.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.OutlineDrawStrategy",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.OutlineDrawStrategy.yml\" sourcestartlinenumber=\"1\">Draws shapes as outlines (Strategy implementation).</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/BOOSEappTests.AppBooleanTests.yml",
       "output": {
         ".html": {

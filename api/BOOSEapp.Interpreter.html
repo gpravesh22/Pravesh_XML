@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Namespace BOOSEapp.Interpreter | Pravesh Part 1 &amp; Part 2 xml </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Namespace BOOSEapp.Interpreter | Pravesh Part 1 &amp; Part 2 xml ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="Pravesh Part 1 &amp; Part 2 xml">
+            Pravesh Part 1 &amp; Part 2 xml
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="BOOSEapp.Interpreter">
+
+  <h1 id="BOOSEapp_Interpreter" data-uid="BOOSEapp.Interpreter" class="text-break">Namespace BOOSEapp.Interpreter</h1>
+  <div class="markdown level0 summary"></div>
+  <div class="markdown level0 conceptual"></div>
+  <div class="markdown level0 remarks"></div>
+
+    <h3 id="classes">
+Classes
+</h3>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BOOSEapp.Interpreter.AppCommandFactory.html">AppCommandFactory</a></dt>
+      <dd><p>Factory responsible for creating concrete BOOSE command objects from parsed command names and parameters.
+Encapsulates the mapping between script keywords and <a class="xref" href="BOOSEapp.Interpreter.ICommand.html">ICommand</a> implementations.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BOOSEapp.Interpreter.AppCommandFactory.UnknownCommand.html">AppCommandFactory.UnknownCommand</a></dt>
+      <dd><p>Fallback command used when a script references an unknown or unsupported command name.
+Logs a meaningful error message instead of throwing an exception.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BOOSEapp.Interpreter.AppParser.html">AppParser</a></dt>
+      <dd><p>Simple line-based parser that converts BOOSE script lines
+into ICommand instances using MyCommandFactory.
+Handles:</p>
+<ul>
+<li>Declarations: int/real/boolean/array</li>
+<li>Assignments:  width = 2*radius, length = length * width</li>
+<li>Drawing: moveto/drawto/circle/rect/pencolour/write</li>
+<li>Arrays: array/peek/poke</li>
+<li>Control flow: if/else/while/for/end</li>
+<li>Methods: method/call</li>
+</ul>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BOOSEapp.Interpreter.ExecutionContext.html">ExecutionContext</a></dt>
+      <dd><p>Represents the complete runtime state of a BOOSE program during execution.
+Holds variables, the canvas, the list of commands, and control-flow information.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BOOSEapp.Interpreter.ExpressionEvaluator.html">ExpressionEvaluator</a></dt>
+      <dd><p>Provides helper methods for evaluating numeric and boolean expressions in BOOSE scripts.
+Performs simple variable substitution and delegates arithmetic to DataTable.Compute.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BOOSEapp.Interpreter.VariableStore.html">VariableStore</a></dt>
+      <dd><p>Instance-based variable store used by ExecutionContext (implements IVariableStore).
+Each ExecutionContext gets its own VariableStore.</p>
+</dd>
+    </dl>
+    <h3 id="interfaces">
+Interfaces
+</h3>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BOOSEapp.Interpreter.ICommand.html">ICommand</a></dt>
+      <dd><p>Represents a single executable BOOSE command in the interpreter.
+Implementations encapsulate the logic to perform one operation against an <a class="xref" href="BOOSEapp.Interpreter.ExecutionContext.html">ExecutionContext</a>.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BOOSEapp.Interpreter.IVariableStore.html">IVariableStore</a></dt>
+      <dd><p>Defines the contract for a variable store used by the BOOSE interpreter.
+Supports scalar ints, reals, bools and multidimensional arrays.</p>
+</dd>
+    </dl>
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,6 +1,2818 @@
 ### YamlMime:XRefMap
 sorted: true
 references:
+- uid: BOOSEapp
+  name: BOOSEapp
+  href: api/BOOSEapp.html
+  commentId: N:BOOSEapp
+  fullName: BOOSEapp
+  nameWithType: BOOSEapp
+- uid: BOOSEapp.AppCanvas
+  name: AppCanvas
+  href: api/BOOSEapp.AppCanvas.html
+  commentId: T:BOOSEapp.AppCanvas
+  fullName: BOOSEapp.AppCanvas
+  nameWithType: AppCanvas
+- uid: BOOSEapp.AppCanvas.#ctor(System.Int32,System.Int32,System.Drawing.Color)
+  name: AppCanvas(int, int, Color)
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas__ctor_System_Int32_System_Int32_System_Drawing_Color_
+  commentId: M:BOOSEapp.AppCanvas.#ctor(System.Int32,System.Int32,System.Drawing.Color)
+  name.vb: New(Integer, Integer, Color)
+  fullName: BOOSEapp.AppCanvas.AppCanvas(int, int, System.Drawing.Color)
+  fullName.vb: BOOSEapp.AppCanvas.New(Integer, Integer, System.Drawing.Color)
+  nameWithType: AppCanvas.AppCanvas(int, int, Color)
+  nameWithType.vb: AppCanvas.New(Integer, Integer, Color)
+- uid: BOOSEapp.AppCanvas.#ctor*
+  name: AppCanvas
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas__ctor_
+  commentId: Overload:BOOSEapp.AppCanvas.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BOOSEapp.AppCanvas.AppCanvas
+  fullName.vb: BOOSEapp.AppCanvas.New
+  nameWithType: AppCanvas.AppCanvas
+  nameWithType.vb: AppCanvas.New
+- uid: BOOSEapp.AppCanvas.AsciiView
+  name: AsciiView
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_AsciiView
+  commentId: P:BOOSEapp.AppCanvas.AsciiView
+  fullName: BOOSEapp.AppCanvas.AsciiView
+  nameWithType: AppCanvas.AsciiView
+- uid: BOOSEapp.AppCanvas.AsciiView*
+  name: AsciiView
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_AsciiView_
+  commentId: Overload:BOOSEapp.AppCanvas.AsciiView
+  isSpec: "True"
+  fullName: BOOSEapp.AppCanvas.AsciiView
+  nameWithType: AppCanvas.AsciiView
+- uid: BOOSEapp.AppCanvas.Circle(System.Int32,System.Boolean)
+  name: Circle(int, bool)
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_Circle_System_Int32_System_Boolean_
+  commentId: M:BOOSEapp.AppCanvas.Circle(System.Int32,System.Boolean)
+  name.vb: Circle(Integer, Boolean)
+  fullName: BOOSEapp.AppCanvas.Circle(int, bool)
+  fullName.vb: BOOSEapp.AppCanvas.Circle(Integer, Boolean)
+  nameWithType: AppCanvas.Circle(int, bool)
+  nameWithType.vb: AppCanvas.Circle(Integer, Boolean)
+- uid: BOOSEapp.AppCanvas.Circle*
+  name: Circle
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_Circle_
+  commentId: Overload:BOOSEapp.AppCanvas.Circle
+  isSpec: "True"
+  fullName: BOOSEapp.AppCanvas.Circle
+  nameWithType: AppCanvas.Circle
+- uid: BOOSEapp.AppCanvas.Clear
+  name: Clear()
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_Clear
+  commentId: M:BOOSEapp.AppCanvas.Clear
+  fullName: BOOSEapp.AppCanvas.Clear()
+  nameWithType: AppCanvas.Clear()
+- uid: BOOSEapp.AppCanvas.Clear*
+  name: Clear
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_Clear_
+  commentId: Overload:BOOSEapp.AppCanvas.Clear
+  isSpec: "True"
+  fullName: BOOSEapp.AppCanvas.Clear
+  nameWithType: AppCanvas.Clear
+- uid: BOOSEapp.AppCanvas.Dispose
+  name: Dispose()
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_Dispose
+  commentId: M:BOOSEapp.AppCanvas.Dispose
+  fullName: BOOSEapp.AppCanvas.Dispose()
+  nameWithType: AppCanvas.Dispose()
+- uid: BOOSEapp.AppCanvas.Dispose*
+  name: Dispose
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_Dispose_
+  commentId: Overload:BOOSEapp.AppCanvas.Dispose
+  isSpec: "True"
+  fullName: BOOSEapp.AppCanvas.Dispose
+  nameWithType: AppCanvas.Dispose
+- uid: BOOSEapp.AppCanvas.DrawStrategy
+  name: DrawStrategy
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_DrawStrategy
+  commentId: P:BOOSEapp.AppCanvas.DrawStrategy
+  fullName: BOOSEapp.AppCanvas.DrawStrategy
+  nameWithType: AppCanvas.DrawStrategy
+- uid: BOOSEapp.AppCanvas.DrawStrategy*
+  name: DrawStrategy
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_DrawStrategy_
+  commentId: Overload:BOOSEapp.AppCanvas.DrawStrategy
+  isSpec: "True"
+  fullName: BOOSEapp.AppCanvas.DrawStrategy
+  nameWithType: AppCanvas.DrawStrategy
+- uid: BOOSEapp.AppCanvas.DrawTo(System.Int32,System.Int32)
+  name: DrawTo(int, int)
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_DrawTo_System_Int32_System_Int32_
+  commentId: M:BOOSEapp.AppCanvas.DrawTo(System.Int32,System.Int32)
+  name.vb: DrawTo(Integer, Integer)
+  fullName: BOOSEapp.AppCanvas.DrawTo(int, int)
+  fullName.vb: BOOSEapp.AppCanvas.DrawTo(Integer, Integer)
+  nameWithType: AppCanvas.DrawTo(int, int)
+  nameWithType.vb: AppCanvas.DrawTo(Integer, Integer)
+- uid: BOOSEapp.AppCanvas.DrawTo*
+  name: DrawTo
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_DrawTo_
+  commentId: Overload:BOOSEapp.AppCanvas.DrawTo
+  isSpec: "True"
+  fullName: BOOSEapp.AppCanvas.DrawTo
+  nameWithType: AppCanvas.DrawTo
+- uid: BOOSEapp.AppCanvas.FillShapes
+  name: FillShapes
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_FillShapes
+  commentId: P:BOOSEapp.AppCanvas.FillShapes
+  fullName: BOOSEapp.AppCanvas.FillShapes
+  nameWithType: AppCanvas.FillShapes
+- uid: BOOSEapp.AppCanvas.FillShapes*
+  name: FillShapes
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_FillShapes_
+  commentId: Overload:BOOSEapp.AppCanvas.FillShapes
+  isSpec: "True"
+  fullName: BOOSEapp.AppCanvas.FillShapes
+  nameWithType: AppCanvas.FillShapes
+- uid: BOOSEapp.AppCanvas.ForceClear
+  name: ForceClear()
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_ForceClear
+  commentId: M:BOOSEapp.AppCanvas.ForceClear
+  fullName: BOOSEapp.AppCanvas.ForceClear()
+  nameWithType: AppCanvas.ForceClear()
+- uid: BOOSEapp.AppCanvas.ForceClear*
+  name: ForceClear
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_ForceClear_
+  commentId: Overload:BOOSEapp.AppCanvas.ForceClear
+  isSpec: "True"
+  fullName: BOOSEapp.AppCanvas.ForceClear
+  nameWithType: AppCanvas.ForceClear
+- uid: BOOSEapp.AppCanvas.MoveTo(System.Int32,System.Int32)
+  name: MoveTo(int, int)
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_MoveTo_System_Int32_System_Int32_
+  commentId: M:BOOSEapp.AppCanvas.MoveTo(System.Int32,System.Int32)
+  name.vb: MoveTo(Integer, Integer)
+  fullName: BOOSEapp.AppCanvas.MoveTo(int, int)
+  fullName.vb: BOOSEapp.AppCanvas.MoveTo(Integer, Integer)
+  nameWithType: AppCanvas.MoveTo(int, int)
+  nameWithType.vb: AppCanvas.MoveTo(Integer, Integer)
+- uid: BOOSEapp.AppCanvas.MoveTo*
+  name: MoveTo
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_MoveTo_
+  commentId: Overload:BOOSEapp.AppCanvas.MoveTo
+  isSpec: "True"
+  fullName: BOOSEapp.AppCanvas.MoveTo
+  nameWithType: AppCanvas.MoveTo
+- uid: BOOSEapp.AppCanvas.PenColour
+  name: PenColour
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_PenColour
+  commentId: P:BOOSEapp.AppCanvas.PenColour
+  fullName: BOOSEapp.AppCanvas.PenColour
+  nameWithType: AppCanvas.PenColour
+- uid: BOOSEapp.AppCanvas.PenColour*
+  name: PenColour
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_PenColour_
+  commentId: Overload:BOOSEapp.AppCanvas.PenColour
+  isSpec: "True"
+  fullName: BOOSEapp.AppCanvas.PenColour
+  nameWithType: AppCanvas.PenColour
+- uid: BOOSEapp.AppCanvas.Rect(System.Int32,System.Int32,System.Boolean)
+  name: Rect(int, int, bool)
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_Rect_System_Int32_System_Int32_System_Boolean_
+  commentId: M:BOOSEapp.AppCanvas.Rect(System.Int32,System.Int32,System.Boolean)
+  name.vb: Rect(Integer, Integer, Boolean)
+  fullName: BOOSEapp.AppCanvas.Rect(int, int, bool)
+  fullName.vb: BOOSEapp.AppCanvas.Rect(Integer, Integer, Boolean)
+  nameWithType: AppCanvas.Rect(int, int, bool)
+  nameWithType.vb: AppCanvas.Rect(Integer, Integer, Boolean)
+- uid: BOOSEapp.AppCanvas.Rect*
+  name: Rect
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_Rect_
+  commentId: Overload:BOOSEapp.AppCanvas.Rect
+  isSpec: "True"
+  fullName: BOOSEapp.AppCanvas.Rect
+  nameWithType: AppCanvas.Rect
+- uid: BOOSEapp.AppCanvas.Reset
+  name: Reset()
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_Reset
+  commentId: M:BOOSEapp.AppCanvas.Reset
+  fullName: BOOSEapp.AppCanvas.Reset()
+  nameWithType: AppCanvas.Reset()
+- uid: BOOSEapp.AppCanvas.Reset*
+  name: Reset
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_Reset_
+  commentId: Overload:BOOSEapp.AppCanvas.Reset
+  isSpec: "True"
+  fullName: BOOSEapp.AppCanvas.Reset
+  nameWithType: AppCanvas.Reset
+- uid: BOOSEapp.AppCanvas.Set(System.Int32,System.Int32)
+  name: Set(int, int)
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_Set_System_Int32_System_Int32_
+  commentId: M:BOOSEapp.AppCanvas.Set(System.Int32,System.Int32)
+  name.vb: Set(Integer, Integer)
+  fullName: BOOSEapp.AppCanvas.Set(int, int)
+  fullName.vb: BOOSEapp.AppCanvas.Set(Integer, Integer)
+  nameWithType: AppCanvas.Set(int, int)
+  nameWithType.vb: AppCanvas.Set(Integer, Integer)
+- uid: BOOSEapp.AppCanvas.Set*
+  name: Set
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_Set_
+  commentId: Overload:BOOSEapp.AppCanvas.Set
+  isSpec: "True"
+  fullName: BOOSEapp.AppCanvas.Set
+  nameWithType: AppCanvas.Set
+- uid: BOOSEapp.AppCanvas.SetColour(System.Int32,System.Int32,System.Int32)
+  name: SetColour(int, int, int)
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_SetColour_System_Int32_System_Int32_System_Int32_
+  commentId: M:BOOSEapp.AppCanvas.SetColour(System.Int32,System.Int32,System.Int32)
+  name.vb: SetColour(Integer, Integer, Integer)
+  fullName: BOOSEapp.AppCanvas.SetColour(int, int, int)
+  fullName.vb: BOOSEapp.AppCanvas.SetColour(Integer, Integer, Integer)
+  nameWithType: AppCanvas.SetColour(int, int, int)
+  nameWithType.vb: AppCanvas.SetColour(Integer, Integer, Integer)
+- uid: BOOSEapp.AppCanvas.SetColour*
+  name: SetColour
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_SetColour_
+  commentId: Overload:BOOSEapp.AppCanvas.SetColour
+  isSpec: "True"
+  fullName: BOOSEapp.AppCanvas.SetColour
+  nameWithType: AppCanvas.SetColour
+- uid: BOOSEapp.AppCanvas.Tri(System.Int32,System.Int32)
+  name: Tri(int, int)
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_Tri_System_Int32_System_Int32_
+  commentId: M:BOOSEapp.AppCanvas.Tri(System.Int32,System.Int32)
+  name.vb: Tri(Integer, Integer)
+  fullName: BOOSEapp.AppCanvas.Tri(int, int)
+  fullName.vb: BOOSEapp.AppCanvas.Tri(Integer, Integer)
+  nameWithType: AppCanvas.Tri(int, int)
+  nameWithType.vb: AppCanvas.Tri(Integer, Integer)
+- uid: BOOSEapp.AppCanvas.Tri*
+  name: Tri
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_Tri_
+  commentId: Overload:BOOSEapp.AppCanvas.Tri
+  isSpec: "True"
+  fullName: BOOSEapp.AppCanvas.Tri
+  nameWithType: AppCanvas.Tri
+- uid: BOOSEapp.AppCanvas.WriteText(System.String)
+  name: WriteText(string)
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_WriteText_System_String_
+  commentId: M:BOOSEapp.AppCanvas.WriteText(System.String)
+  name.vb: WriteText(String)
+  fullName: BOOSEapp.AppCanvas.WriteText(string)
+  fullName.vb: BOOSEapp.AppCanvas.WriteText(String)
+  nameWithType: AppCanvas.WriteText(string)
+  nameWithType.vb: AppCanvas.WriteText(String)
+- uid: BOOSEapp.AppCanvas.WriteText*
+  name: WriteText
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_WriteText_
+  commentId: Overload:BOOSEapp.AppCanvas.WriteText
+  isSpec: "True"
+  fullName: BOOSEapp.AppCanvas.WriteText
+  nameWithType: AppCanvas.WriteText
+- uid: BOOSEapp.AppCanvas.Xpos
+  name: Xpos
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_Xpos
+  commentId: P:BOOSEapp.AppCanvas.Xpos
+  fullName: BOOSEapp.AppCanvas.Xpos
+  nameWithType: AppCanvas.Xpos
+- uid: BOOSEapp.AppCanvas.Xpos*
+  name: Xpos
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_Xpos_
+  commentId: Overload:BOOSEapp.AppCanvas.Xpos
+  isSpec: "True"
+  fullName: BOOSEapp.AppCanvas.Xpos
+  nameWithType: AppCanvas.Xpos
+- uid: BOOSEapp.AppCanvas.Ypos
+  name: Ypos
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_Ypos
+  commentId: P:BOOSEapp.AppCanvas.Ypos
+  fullName: BOOSEapp.AppCanvas.Ypos
+  nameWithType: AppCanvas.Ypos
+- uid: BOOSEapp.AppCanvas.Ypos*
+  name: Ypos
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_Ypos_
+  commentId: Overload:BOOSEapp.AppCanvas.Ypos
+  isSpec: "True"
+  fullName: BOOSEapp.AppCanvas.Ypos
+  nameWithType: AppCanvas.Ypos
+- uid: BOOSEapp.AppCanvas.getBitmap
+  name: getBitmap()
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_getBitmap
+  commentId: M:BOOSEapp.AppCanvas.getBitmap
+  fullName: BOOSEapp.AppCanvas.getBitmap()
+  nameWithType: AppCanvas.getBitmap()
+- uid: BOOSEapp.AppCanvas.getBitmap*
+  name: getBitmap
+  href: api/BOOSEapp.AppCanvas.html#BOOSEapp_AppCanvas_getBitmap_
+  commentId: Overload:BOOSEapp.AppCanvas.getBitmap
+  isSpec: "True"
+  fullName: BOOSEapp.AppCanvas.getBitmap
+  nameWithType: AppCanvas.getBitmap
+- uid: BOOSEapp.AppLogger
+  name: AppLogger
+  href: api/BOOSEapp.AppLogger.html
+  commentId: T:BOOSEapp.AppLogger
+  fullName: BOOSEapp.AppLogger
+  nameWithType: AppLogger
+- uid: BOOSEapp.AppLogger.Instance
+  name: Instance
+  href: api/BOOSEapp.AppLogger.html#BOOSEapp_AppLogger_Instance
+  commentId: P:BOOSEapp.AppLogger.Instance
+  fullName: BOOSEapp.AppLogger.Instance
+  nameWithType: AppLogger.Instance
+- uid: BOOSEapp.AppLogger.Instance*
+  name: Instance
+  href: api/BOOSEapp.AppLogger.html#BOOSEapp_AppLogger_Instance_
+  commentId: Overload:BOOSEapp.AppLogger.Instance
+  isSpec: "True"
+  fullName: BOOSEapp.AppLogger.Instance
+  nameWithType: AppLogger.Instance
+- uid: BOOSEapp.AppLogger.Log(System.String)
+  name: Log(string)
+  href: api/BOOSEapp.AppLogger.html#BOOSEapp_AppLogger_Log_System_String_
+  commentId: M:BOOSEapp.AppLogger.Log(System.String)
+  name.vb: Log(String)
+  fullName: BOOSEapp.AppLogger.Log(string)
+  fullName.vb: BOOSEapp.AppLogger.Log(String)
+  nameWithType: AppLogger.Log(string)
+  nameWithType.vb: AppLogger.Log(String)
+- uid: BOOSEapp.AppLogger.Log*
+  name: Log
+  href: api/BOOSEapp.AppLogger.html#BOOSEapp_AppLogger_Log_
+  commentId: Overload:BOOSEapp.AppLogger.Log
+  isSpec: "True"
+  fullName: BOOSEapp.AppLogger.Log
+  nameWithType: AppLogger.Log
+- uid: BOOSEapp.AppLogger.LogError(System.String)
+  name: LogError(string)
+  href: api/BOOSEapp.AppLogger.html#BOOSEapp_AppLogger_LogError_System_String_
+  commentId: M:BOOSEapp.AppLogger.LogError(System.String)
+  name.vb: LogError(String)
+  fullName: BOOSEapp.AppLogger.LogError(string)
+  fullName.vb: BOOSEapp.AppLogger.LogError(String)
+  nameWithType: AppLogger.LogError(string)
+  nameWithType.vb: AppLogger.LogError(String)
+- uid: BOOSEapp.AppLogger.LogError*
+  name: LogError
+  href: api/BOOSEapp.AppLogger.html#BOOSEapp_AppLogger_LogError_
+  commentId: Overload:BOOSEapp.AppLogger.LogError
+  isSpec: "True"
+  fullName: BOOSEapp.AppLogger.LogError
+  nameWithType: AppLogger.LogError
+- uid: BOOSEapp.AppVariableStorage
+  name: AppVariableStorage
+  href: api/BOOSEapp.AppVariableStorage.html
+  commentId: T:BOOSEapp.AppVariableStorage
+  fullName: BOOSEapp.AppVariableStorage
+  nameWithType: AppVariableStorage
+- uid: BOOSEapp.AppVariableStorage.ArrayExists(System.String)
+  name: ArrayExists(string)
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_ArrayExists_System_String_
+  commentId: M:BOOSEapp.AppVariableStorage.ArrayExists(System.String)
+  name.vb: ArrayExists(String)
+  fullName: BOOSEapp.AppVariableStorage.ArrayExists(string)
+  fullName.vb: BOOSEapp.AppVariableStorage.ArrayExists(String)
+  nameWithType: AppVariableStorage.ArrayExists(string)
+  nameWithType.vb: AppVariableStorage.ArrayExists(String)
+- uid: BOOSEapp.AppVariableStorage.ArrayExists*
+  name: ArrayExists
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_ArrayExists_
+  commentId: Overload:BOOSEapp.AppVariableStorage.ArrayExists
+  isSpec: "True"
+  fullName: BOOSEapp.AppVariableStorage.ArrayExists
+  nameWithType: AppVariableStorage.ArrayExists
+- uid: BOOSEapp.AppVariableStorage.BoolExists(System.String)
+  name: BoolExists(string)
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_BoolExists_System_String_
+  commentId: M:BOOSEapp.AppVariableStorage.BoolExists(System.String)
+  name.vb: BoolExists(String)
+  fullName: BOOSEapp.AppVariableStorage.BoolExists(string)
+  fullName.vb: BOOSEapp.AppVariableStorage.BoolExists(String)
+  nameWithType: AppVariableStorage.BoolExists(string)
+  nameWithType.vb: AppVariableStorage.BoolExists(String)
+- uid: BOOSEapp.AppVariableStorage.BoolExists*
+  name: BoolExists
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_BoolExists_
+  commentId: Overload:BOOSEapp.AppVariableStorage.BoolExists
+  isSpec: "True"
+  fullName: BOOSEapp.AppVariableStorage.BoolExists
+  nameWithType: AppVariableStorage.BoolExists
+- uid: BOOSEapp.AppVariableStorage.Clear
+  name: Clear()
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_Clear
+  commentId: M:BOOSEapp.AppVariableStorage.Clear
+  fullName: BOOSEapp.AppVariableStorage.Clear()
+  nameWithType: AppVariableStorage.Clear()
+- uid: BOOSEapp.AppVariableStorage.Clear*
+  name: Clear
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_Clear_
+  commentId: Overload:BOOSEapp.AppVariableStorage.Clear
+  isSpec: "True"
+  fullName: BOOSEapp.AppVariableStorage.Clear
+  nameWithType: AppVariableStorage.Clear
+- uid: BOOSEapp.AppVariableStorage.CreateIntArray(System.String,System.Int32,System.Int32)
+  name: CreateIntArray(string, int, int)
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_CreateIntArray_System_String_System_Int32_System_Int32_
+  commentId: M:BOOSEapp.AppVariableStorage.CreateIntArray(System.String,System.Int32,System.Int32)
+  name.vb: CreateIntArray(String, Integer, Integer)
+  fullName: BOOSEapp.AppVariableStorage.CreateIntArray(string, int, int)
+  fullName.vb: BOOSEapp.AppVariableStorage.CreateIntArray(String, Integer, Integer)
+  nameWithType: AppVariableStorage.CreateIntArray(string, int, int)
+  nameWithType.vb: AppVariableStorage.CreateIntArray(String, Integer, Integer)
+- uid: BOOSEapp.AppVariableStorage.CreateIntArray*
+  name: CreateIntArray
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_CreateIntArray_
+  commentId: Overload:BOOSEapp.AppVariableStorage.CreateIntArray
+  isSpec: "True"
+  fullName: BOOSEapp.AppVariableStorage.CreateIntArray
+  nameWithType: AppVariableStorage.CreateIntArray
+- uid: BOOSEapp.AppVariableStorage.CreateRealArray(System.String,System.Int32,System.Int32)
+  name: CreateRealArray(string, int, int)
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_CreateRealArray_System_String_System_Int32_System_Int32_
+  commentId: M:BOOSEapp.AppVariableStorage.CreateRealArray(System.String,System.Int32,System.Int32)
+  name.vb: CreateRealArray(String, Integer, Integer)
+  fullName: BOOSEapp.AppVariableStorage.CreateRealArray(string, int, int)
+  fullName.vb: BOOSEapp.AppVariableStorage.CreateRealArray(String, Integer, Integer)
+  nameWithType: AppVariableStorage.CreateRealArray(string, int, int)
+  nameWithType.vb: AppVariableStorage.CreateRealArray(String, Integer, Integer)
+- uid: BOOSEapp.AppVariableStorage.CreateRealArray*
+  name: CreateRealArray
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_CreateRealArray_
+  commentId: Overload:BOOSEapp.AppVariableStorage.CreateRealArray
+  isSpec: "True"
+  fullName: BOOSEapp.AppVariableStorage.CreateRealArray
+  nameWithType: AppVariableStorage.CreateRealArray
+- uid: BOOSEapp.AppVariableStorage.GetArrayType(System.String)
+  name: GetArrayType(string)
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_GetArrayType_System_String_
+  commentId: M:BOOSEapp.AppVariableStorage.GetArrayType(System.String)
+  name.vb: GetArrayType(String)
+  fullName: BOOSEapp.AppVariableStorage.GetArrayType(string)
+  fullName.vb: BOOSEapp.AppVariableStorage.GetArrayType(String)
+  nameWithType: AppVariableStorage.GetArrayType(string)
+  nameWithType.vb: AppVariableStorage.GetArrayType(String)
+- uid: BOOSEapp.AppVariableStorage.GetArrayType*
+  name: GetArrayType
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_GetArrayType_
+  commentId: Overload:BOOSEapp.AppVariableStorage.GetArrayType
+  isSpec: "True"
+  fullName: BOOSEapp.AppVariableStorage.GetArrayType
+  nameWithType: AppVariableStorage.GetArrayType
+- uid: BOOSEapp.AppVariableStorage.GetBool(System.String)
+  name: GetBool(string)
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_GetBool_System_String_
+  commentId: M:BOOSEapp.AppVariableStorage.GetBool(System.String)
+  name.vb: GetBool(String)
+  fullName: BOOSEapp.AppVariableStorage.GetBool(string)
+  fullName.vb: BOOSEapp.AppVariableStorage.GetBool(String)
+  nameWithType: AppVariableStorage.GetBool(string)
+  nameWithType.vb: AppVariableStorage.GetBool(String)
+- uid: BOOSEapp.AppVariableStorage.GetBool*
+  name: GetBool
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_GetBool_
+  commentId: Overload:BOOSEapp.AppVariableStorage.GetBool
+  isSpec: "True"
+  fullName: BOOSEapp.AppVariableStorage.GetBool
+  nameWithType: AppVariableStorage.GetBool
+- uid: BOOSEapp.AppVariableStorage.GetInt(System.String)
+  name: GetInt(string)
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_GetInt_System_String_
+  commentId: M:BOOSEapp.AppVariableStorage.GetInt(System.String)
+  name.vb: GetInt(String)
+  fullName: BOOSEapp.AppVariableStorage.GetInt(string)
+  fullName.vb: BOOSEapp.AppVariableStorage.GetInt(String)
+  nameWithType: AppVariableStorage.GetInt(string)
+  nameWithType.vb: AppVariableStorage.GetInt(String)
+- uid: BOOSEapp.AppVariableStorage.GetInt*
+  name: GetInt
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_GetInt_
+  commentId: Overload:BOOSEapp.AppVariableStorage.GetInt
+  isSpec: "True"
+  fullName: BOOSEapp.AppVariableStorage.GetInt
+  nameWithType: AppVariableStorage.GetInt
+- uid: BOOSEapp.AppVariableStorage.GetIntArray(System.String,System.Int32,System.Int32)
+  name: GetIntArray(string, int, int)
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_GetIntArray_System_String_System_Int32_System_Int32_
+  commentId: M:BOOSEapp.AppVariableStorage.GetIntArray(System.String,System.Int32,System.Int32)
+  name.vb: GetIntArray(String, Integer, Integer)
+  fullName: BOOSEapp.AppVariableStorage.GetIntArray(string, int, int)
+  fullName.vb: BOOSEapp.AppVariableStorage.GetIntArray(String, Integer, Integer)
+  nameWithType: AppVariableStorage.GetIntArray(string, int, int)
+  nameWithType.vb: AppVariableStorage.GetIntArray(String, Integer, Integer)
+- uid: BOOSEapp.AppVariableStorage.GetIntArray*
+  name: GetIntArray
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_GetIntArray_
+  commentId: Overload:BOOSEapp.AppVariableStorage.GetIntArray
+  isSpec: "True"
+  fullName: BOOSEapp.AppVariableStorage.GetIntArray
+  nameWithType: AppVariableStorage.GetIntArray
+- uid: BOOSEapp.AppVariableStorage.GetReal(System.String)
+  name: GetReal(string)
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_GetReal_System_String_
+  commentId: M:BOOSEapp.AppVariableStorage.GetReal(System.String)
+  name.vb: GetReal(String)
+  fullName: BOOSEapp.AppVariableStorage.GetReal(string)
+  fullName.vb: BOOSEapp.AppVariableStorage.GetReal(String)
+  nameWithType: AppVariableStorage.GetReal(string)
+  nameWithType.vb: AppVariableStorage.GetReal(String)
+- uid: BOOSEapp.AppVariableStorage.GetReal*
+  name: GetReal
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_GetReal_
+  commentId: Overload:BOOSEapp.AppVariableStorage.GetReal
+  isSpec: "True"
+  fullName: BOOSEapp.AppVariableStorage.GetReal
+  nameWithType: AppVariableStorage.GetReal
+- uid: BOOSEapp.AppVariableStorage.GetRealArray(System.String,System.Int32,System.Int32)
+  name: GetRealArray(string, int, int)
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_GetRealArray_System_String_System_Int32_System_Int32_
+  commentId: M:BOOSEapp.AppVariableStorage.GetRealArray(System.String,System.Int32,System.Int32)
+  name.vb: GetRealArray(String, Integer, Integer)
+  fullName: BOOSEapp.AppVariableStorage.GetRealArray(string, int, int)
+  fullName.vb: BOOSEapp.AppVariableStorage.GetRealArray(String, Integer, Integer)
+  nameWithType: AppVariableStorage.GetRealArray(string, int, int)
+  nameWithType.vb: AppVariableStorage.GetRealArray(String, Integer, Integer)
+- uid: BOOSEapp.AppVariableStorage.GetRealArray*
+  name: GetRealArray
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_GetRealArray_
+  commentId: Overload:BOOSEapp.AppVariableStorage.GetRealArray
+  isSpec: "True"
+  fullName: BOOSEapp.AppVariableStorage.GetRealArray
+  nameWithType: AppVariableStorage.GetRealArray
+- uid: BOOSEapp.AppVariableStorage.GetValue(System.String)
+  name: GetValue(string)
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_GetValue_System_String_
+  commentId: M:BOOSEapp.AppVariableStorage.GetValue(System.String)
+  name.vb: GetValue(String)
+  fullName: BOOSEapp.AppVariableStorage.GetValue(string)
+  fullName.vb: BOOSEapp.AppVariableStorage.GetValue(String)
+  nameWithType: AppVariableStorage.GetValue(string)
+  nameWithType.vb: AppVariableStorage.GetValue(String)
+- uid: BOOSEapp.AppVariableStorage.GetValue*
+  name: GetValue
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_GetValue_
+  commentId: Overload:BOOSEapp.AppVariableStorage.GetValue
+  isSpec: "True"
+  fullName: BOOSEapp.AppVariableStorage.GetValue
+  nameWithType: AppVariableStorage.GetValue
+- uid: BOOSEapp.AppVariableStorage.IntExists(System.String)
+  name: IntExists(string)
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_IntExists_System_String_
+  commentId: M:BOOSEapp.AppVariableStorage.IntExists(System.String)
+  name.vb: IntExists(String)
+  fullName: BOOSEapp.AppVariableStorage.IntExists(string)
+  fullName.vb: BOOSEapp.AppVariableStorage.IntExists(String)
+  nameWithType: AppVariableStorage.IntExists(string)
+  nameWithType.vb: AppVariableStorage.IntExists(String)
+- uid: BOOSEapp.AppVariableStorage.IntExists*
+  name: IntExists
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_IntExists_
+  commentId: Overload:BOOSEapp.AppVariableStorage.IntExists
+  isSpec: "True"
+  fullName: BOOSEapp.AppVariableStorage.IntExists
+  nameWithType: AppVariableStorage.IntExists
+- uid: BOOSEapp.AppVariableStorage.RealExists(System.String)
+  name: RealExists(string)
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_RealExists_System_String_
+  commentId: M:BOOSEapp.AppVariableStorage.RealExists(System.String)
+  name.vb: RealExists(String)
+  fullName: BOOSEapp.AppVariableStorage.RealExists(string)
+  fullName.vb: BOOSEapp.AppVariableStorage.RealExists(String)
+  nameWithType: AppVariableStorage.RealExists(string)
+  nameWithType.vb: AppVariableStorage.RealExists(String)
+- uid: BOOSEapp.AppVariableStorage.RealExists*
+  name: RealExists
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_RealExists_
+  commentId: Overload:BOOSEapp.AppVariableStorage.RealExists
+  isSpec: "True"
+  fullName: BOOSEapp.AppVariableStorage.RealExists
+  nameWithType: AppVariableStorage.RealExists
+- uid: BOOSEapp.AppVariableStorage.SetBool(System.String,System.Boolean)
+  name: SetBool(string, bool)
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_SetBool_System_String_System_Boolean_
+  commentId: M:BOOSEapp.AppVariableStorage.SetBool(System.String,System.Boolean)
+  name.vb: SetBool(String, Boolean)
+  fullName: BOOSEapp.AppVariableStorage.SetBool(string, bool)
+  fullName.vb: BOOSEapp.AppVariableStorage.SetBool(String, Boolean)
+  nameWithType: AppVariableStorage.SetBool(string, bool)
+  nameWithType.vb: AppVariableStorage.SetBool(String, Boolean)
+- uid: BOOSEapp.AppVariableStorage.SetBool*
+  name: SetBool
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_SetBool_
+  commentId: Overload:BOOSEapp.AppVariableStorage.SetBool
+  isSpec: "True"
+  fullName: BOOSEapp.AppVariableStorage.SetBool
+  nameWithType: AppVariableStorage.SetBool
+- uid: BOOSEapp.AppVariableStorage.SetInt(System.String,System.Int32)
+  name: SetInt(string, int)
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_SetInt_System_String_System_Int32_
+  commentId: M:BOOSEapp.AppVariableStorage.SetInt(System.String,System.Int32)
+  name.vb: SetInt(String, Integer)
+  fullName: BOOSEapp.AppVariableStorage.SetInt(string, int)
+  fullName.vb: BOOSEapp.AppVariableStorage.SetInt(String, Integer)
+  nameWithType: AppVariableStorage.SetInt(string, int)
+  nameWithType.vb: AppVariableStorage.SetInt(String, Integer)
+- uid: BOOSEapp.AppVariableStorage.SetInt*
+  name: SetInt
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_SetInt_
+  commentId: Overload:BOOSEapp.AppVariableStorage.SetInt
+  isSpec: "True"
+  fullName: BOOSEapp.AppVariableStorage.SetInt
+  nameWithType: AppVariableStorage.SetInt
+- uid: BOOSEapp.AppVariableStorage.SetIntArray(System.String,System.Int32,System.Int32,System.Int32)
+  name: SetIntArray(string, int, int, int)
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_SetIntArray_System_String_System_Int32_System_Int32_System_Int32_
+  commentId: M:BOOSEapp.AppVariableStorage.SetIntArray(System.String,System.Int32,System.Int32,System.Int32)
+  name.vb: SetIntArray(String, Integer, Integer, Integer)
+  fullName: BOOSEapp.AppVariableStorage.SetIntArray(string, int, int, int)
+  fullName.vb: BOOSEapp.AppVariableStorage.SetIntArray(String, Integer, Integer, Integer)
+  nameWithType: AppVariableStorage.SetIntArray(string, int, int, int)
+  nameWithType.vb: AppVariableStorage.SetIntArray(String, Integer, Integer, Integer)
+- uid: BOOSEapp.AppVariableStorage.SetIntArray*
+  name: SetIntArray
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_SetIntArray_
+  commentId: Overload:BOOSEapp.AppVariableStorage.SetIntArray
+  isSpec: "True"
+  fullName: BOOSEapp.AppVariableStorage.SetIntArray
+  nameWithType: AppVariableStorage.SetIntArray
+- uid: BOOSEapp.AppVariableStorage.SetReal(System.String,System.Double)
+  name: SetReal(string, double)
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_SetReal_System_String_System_Double_
+  commentId: M:BOOSEapp.AppVariableStorage.SetReal(System.String,System.Double)
+  name.vb: SetReal(String, Double)
+  fullName: BOOSEapp.AppVariableStorage.SetReal(string, double)
+  fullName.vb: BOOSEapp.AppVariableStorage.SetReal(String, Double)
+  nameWithType: AppVariableStorage.SetReal(string, double)
+  nameWithType.vb: AppVariableStorage.SetReal(String, Double)
+- uid: BOOSEapp.AppVariableStorage.SetReal*
+  name: SetReal
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_SetReal_
+  commentId: Overload:BOOSEapp.AppVariableStorage.SetReal
+  isSpec: "True"
+  fullName: BOOSEapp.AppVariableStorage.SetReal
+  nameWithType: AppVariableStorage.SetReal
+- uid: BOOSEapp.AppVariableStorage.SetRealArray(System.String,System.Int32,System.Int32,System.Double)
+  name: SetRealArray(string, int, int, double)
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_SetRealArray_System_String_System_Int32_System_Int32_System_Double_
+  commentId: M:BOOSEapp.AppVariableStorage.SetRealArray(System.String,System.Int32,System.Int32,System.Double)
+  name.vb: SetRealArray(String, Integer, Integer, Double)
+  fullName: BOOSEapp.AppVariableStorage.SetRealArray(string, int, int, double)
+  fullName.vb: BOOSEapp.AppVariableStorage.SetRealArray(String, Integer, Integer, Double)
+  nameWithType: AppVariableStorage.SetRealArray(string, int, int, double)
+  nameWithType.vb: AppVariableStorage.SetRealArray(String, Integer, Integer, Double)
+- uid: BOOSEapp.AppVariableStorage.SetRealArray*
+  name: SetRealArray
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_SetRealArray_
+  commentId: Overload:BOOSEapp.AppVariableStorage.SetRealArray
+  isSpec: "True"
+  fullName: BOOSEapp.AppVariableStorage.SetRealArray
+  nameWithType: AppVariableStorage.SetRealArray
+- uid: BOOSEapp.AppVariableStorage.VariableExists(System.String)
+  name: VariableExists(string)
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_VariableExists_System_String_
+  commentId: M:BOOSEapp.AppVariableStorage.VariableExists(System.String)
+  name.vb: VariableExists(String)
+  fullName: BOOSEapp.AppVariableStorage.VariableExists(string)
+  fullName.vb: BOOSEapp.AppVariableStorage.VariableExists(String)
+  nameWithType: AppVariableStorage.VariableExists(string)
+  nameWithType.vb: AppVariableStorage.VariableExists(String)
+- uid: BOOSEapp.AppVariableStorage.VariableExists*
+  name: VariableExists
+  href: api/BOOSEapp.AppVariableStorage.html#BOOSEapp_AppVariableStorage_VariableExists_
+  commentId: Overload:BOOSEapp.AppVariableStorage.VariableExists
+  isSpec: "True"
+  fullName: BOOSEapp.AppVariableStorage.VariableExists
+  nameWithType: AppVariableStorage.VariableExists
+- uid: BOOSEapp.AsciiCanvasView
+  name: AsciiCanvasView
+  href: api/BOOSEapp.AsciiCanvasView.html
+  commentId: T:BOOSEapp.AsciiCanvasView
+  fullName: BOOSEapp.AsciiCanvasView
+  nameWithType: AsciiCanvasView
+- uid: BOOSEapp.AsciiCanvasView.#ctor(System.Int32,System.Int32)
+  name: AsciiCanvasView(int, int)
+  href: api/BOOSEapp.AsciiCanvasView.html#BOOSEapp_AsciiCanvasView__ctor_System_Int32_System_Int32_
+  commentId: M:BOOSEapp.AsciiCanvasView.#ctor(System.Int32,System.Int32)
+  name.vb: New(Integer, Integer)
+  fullName: BOOSEapp.AsciiCanvasView.AsciiCanvasView(int, int)
+  fullName.vb: BOOSEapp.AsciiCanvasView.New(Integer, Integer)
+  nameWithType: AsciiCanvasView.AsciiCanvasView(int, int)
+  nameWithType.vb: AsciiCanvasView.New(Integer, Integer)
+- uid: BOOSEapp.AsciiCanvasView.#ctor*
+  name: AsciiCanvasView
+  href: api/BOOSEapp.AsciiCanvasView.html#BOOSEapp_AsciiCanvasView__ctor_
+  commentId: Overload:BOOSEapp.AsciiCanvasView.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BOOSEapp.AsciiCanvasView.AsciiCanvasView
+  fullName.vb: BOOSEapp.AsciiCanvasView.New
+  nameWithType: AsciiCanvasView.AsciiCanvasView
+  nameWithType.vb: AsciiCanvasView.New
+- uid: BOOSEapp.AsciiCanvasView.Clear
+  name: Clear()
+  href: api/BOOSEapp.AsciiCanvasView.html#BOOSEapp_AsciiCanvasView_Clear
+  commentId: M:BOOSEapp.AsciiCanvasView.Clear
+  fullName: BOOSEapp.AsciiCanvasView.Clear()
+  nameWithType: AsciiCanvasView.Clear()
+- uid: BOOSEapp.AsciiCanvasView.Clear*
+  name: Clear
+  href: api/BOOSEapp.AsciiCanvasView.html#BOOSEapp_AsciiCanvasView_Clear_
+  commentId: Overload:BOOSEapp.AsciiCanvasView.Clear
+  isSpec: "True"
+  fullName: BOOSEapp.AsciiCanvasView.Clear
+  nameWithType: AsciiCanvasView.Clear
+- uid: BOOSEapp.AsciiCanvasView.Render
+  name: Render()
+  href: api/BOOSEapp.AsciiCanvasView.html#BOOSEapp_AsciiCanvasView_Render
+  commentId: M:BOOSEapp.AsciiCanvasView.Render
+  fullName: BOOSEapp.AsciiCanvasView.Render()
+  nameWithType: AsciiCanvasView.Render()
+- uid: BOOSEapp.AsciiCanvasView.Render*
+  name: Render
+  href: api/BOOSEapp.AsciiCanvasView.html#BOOSEapp_AsciiCanvasView_Render_
+  commentId: Overload:BOOSEapp.AsciiCanvasView.Render
+  isSpec: "True"
+  fullName: BOOSEapp.AsciiCanvasView.Render
+  nameWithType: AsciiCanvasView.Render
+- uid: BOOSEapp.AsciiCanvasView.SetPixel(System.Int32,System.Int32,System.Char)
+  name: SetPixel(int, int, char)
+  href: api/BOOSEapp.AsciiCanvasView.html#BOOSEapp_AsciiCanvasView_SetPixel_System_Int32_System_Int32_System_Char_
+  commentId: M:BOOSEapp.AsciiCanvasView.SetPixel(System.Int32,System.Int32,System.Char)
+  name.vb: SetPixel(Integer, Integer, Char)
+  fullName: BOOSEapp.AsciiCanvasView.SetPixel(int, int, char)
+  fullName.vb: BOOSEapp.AsciiCanvasView.SetPixel(Integer, Integer, Char)
+  nameWithType: AsciiCanvasView.SetPixel(int, int, char)
+  nameWithType.vb: AsciiCanvasView.SetPixel(Integer, Integer, Char)
+- uid: BOOSEapp.AsciiCanvasView.SetPixel*
+  name: SetPixel
+  href: api/BOOSEapp.AsciiCanvasView.html#BOOSEapp_AsciiCanvasView_SetPixel_
+  commentId: Overload:BOOSEapp.AsciiCanvasView.SetPixel
+  isSpec: "True"
+  fullName: BOOSEapp.AsciiCanvasView.SetPixel
+  nameWithType: AsciiCanvasView.SetPixel
+- uid: BOOSEapp.Commands
+  name: BOOSEapp.Commands
+  href: api/BOOSEapp.Commands.html
+  commentId: N:BOOSEapp.Commands
+  fullName: BOOSEapp.Commands
+  nameWithType: BOOSEapp.Commands
+- uid: BOOSEapp.Commands.AppBoolean
+  name: AppBoolean
+  href: api/BOOSEapp.Commands.AppBoolean.html
+  commentId: T:BOOSEapp.Commands.AppBoolean
+  fullName: BOOSEapp.Commands.AppBoolean
+  nameWithType: AppBoolean
+- uid: BOOSEapp.Commands.AppBoolean.#ctor(System.String)
+  name: AppBoolean(string)
+  href: api/BOOSEapp.Commands.AppBoolean.html#BOOSEapp_Commands_AppBoolean__ctor_System_String_
+  commentId: M:BOOSEapp.Commands.AppBoolean.#ctor(System.String)
+  name.vb: New(String)
+  fullName: BOOSEapp.Commands.AppBoolean.AppBoolean(string)
+  fullName.vb: BOOSEapp.Commands.AppBoolean.New(String)
+  nameWithType: AppBoolean.AppBoolean(string)
+  nameWithType.vb: AppBoolean.New(String)
+- uid: BOOSEapp.Commands.AppBoolean.#ctor*
+  name: AppBoolean
+  href: api/BOOSEapp.Commands.AppBoolean.html#BOOSEapp_Commands_AppBoolean__ctor_
+  commentId: Overload:BOOSEapp.Commands.AppBoolean.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BOOSEapp.Commands.AppBoolean.AppBoolean
+  fullName.vb: BOOSEapp.Commands.AppBoolean.New
+  nameWithType: AppBoolean.AppBoolean
+  nameWithType.vb: AppBoolean.New
+- uid: BOOSEapp.Commands.AppBoolean.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  name: Execute(ExecutionContext)
+  href: api/BOOSEapp.Commands.AppBoolean.html#BOOSEapp_Commands_AppBoolean_Execute_BOOSEapp_Interpreter_ExecutionContext_
+  commentId: M:BOOSEapp.Commands.AppBoolean.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  fullName: BOOSEapp.Commands.AppBoolean.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  nameWithType: AppBoolean.Execute(ExecutionContext)
+- uid: BOOSEapp.Commands.AppBoolean.Execute*
+  name: Execute
+  href: api/BOOSEapp.Commands.AppBoolean.html#BOOSEapp_Commands_AppBoolean_Execute_
+  commentId: Overload:BOOSEapp.Commands.AppBoolean.Execute
+  isSpec: "True"
+  fullName: BOOSEapp.Commands.AppBoolean.Execute
+  nameWithType: AppBoolean.Execute
+- uid: BOOSEapp.Commands.AppCircle
+  name: AppCircle
+  href: api/BOOSEapp.Commands.AppCircle.html
+  commentId: T:BOOSEapp.Commands.AppCircle
+  fullName: BOOSEapp.Commands.AppCircle
+  nameWithType: AppCircle
+- uid: BOOSEapp.Commands.AppCircle.#ctor(System.String)
+  name: AppCircle(string)
+  href: api/BOOSEapp.Commands.AppCircle.html#BOOSEapp_Commands_AppCircle__ctor_System_String_
+  commentId: M:BOOSEapp.Commands.AppCircle.#ctor(System.String)
+  name.vb: New(String)
+  fullName: BOOSEapp.Commands.AppCircle.AppCircle(string)
+  fullName.vb: BOOSEapp.Commands.AppCircle.New(String)
+  nameWithType: AppCircle.AppCircle(string)
+  nameWithType.vb: AppCircle.New(String)
+- uid: BOOSEapp.Commands.AppCircle.#ctor*
+  name: AppCircle
+  href: api/BOOSEapp.Commands.AppCircle.html#BOOSEapp_Commands_AppCircle__ctor_
+  commentId: Overload:BOOSEapp.Commands.AppCircle.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BOOSEapp.Commands.AppCircle.AppCircle
+  fullName.vb: BOOSEapp.Commands.AppCircle.New
+  nameWithType: AppCircle.AppCircle
+  nameWithType.vb: AppCircle.New
+- uid: BOOSEapp.Commands.AppCircle.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  name: Execute(ExecutionContext)
+  href: api/BOOSEapp.Commands.AppCircle.html#BOOSEapp_Commands_AppCircle_Execute_BOOSEapp_Interpreter_ExecutionContext_
+  commentId: M:BOOSEapp.Commands.AppCircle.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  fullName: BOOSEapp.Commands.AppCircle.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  nameWithType: AppCircle.Execute(ExecutionContext)
+- uid: BOOSEapp.Commands.AppCircle.Execute*
+  name: Execute
+  href: api/BOOSEapp.Commands.AppCircle.html#BOOSEapp_Commands_AppCircle_Execute_
+  commentId: Overload:BOOSEapp.Commands.AppCircle.Execute
+  isSpec: "True"
+  fullName: BOOSEapp.Commands.AppCircle.Execute
+  nameWithType: AppCircle.Execute
+- uid: BOOSEapp.Commands.AppDrawTo
+  name: AppDrawTo
+  href: api/BOOSEapp.Commands.AppDrawTo.html
+  commentId: T:BOOSEapp.Commands.AppDrawTo
+  fullName: BOOSEapp.Commands.AppDrawTo
+  nameWithType: AppDrawTo
+- uid: BOOSEapp.Commands.AppDrawTo.#ctor(System.String)
+  name: AppDrawTo(string)
+  href: api/BOOSEapp.Commands.AppDrawTo.html#BOOSEapp_Commands_AppDrawTo__ctor_System_String_
+  commentId: M:BOOSEapp.Commands.AppDrawTo.#ctor(System.String)
+  name.vb: New(String)
+  fullName: BOOSEapp.Commands.AppDrawTo.AppDrawTo(string)
+  fullName.vb: BOOSEapp.Commands.AppDrawTo.New(String)
+  nameWithType: AppDrawTo.AppDrawTo(string)
+  nameWithType.vb: AppDrawTo.New(String)
+- uid: BOOSEapp.Commands.AppDrawTo.#ctor*
+  name: AppDrawTo
+  href: api/BOOSEapp.Commands.AppDrawTo.html#BOOSEapp_Commands_AppDrawTo__ctor_
+  commentId: Overload:BOOSEapp.Commands.AppDrawTo.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BOOSEapp.Commands.AppDrawTo.AppDrawTo
+  fullName.vb: BOOSEapp.Commands.AppDrawTo.New
+  nameWithType: AppDrawTo.AppDrawTo
+  nameWithType.vb: AppDrawTo.New
+- uid: BOOSEapp.Commands.AppDrawTo.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  name: Execute(ExecutionContext)
+  href: api/BOOSEapp.Commands.AppDrawTo.html#BOOSEapp_Commands_AppDrawTo_Execute_BOOSEapp_Interpreter_ExecutionContext_
+  commentId: M:BOOSEapp.Commands.AppDrawTo.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  fullName: BOOSEapp.Commands.AppDrawTo.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  nameWithType: AppDrawTo.Execute(ExecutionContext)
+- uid: BOOSEapp.Commands.AppDrawTo.Execute*
+  name: Execute
+  href: api/BOOSEapp.Commands.AppDrawTo.html#BOOSEapp_Commands_AppDrawTo_Execute_
+  commentId: Overload:BOOSEapp.Commands.AppDrawTo.Execute
+  isSpec: "True"
+  fullName: BOOSEapp.Commands.AppDrawTo.Execute
+  nameWithType: AppDrawTo.Execute
+- uid: BOOSEapp.Commands.AppInt
+  name: AppInt
+  href: api/BOOSEapp.Commands.AppInt.html
+  commentId: T:BOOSEapp.Commands.AppInt
+  fullName: BOOSEapp.Commands.AppInt
+  nameWithType: AppInt
+- uid: BOOSEapp.Commands.AppInt.#ctor(System.String)
+  name: AppInt(string)
+  href: api/BOOSEapp.Commands.AppInt.html#BOOSEapp_Commands_AppInt__ctor_System_String_
+  commentId: M:BOOSEapp.Commands.AppInt.#ctor(System.String)
+  name.vb: New(String)
+  fullName: BOOSEapp.Commands.AppInt.AppInt(string)
+  fullName.vb: BOOSEapp.Commands.AppInt.New(String)
+  nameWithType: AppInt.AppInt(string)
+  nameWithType.vb: AppInt.New(String)
+- uid: BOOSEapp.Commands.AppInt.#ctor*
+  name: AppInt
+  href: api/BOOSEapp.Commands.AppInt.html#BOOSEapp_Commands_AppInt__ctor_
+  commentId: Overload:BOOSEapp.Commands.AppInt.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BOOSEapp.Commands.AppInt.AppInt
+  fullName.vb: BOOSEapp.Commands.AppInt.New
+  nameWithType: AppInt.AppInt
+  nameWithType.vb: AppInt.New
+- uid: BOOSEapp.Commands.AppInt.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  name: Execute(ExecutionContext)
+  href: api/BOOSEapp.Commands.AppInt.html#BOOSEapp_Commands_AppInt_Execute_BOOSEapp_Interpreter_ExecutionContext_
+  commentId: M:BOOSEapp.Commands.AppInt.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  fullName: BOOSEapp.Commands.AppInt.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  nameWithType: AppInt.Execute(ExecutionContext)
+- uid: BOOSEapp.Commands.AppInt.Execute*
+  name: Execute
+  href: api/BOOSEapp.Commands.AppInt.html#BOOSEapp_Commands_AppInt_Execute_
+  commentId: Overload:BOOSEapp.Commands.AppInt.Execute
+  isSpec: "True"
+  fullName: BOOSEapp.Commands.AppInt.Execute
+  nameWithType: AppInt.Execute
+- uid: BOOSEapp.Commands.AppMoveTo
+  name: AppMoveTo
+  href: api/BOOSEapp.Commands.AppMoveTo.html
+  commentId: T:BOOSEapp.Commands.AppMoveTo
+  fullName: BOOSEapp.Commands.AppMoveTo
+  nameWithType: AppMoveTo
+- uid: BOOSEapp.Commands.AppMoveTo.#ctor(System.String)
+  name: AppMoveTo(string)
+  href: api/BOOSEapp.Commands.AppMoveTo.html#BOOSEapp_Commands_AppMoveTo__ctor_System_String_
+  commentId: M:BOOSEapp.Commands.AppMoveTo.#ctor(System.String)
+  name.vb: New(String)
+  fullName: BOOSEapp.Commands.AppMoveTo.AppMoveTo(string)
+  fullName.vb: BOOSEapp.Commands.AppMoveTo.New(String)
+  nameWithType: AppMoveTo.AppMoveTo(string)
+  nameWithType.vb: AppMoveTo.New(String)
+- uid: BOOSEapp.Commands.AppMoveTo.#ctor*
+  name: AppMoveTo
+  href: api/BOOSEapp.Commands.AppMoveTo.html#BOOSEapp_Commands_AppMoveTo__ctor_
+  commentId: Overload:BOOSEapp.Commands.AppMoveTo.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BOOSEapp.Commands.AppMoveTo.AppMoveTo
+  fullName.vb: BOOSEapp.Commands.AppMoveTo.New
+  nameWithType: AppMoveTo.AppMoveTo
+  nameWithType.vb: AppMoveTo.New
+- uid: BOOSEapp.Commands.AppMoveTo.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  name: Execute(ExecutionContext)
+  href: api/BOOSEapp.Commands.AppMoveTo.html#BOOSEapp_Commands_AppMoveTo_Execute_BOOSEapp_Interpreter_ExecutionContext_
+  commentId: M:BOOSEapp.Commands.AppMoveTo.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  fullName: BOOSEapp.Commands.AppMoveTo.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  nameWithType: AppMoveTo.Execute(ExecutionContext)
+- uid: BOOSEapp.Commands.AppMoveTo.Execute*
+  name: Execute
+  href: api/BOOSEapp.Commands.AppMoveTo.html#BOOSEapp_Commands_AppMoveTo_Execute_
+  commentId: Overload:BOOSEapp.Commands.AppMoveTo.Execute
+  isSpec: "True"
+  fullName: BOOSEapp.Commands.AppMoveTo.Execute
+  nameWithType: AppMoveTo.Execute
+- uid: BOOSEapp.Commands.AppPenColour
+  name: AppPenColour
+  href: api/BOOSEapp.Commands.AppPenColour.html
+  commentId: T:BOOSEapp.Commands.AppPenColour
+  fullName: BOOSEapp.Commands.AppPenColour
+  nameWithType: AppPenColour
+- uid: BOOSEapp.Commands.AppPenColour.#ctor(System.String)
+  name: AppPenColour(string)
+  href: api/BOOSEapp.Commands.AppPenColour.html#BOOSEapp_Commands_AppPenColour__ctor_System_String_
+  commentId: M:BOOSEapp.Commands.AppPenColour.#ctor(System.String)
+  name.vb: New(String)
+  fullName: BOOSEapp.Commands.AppPenColour.AppPenColour(string)
+  fullName.vb: BOOSEapp.Commands.AppPenColour.New(String)
+  nameWithType: AppPenColour.AppPenColour(string)
+  nameWithType.vb: AppPenColour.New(String)
+- uid: BOOSEapp.Commands.AppPenColour.#ctor*
+  name: AppPenColour
+  href: api/BOOSEapp.Commands.AppPenColour.html#BOOSEapp_Commands_AppPenColour__ctor_
+  commentId: Overload:BOOSEapp.Commands.AppPenColour.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BOOSEapp.Commands.AppPenColour.AppPenColour
+  fullName.vb: BOOSEapp.Commands.AppPenColour.New
+  nameWithType: AppPenColour.AppPenColour
+  nameWithType.vb: AppPenColour.New
+- uid: BOOSEapp.Commands.AppPenColour.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  name: Execute(ExecutionContext)
+  href: api/BOOSEapp.Commands.AppPenColour.html#BOOSEapp_Commands_AppPenColour_Execute_BOOSEapp_Interpreter_ExecutionContext_
+  commentId: M:BOOSEapp.Commands.AppPenColour.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  fullName: BOOSEapp.Commands.AppPenColour.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  nameWithType: AppPenColour.Execute(ExecutionContext)
+- uid: BOOSEapp.Commands.AppPenColour.Execute*
+  name: Execute
+  href: api/BOOSEapp.Commands.AppPenColour.html#BOOSEapp_Commands_AppPenColour_Execute_
+  commentId: Overload:BOOSEapp.Commands.AppPenColour.Execute
+  isSpec: "True"
+  fullName: BOOSEapp.Commands.AppPenColour.Execute
+  nameWithType: AppPenColour.Execute
+- uid: BOOSEapp.Commands.AppReal
+  name: AppReal
+  href: api/BOOSEapp.Commands.AppReal.html
+  commentId: T:BOOSEapp.Commands.AppReal
+  fullName: BOOSEapp.Commands.AppReal
+  nameWithType: AppReal
+- uid: BOOSEapp.Commands.AppReal.#ctor(System.String)
+  name: AppReal(string)
+  href: api/BOOSEapp.Commands.AppReal.html#BOOSEapp_Commands_AppReal__ctor_System_String_
+  commentId: M:BOOSEapp.Commands.AppReal.#ctor(System.String)
+  name.vb: New(String)
+  fullName: BOOSEapp.Commands.AppReal.AppReal(string)
+  fullName.vb: BOOSEapp.Commands.AppReal.New(String)
+  nameWithType: AppReal.AppReal(string)
+  nameWithType.vb: AppReal.New(String)
+- uid: BOOSEapp.Commands.AppReal.#ctor*
+  name: AppReal
+  href: api/BOOSEapp.Commands.AppReal.html#BOOSEapp_Commands_AppReal__ctor_
+  commentId: Overload:BOOSEapp.Commands.AppReal.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BOOSEapp.Commands.AppReal.AppReal
+  fullName.vb: BOOSEapp.Commands.AppReal.New
+  nameWithType: AppReal.AppReal
+  nameWithType.vb: AppReal.New
+- uid: BOOSEapp.Commands.AppReal.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  name: Execute(ExecutionContext)
+  href: api/BOOSEapp.Commands.AppReal.html#BOOSEapp_Commands_AppReal_Execute_BOOSEapp_Interpreter_ExecutionContext_
+  commentId: M:BOOSEapp.Commands.AppReal.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  fullName: BOOSEapp.Commands.AppReal.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  nameWithType: AppReal.Execute(ExecutionContext)
+- uid: BOOSEapp.Commands.AppReal.Execute*
+  name: Execute
+  href: api/BOOSEapp.Commands.AppReal.html#BOOSEapp_Commands_AppReal_Execute_
+  commentId: Overload:BOOSEapp.Commands.AppReal.Execute
+  isSpec: "True"
+  fullName: BOOSEapp.Commands.AppReal.Execute
+  nameWithType: AppReal.Execute
+- uid: BOOSEapp.Commands.AppRect
+  name: AppRect
+  href: api/BOOSEapp.Commands.AppRect.html
+  commentId: T:BOOSEapp.Commands.AppRect
+  fullName: BOOSEapp.Commands.AppRect
+  nameWithType: AppRect
+- uid: BOOSEapp.Commands.AppRect.#ctor(System.String)
+  name: AppRect(string)
+  href: api/BOOSEapp.Commands.AppRect.html#BOOSEapp_Commands_AppRect__ctor_System_String_
+  commentId: M:BOOSEapp.Commands.AppRect.#ctor(System.String)
+  name.vb: New(String)
+  fullName: BOOSEapp.Commands.AppRect.AppRect(string)
+  fullName.vb: BOOSEapp.Commands.AppRect.New(String)
+  nameWithType: AppRect.AppRect(string)
+  nameWithType.vb: AppRect.New(String)
+- uid: BOOSEapp.Commands.AppRect.#ctor*
+  name: AppRect
+  href: api/BOOSEapp.Commands.AppRect.html#BOOSEapp_Commands_AppRect__ctor_
+  commentId: Overload:BOOSEapp.Commands.AppRect.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BOOSEapp.Commands.AppRect.AppRect
+  fullName.vb: BOOSEapp.Commands.AppRect.New
+  nameWithType: AppRect.AppRect
+  nameWithType.vb: AppRect.New
+- uid: BOOSEapp.Commands.AppRect.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  name: Execute(ExecutionContext)
+  href: api/BOOSEapp.Commands.AppRect.html#BOOSEapp_Commands_AppRect_Execute_BOOSEapp_Interpreter_ExecutionContext_
+  commentId: M:BOOSEapp.Commands.AppRect.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  fullName: BOOSEapp.Commands.AppRect.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  nameWithType: AppRect.Execute(ExecutionContext)
+- uid: BOOSEapp.Commands.AppRect.Execute*
+  name: Execute
+  href: api/BOOSEapp.Commands.AppRect.html#BOOSEapp_Commands_AppRect_Execute_
+  commentId: Overload:BOOSEapp.Commands.AppRect.Execute
+  isSpec: "True"
+  fullName: BOOSEapp.Commands.AppRect.Execute
+  nameWithType: AppRect.Execute
+- uid: BOOSEapp.Commands.AppWrite
+  name: AppWrite
+  href: api/BOOSEapp.Commands.AppWrite.html
+  commentId: T:BOOSEapp.Commands.AppWrite
+  fullName: BOOSEapp.Commands.AppWrite
+  nameWithType: AppWrite
+- uid: BOOSEapp.Commands.AppWrite.#ctor(System.String)
+  name: AppWrite(string)
+  href: api/BOOSEapp.Commands.AppWrite.html#BOOSEapp_Commands_AppWrite__ctor_System_String_
+  commentId: M:BOOSEapp.Commands.AppWrite.#ctor(System.String)
+  name.vb: New(String)
+  fullName: BOOSEapp.Commands.AppWrite.AppWrite(string)
+  fullName.vb: BOOSEapp.Commands.AppWrite.New(String)
+  nameWithType: AppWrite.AppWrite(string)
+  nameWithType.vb: AppWrite.New(String)
+- uid: BOOSEapp.Commands.AppWrite.#ctor*
+  name: AppWrite
+  href: api/BOOSEapp.Commands.AppWrite.html#BOOSEapp_Commands_AppWrite__ctor_
+  commentId: Overload:BOOSEapp.Commands.AppWrite.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BOOSEapp.Commands.AppWrite.AppWrite
+  fullName.vb: BOOSEapp.Commands.AppWrite.New
+  nameWithType: AppWrite.AppWrite
+  nameWithType.vb: AppWrite.New
+- uid: BOOSEapp.Commands.AppWrite.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  name: Execute(ExecutionContext)
+  href: api/BOOSEapp.Commands.AppWrite.html#BOOSEapp_Commands_AppWrite_Execute_BOOSEapp_Interpreter_ExecutionContext_
+  commentId: M:BOOSEapp.Commands.AppWrite.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  fullName: BOOSEapp.Commands.AppWrite.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  nameWithType: AppWrite.Execute(ExecutionContext)
+- uid: BOOSEapp.Commands.AppWrite.Execute*
+  name: Execute
+  href: api/BOOSEapp.Commands.AppWrite.html#BOOSEapp_Commands_AppWrite_Execute_
+  commentId: Overload:BOOSEapp.Commands.AppWrite.Execute
+  isSpec: "True"
+  fullName: BOOSEapp.Commands.AppWrite.Execute
+  nameWithType: AppWrite.Execute
+- uid: BOOSEapp.Commands.Apparray
+  name: Apparray
+  href: api/BOOSEapp.Commands.Apparray.html
+  commentId: T:BOOSEapp.Commands.Apparray
+  fullName: BOOSEapp.Commands.Apparray
+  nameWithType: Apparray
+- uid: BOOSEapp.Commands.Apparray.#ctor(System.String)
+  name: Apparray(string)
+  href: api/BOOSEapp.Commands.Apparray.html#BOOSEapp_Commands_Apparray__ctor_System_String_
+  commentId: M:BOOSEapp.Commands.Apparray.#ctor(System.String)
+  name.vb: New(String)
+  fullName: BOOSEapp.Commands.Apparray.Apparray(string)
+  fullName.vb: BOOSEapp.Commands.Apparray.New(String)
+  nameWithType: Apparray.Apparray(string)
+  nameWithType.vb: Apparray.New(String)
+- uid: BOOSEapp.Commands.Apparray.#ctor*
+  name: Apparray
+  href: api/BOOSEapp.Commands.Apparray.html#BOOSEapp_Commands_Apparray__ctor_
+  commentId: Overload:BOOSEapp.Commands.Apparray.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BOOSEapp.Commands.Apparray.Apparray
+  fullName.vb: BOOSEapp.Commands.Apparray.New
+  nameWithType: Apparray.Apparray
+  nameWithType.vb: Apparray.New
+- uid: BOOSEapp.Commands.Apparray.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  name: Execute(ExecutionContext)
+  href: api/BOOSEapp.Commands.Apparray.html#BOOSEapp_Commands_Apparray_Execute_BOOSEapp_Interpreter_ExecutionContext_
+  commentId: M:BOOSEapp.Commands.Apparray.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  fullName: BOOSEapp.Commands.Apparray.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  nameWithType: Apparray.Execute(ExecutionContext)
+- uid: BOOSEapp.Commands.Apparray.Execute*
+  name: Execute
+  href: api/BOOSEapp.Commands.Apparray.html#BOOSEapp_Commands_Apparray_Execute_
+  commentId: Overload:BOOSEapp.Commands.Apparray.Execute
+  isSpec: "True"
+  fullName: BOOSEapp.Commands.Apparray.Execute
+  nameWithType: Apparray.Execute
+- uid: BOOSEapp.Commands.Appelse
+  name: Appelse
+  href: api/BOOSEapp.Commands.Appelse.html
+  commentId: T:BOOSEapp.Commands.Appelse
+  fullName: BOOSEapp.Commands.Appelse
+  nameWithType: Appelse
+- uid: BOOSEapp.Commands.Appelse.#ctor
+  name: Appelse()
+  href: api/BOOSEapp.Commands.Appelse.html#BOOSEapp_Commands_Appelse__ctor
+  commentId: M:BOOSEapp.Commands.Appelse.#ctor
+  name.vb: New()
+  fullName: BOOSEapp.Commands.Appelse.Appelse()
+  fullName.vb: BOOSEapp.Commands.Appelse.New()
+  nameWithType: Appelse.Appelse()
+  nameWithType.vb: Appelse.New()
+- uid: BOOSEapp.Commands.Appelse.#ctor*
+  name: Appelse
+  href: api/BOOSEapp.Commands.Appelse.html#BOOSEapp_Commands_Appelse__ctor_
+  commentId: Overload:BOOSEapp.Commands.Appelse.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BOOSEapp.Commands.Appelse.Appelse
+  fullName.vb: BOOSEapp.Commands.Appelse.New
+  nameWithType: Appelse.Appelse
+  nameWithType.vb: Appelse.New
+- uid: BOOSEapp.Commands.Appelse.EndIndex
+  name: EndIndex
+  href: api/BOOSEapp.Commands.Appelse.html#BOOSEapp_Commands_Appelse_EndIndex
+  commentId: P:BOOSEapp.Commands.Appelse.EndIndex
+  fullName: BOOSEapp.Commands.Appelse.EndIndex
+  nameWithType: Appelse.EndIndex
+- uid: BOOSEapp.Commands.Appelse.EndIndex*
+  name: EndIndex
+  href: api/BOOSEapp.Commands.Appelse.html#BOOSEapp_Commands_Appelse_EndIndex_
+  commentId: Overload:BOOSEapp.Commands.Appelse.EndIndex
+  isSpec: "True"
+  fullName: BOOSEapp.Commands.Appelse.EndIndex
+  nameWithType: Appelse.EndIndex
+- uid: BOOSEapp.Commands.Appelse.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  name: Execute(ExecutionContext)
+  href: api/BOOSEapp.Commands.Appelse.html#BOOSEapp_Commands_Appelse_Execute_BOOSEapp_Interpreter_ExecutionContext_
+  commentId: M:BOOSEapp.Commands.Appelse.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  fullName: BOOSEapp.Commands.Appelse.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  nameWithType: Appelse.Execute(ExecutionContext)
+- uid: BOOSEapp.Commands.Appelse.Execute*
+  name: Execute
+  href: api/BOOSEapp.Commands.Appelse.html#BOOSEapp_Commands_Appelse_Execute_
+  commentId: Overload:BOOSEapp.Commands.Appelse.Execute
+  isSpec: "True"
+  fullName: BOOSEapp.Commands.Appelse.Execute
+  nameWithType: Appelse.Execute
+- uid: BOOSEapp.Commands.Append
+  name: Append
+  href: api/BOOSEapp.Commands.Append.html
+  commentId: T:BOOSEapp.Commands.Append
+  fullName: BOOSEapp.Commands.Append
+  nameWithType: Append
+- uid: BOOSEapp.Commands.Append.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  name: Execute(ExecutionContext)
+  href: api/BOOSEapp.Commands.Append.html#BOOSEapp_Commands_Append_Execute_BOOSEapp_Interpreter_ExecutionContext_
+  commentId: M:BOOSEapp.Commands.Append.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  fullName: BOOSEapp.Commands.Append.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  nameWithType: Append.Execute(ExecutionContext)
+- uid: BOOSEapp.Commands.Append.Execute*
+  name: Execute
+  href: api/BOOSEapp.Commands.Append.html#BOOSEapp_Commands_Append_Execute_
+  commentId: Overload:BOOSEapp.Commands.Append.Execute
+  isSpec: "True"
+  fullName: BOOSEapp.Commands.Append.Execute
+  nameWithType: Append.Execute
+- uid: BOOSEapp.Commands.Append.IsLoopEnd
+  name: IsLoopEnd
+  href: api/BOOSEapp.Commands.Append.html#BOOSEapp_Commands_Append_IsLoopEnd
+  commentId: P:BOOSEapp.Commands.Append.IsLoopEnd
+  fullName: BOOSEapp.Commands.Append.IsLoopEnd
+  nameWithType: Append.IsLoopEnd
+- uid: BOOSEapp.Commands.Append.IsLoopEnd*
+  name: IsLoopEnd
+  href: api/BOOSEapp.Commands.Append.html#BOOSEapp_Commands_Append_IsLoopEnd_
+  commentId: Overload:BOOSEapp.Commands.Append.IsLoopEnd
+  isSpec: "True"
+  fullName: BOOSEapp.Commands.Append.IsLoopEnd
+  nameWithType: Append.IsLoopEnd
+- uid: BOOSEapp.Commands.Append.IsMethodEnd
+  name: IsMethodEnd
+  href: api/BOOSEapp.Commands.Append.html#BOOSEapp_Commands_Append_IsMethodEnd
+  commentId: P:BOOSEapp.Commands.Append.IsMethodEnd
+  fullName: BOOSEapp.Commands.Append.IsMethodEnd
+  nameWithType: Append.IsMethodEnd
+- uid: BOOSEapp.Commands.Append.IsMethodEnd*
+  name: IsMethodEnd
+  href: api/BOOSEapp.Commands.Append.html#BOOSEapp_Commands_Append_IsMethodEnd_
+  commentId: Overload:BOOSEapp.Commands.Append.IsMethodEnd
+  isSpec: "True"
+  fullName: BOOSEapp.Commands.Append.IsMethodEnd
+  nameWithType: Append.IsMethodEnd
+- uid: BOOSEapp.Commands.Append.MatchingIndex
+  name: MatchingIndex
+  href: api/BOOSEapp.Commands.Append.html#BOOSEapp_Commands_Append_MatchingIndex
+  commentId: P:BOOSEapp.Commands.Append.MatchingIndex
+  fullName: BOOSEapp.Commands.Append.MatchingIndex
+  nameWithType: Append.MatchingIndex
+- uid: BOOSEapp.Commands.Append.MatchingIndex*
+  name: MatchingIndex
+  href: api/BOOSEapp.Commands.Append.html#BOOSEapp_Commands_Append_MatchingIndex_
+  commentId: Overload:BOOSEapp.Commands.Append.MatchingIndex
+  isSpec: "True"
+  fullName: BOOSEapp.Commands.Append.MatchingIndex
+  nameWithType: Append.MatchingIndex
+- uid: BOOSEapp.Commands.Appfor
+  name: Appfor
+  href: api/BOOSEapp.Commands.Appfor.html
+  commentId: T:BOOSEapp.Commands.Appfor
+  fullName: BOOSEapp.Commands.Appfor
+  nameWithType: Appfor
+- uid: BOOSEapp.Commands.Appfor.#ctor(System.String)
+  name: Appfor(string)
+  href: api/BOOSEapp.Commands.Appfor.html#BOOSEapp_Commands_Appfor__ctor_System_String_
+  commentId: M:BOOSEapp.Commands.Appfor.#ctor(System.String)
+  name.vb: New(String)
+  fullName: BOOSEapp.Commands.Appfor.Appfor(string)
+  fullName.vb: BOOSEapp.Commands.Appfor.New(String)
+  nameWithType: Appfor.Appfor(string)
+  nameWithType.vb: Appfor.New(String)
+- uid: BOOSEapp.Commands.Appfor.#ctor*
+  name: Appfor
+  href: api/BOOSEapp.Commands.Appfor.html#BOOSEapp_Commands_Appfor__ctor_
+  commentId: Overload:BOOSEapp.Commands.Appfor.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BOOSEapp.Commands.Appfor.Appfor
+  fullName.vb: BOOSEapp.Commands.Appfor.New
+  nameWithType: Appfor.Appfor
+  nameWithType.vb: Appfor.New
+- uid: BOOSEapp.Commands.Appfor.EndIndex
+  name: EndIndex
+  href: api/BOOSEapp.Commands.Appfor.html#BOOSEapp_Commands_Appfor_EndIndex
+  commentId: P:BOOSEapp.Commands.Appfor.EndIndex
+  fullName: BOOSEapp.Commands.Appfor.EndIndex
+  nameWithType: Appfor.EndIndex
+- uid: BOOSEapp.Commands.Appfor.EndIndex*
+  name: EndIndex
+  href: api/BOOSEapp.Commands.Appfor.html#BOOSEapp_Commands_Appfor_EndIndex_
+  commentId: Overload:BOOSEapp.Commands.Appfor.EndIndex
+  isSpec: "True"
+  fullName: BOOSEapp.Commands.Appfor.EndIndex
+  nameWithType: Appfor.EndIndex
+- uid: BOOSEapp.Commands.Appfor.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  name: Execute(ExecutionContext)
+  href: api/BOOSEapp.Commands.Appfor.html#BOOSEapp_Commands_Appfor_Execute_BOOSEapp_Interpreter_ExecutionContext_
+  commentId: M:BOOSEapp.Commands.Appfor.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  fullName: BOOSEapp.Commands.Appfor.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  nameWithType: Appfor.Execute(ExecutionContext)
+- uid: BOOSEapp.Commands.Appfor.Execute*
+  name: Execute
+  href: api/BOOSEapp.Commands.Appfor.html#BOOSEapp_Commands_Appfor_Execute_
+  commentId: Overload:BOOSEapp.Commands.Appfor.Execute
+  isSpec: "True"
+  fullName: BOOSEapp.Commands.Appfor.Execute
+  nameWithType: Appfor.Execute
+- uid: BOOSEapp.Commands.Appif
+  name: Appif
+  href: api/BOOSEapp.Commands.Appif.html
+  commentId: T:BOOSEapp.Commands.Appif
+  fullName: BOOSEapp.Commands.Appif
+  nameWithType: Appif
+- uid: BOOSEapp.Commands.Appif.#ctor(System.String)
+  name: Appif(string)
+  href: api/BOOSEapp.Commands.Appif.html#BOOSEapp_Commands_Appif__ctor_System_String_
+  commentId: M:BOOSEapp.Commands.Appif.#ctor(System.String)
+  name.vb: New(String)
+  fullName: BOOSEapp.Commands.Appif.Appif(string)
+  fullName.vb: BOOSEapp.Commands.Appif.New(String)
+  nameWithType: Appif.Appif(string)
+  nameWithType.vb: Appif.New(String)
+- uid: BOOSEapp.Commands.Appif.#ctor*
+  name: Appif
+  href: api/BOOSEapp.Commands.Appif.html#BOOSEapp_Commands_Appif__ctor_
+  commentId: Overload:BOOSEapp.Commands.Appif.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BOOSEapp.Commands.Appif.Appif
+  fullName.vb: BOOSEapp.Commands.Appif.New
+  nameWithType: Appif.Appif
+  nameWithType.vb: Appif.New
+- uid: BOOSEapp.Commands.Appif.EndIndex
+  name: EndIndex
+  href: api/BOOSEapp.Commands.Appif.html#BOOSEapp_Commands_Appif_EndIndex
+  commentId: P:BOOSEapp.Commands.Appif.EndIndex
+  fullName: BOOSEapp.Commands.Appif.EndIndex
+  nameWithType: Appif.EndIndex
+- uid: BOOSEapp.Commands.Appif.EndIndex*
+  name: EndIndex
+  href: api/BOOSEapp.Commands.Appif.html#BOOSEapp_Commands_Appif_EndIndex_
+  commentId: Overload:BOOSEapp.Commands.Appif.EndIndex
+  isSpec: "True"
+  fullName: BOOSEapp.Commands.Appif.EndIndex
+  nameWithType: Appif.EndIndex
+- uid: BOOSEapp.Commands.Appif.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  name: Execute(ExecutionContext)
+  href: api/BOOSEapp.Commands.Appif.html#BOOSEapp_Commands_Appif_Execute_BOOSEapp_Interpreter_ExecutionContext_
+  commentId: M:BOOSEapp.Commands.Appif.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  fullName: BOOSEapp.Commands.Appif.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  nameWithType: Appif.Execute(ExecutionContext)
+- uid: BOOSEapp.Commands.Appif.Execute*
+  name: Execute
+  href: api/BOOSEapp.Commands.Appif.html#BOOSEapp_Commands_Appif_Execute_
+  commentId: Overload:BOOSEapp.Commands.Appif.Execute
+  isSpec: "True"
+  fullName: BOOSEapp.Commands.Appif.Execute
+  nameWithType: Appif.Execute
+- uid: BOOSEapp.Commands.Apppeek
+  name: Apppeek
+  href: api/BOOSEapp.Commands.Apppeek.html
+  commentId: T:BOOSEapp.Commands.Apppeek
+  fullName: BOOSEapp.Commands.Apppeek
+  nameWithType: Apppeek
+- uid: BOOSEapp.Commands.Apppeek.#ctor(System.String)
+  name: Apppeek(string)
+  href: api/BOOSEapp.Commands.Apppeek.html#BOOSEapp_Commands_Apppeek__ctor_System_String_
+  commentId: M:BOOSEapp.Commands.Apppeek.#ctor(System.String)
+  name.vb: New(String)
+  fullName: BOOSEapp.Commands.Apppeek.Apppeek(string)
+  fullName.vb: BOOSEapp.Commands.Apppeek.New(String)
+  nameWithType: Apppeek.Apppeek(string)
+  nameWithType.vb: Apppeek.New(String)
+- uid: BOOSEapp.Commands.Apppeek.#ctor*
+  name: Apppeek
+  href: api/BOOSEapp.Commands.Apppeek.html#BOOSEapp_Commands_Apppeek__ctor_
+  commentId: Overload:BOOSEapp.Commands.Apppeek.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BOOSEapp.Commands.Apppeek.Apppeek
+  fullName.vb: BOOSEapp.Commands.Apppeek.New
+  nameWithType: Apppeek.Apppeek
+  nameWithType.vb: Apppeek.New
+- uid: BOOSEapp.Commands.Apppeek.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  name: Execute(ExecutionContext)
+  href: api/BOOSEapp.Commands.Apppeek.html#BOOSEapp_Commands_Apppeek_Execute_BOOSEapp_Interpreter_ExecutionContext_
+  commentId: M:BOOSEapp.Commands.Apppeek.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  fullName: BOOSEapp.Commands.Apppeek.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  nameWithType: Apppeek.Execute(ExecutionContext)
+- uid: BOOSEapp.Commands.Apppeek.Execute*
+  name: Execute
+  href: api/BOOSEapp.Commands.Apppeek.html#BOOSEapp_Commands_Apppeek_Execute_
+  commentId: Overload:BOOSEapp.Commands.Apppeek.Execute
+  isSpec: "True"
+  fullName: BOOSEapp.Commands.Apppeek.Execute
+  nameWithType: Apppeek.Execute
+- uid: BOOSEapp.Commands.Apppoke
+  name: Apppoke
+  href: api/BOOSEapp.Commands.Apppoke.html
+  commentId: T:BOOSEapp.Commands.Apppoke
+  fullName: BOOSEapp.Commands.Apppoke
+  nameWithType: Apppoke
+- uid: BOOSEapp.Commands.Apppoke.#ctor(System.String)
+  name: Apppoke(string)
+  href: api/BOOSEapp.Commands.Apppoke.html#BOOSEapp_Commands_Apppoke__ctor_System_String_
+  commentId: M:BOOSEapp.Commands.Apppoke.#ctor(System.String)
+  name.vb: New(String)
+  fullName: BOOSEapp.Commands.Apppoke.Apppoke(string)
+  fullName.vb: BOOSEapp.Commands.Apppoke.New(String)
+  nameWithType: Apppoke.Apppoke(string)
+  nameWithType.vb: Apppoke.New(String)
+- uid: BOOSEapp.Commands.Apppoke.#ctor*
+  name: Apppoke
+  href: api/BOOSEapp.Commands.Apppoke.html#BOOSEapp_Commands_Apppoke__ctor_
+  commentId: Overload:BOOSEapp.Commands.Apppoke.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BOOSEapp.Commands.Apppoke.Apppoke
+  fullName.vb: BOOSEapp.Commands.Apppoke.New
+  nameWithType: Apppoke.Apppoke
+  nameWithType.vb: Apppoke.New
+- uid: BOOSEapp.Commands.Apppoke.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  name: Execute(ExecutionContext)
+  href: api/BOOSEapp.Commands.Apppoke.html#BOOSEapp_Commands_Apppoke_Execute_BOOSEapp_Interpreter_ExecutionContext_
+  commentId: M:BOOSEapp.Commands.Apppoke.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  fullName: BOOSEapp.Commands.Apppoke.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  nameWithType: Apppoke.Execute(ExecutionContext)
+- uid: BOOSEapp.Commands.Apppoke.Execute*
+  name: Execute
+  href: api/BOOSEapp.Commands.Apppoke.html#BOOSEapp_Commands_Apppoke_Execute_
+  commentId: Overload:BOOSEapp.Commands.Apppoke.Execute
+  isSpec: "True"
+  fullName: BOOSEapp.Commands.Apppoke.Execute
+  nameWithType: Apppoke.Execute
+- uid: BOOSEapp.Commands.Appwhile
+  name: Appwhile
+  href: api/BOOSEapp.Commands.Appwhile.html
+  commentId: T:BOOSEapp.Commands.Appwhile
+  fullName: BOOSEapp.Commands.Appwhile
+  nameWithType: Appwhile
+- uid: BOOSEapp.Commands.Appwhile.#ctor(System.String)
+  name: Appwhile(string)
+  href: api/BOOSEapp.Commands.Appwhile.html#BOOSEapp_Commands_Appwhile__ctor_System_String_
+  commentId: M:BOOSEapp.Commands.Appwhile.#ctor(System.String)
+  name.vb: New(String)
+  fullName: BOOSEapp.Commands.Appwhile.Appwhile(string)
+  fullName.vb: BOOSEapp.Commands.Appwhile.New(String)
+  nameWithType: Appwhile.Appwhile(string)
+  nameWithType.vb: Appwhile.New(String)
+- uid: BOOSEapp.Commands.Appwhile.#ctor*
+  name: Appwhile
+  href: api/BOOSEapp.Commands.Appwhile.html#BOOSEapp_Commands_Appwhile__ctor_
+  commentId: Overload:BOOSEapp.Commands.Appwhile.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BOOSEapp.Commands.Appwhile.Appwhile
+  fullName.vb: BOOSEapp.Commands.Appwhile.New
+  nameWithType: Appwhile.Appwhile
+  nameWithType.vb: Appwhile.New
+- uid: BOOSEapp.Commands.Appwhile.ConditionExpr
+  name: ConditionExpr
+  href: api/BOOSEapp.Commands.Appwhile.html#BOOSEapp_Commands_Appwhile_ConditionExpr
+  commentId: P:BOOSEapp.Commands.Appwhile.ConditionExpr
+  fullName: BOOSEapp.Commands.Appwhile.ConditionExpr
+  nameWithType: Appwhile.ConditionExpr
+- uid: BOOSEapp.Commands.Appwhile.ConditionExpr*
+  name: ConditionExpr
+  href: api/BOOSEapp.Commands.Appwhile.html#BOOSEapp_Commands_Appwhile_ConditionExpr_
+  commentId: Overload:BOOSEapp.Commands.Appwhile.ConditionExpr
+  isSpec: "True"
+  fullName: BOOSEapp.Commands.Appwhile.ConditionExpr
+  nameWithType: Appwhile.ConditionExpr
+- uid: BOOSEapp.Commands.Appwhile.EndIndex
+  name: EndIndex
+  href: api/BOOSEapp.Commands.Appwhile.html#BOOSEapp_Commands_Appwhile_EndIndex
+  commentId: P:BOOSEapp.Commands.Appwhile.EndIndex
+  fullName: BOOSEapp.Commands.Appwhile.EndIndex
+  nameWithType: Appwhile.EndIndex
+- uid: BOOSEapp.Commands.Appwhile.EndIndex*
+  name: EndIndex
+  href: api/BOOSEapp.Commands.Appwhile.html#BOOSEapp_Commands_Appwhile_EndIndex_
+  commentId: Overload:BOOSEapp.Commands.Appwhile.EndIndex
+  isSpec: "True"
+  fullName: BOOSEapp.Commands.Appwhile.EndIndex
+  nameWithType: Appwhile.EndIndex
+- uid: BOOSEapp.Commands.Appwhile.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  name: Execute(ExecutionContext)
+  href: api/BOOSEapp.Commands.Appwhile.html#BOOSEapp_Commands_Appwhile_Execute_BOOSEapp_Interpreter_ExecutionContext_
+  commentId: M:BOOSEapp.Commands.Appwhile.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  fullName: BOOSEapp.Commands.Appwhile.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  nameWithType: Appwhile.Execute(ExecutionContext)
+- uid: BOOSEapp.Commands.Appwhile.Execute*
+  name: Execute
+  href: api/BOOSEapp.Commands.Appwhile.html#BOOSEapp_Commands_Appwhile_Execute_
+  commentId: Overload:BOOSEapp.Commands.Appwhile.Execute
+  isSpec: "True"
+  fullName: BOOSEapp.Commands.Appwhile.Execute
+  nameWithType: Appwhile.Execute
+- uid: BOOSEapp.Commands.MyFillCommand
+  name: MyFillCommand
+  href: api/BOOSEapp.Commands.MyFillCommand.html
+  commentId: T:BOOSEapp.Commands.MyFillCommand
+  fullName: BOOSEapp.Commands.MyFillCommand
+  nameWithType: MyFillCommand
+- uid: BOOSEapp.Commands.MyFillCommand.#ctor(System.String)
+  name: MyFillCommand(string)
+  href: api/BOOSEapp.Commands.MyFillCommand.html#BOOSEapp_Commands_MyFillCommand__ctor_System_String_
+  commentId: M:BOOSEapp.Commands.MyFillCommand.#ctor(System.String)
+  name.vb: New(String)
+  fullName: BOOSEapp.Commands.MyFillCommand.MyFillCommand(string)
+  fullName.vb: BOOSEapp.Commands.MyFillCommand.New(String)
+  nameWithType: MyFillCommand.MyFillCommand(string)
+  nameWithType.vb: MyFillCommand.New(String)
+- uid: BOOSEapp.Commands.MyFillCommand.#ctor*
+  name: MyFillCommand
+  href: api/BOOSEapp.Commands.MyFillCommand.html#BOOSEapp_Commands_MyFillCommand__ctor_
+  commentId: Overload:BOOSEapp.Commands.MyFillCommand.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BOOSEapp.Commands.MyFillCommand.MyFillCommand
+  fullName.vb: BOOSEapp.Commands.MyFillCommand.New
+  nameWithType: MyFillCommand.MyFillCommand
+  nameWithType.vb: MyFillCommand.New
+- uid: BOOSEapp.Commands.MyFillCommand.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  name: Execute(ExecutionContext)
+  href: api/BOOSEapp.Commands.MyFillCommand.html#BOOSEapp_Commands_MyFillCommand_Execute_BOOSEapp_Interpreter_ExecutionContext_
+  commentId: M:BOOSEapp.Commands.MyFillCommand.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  fullName: BOOSEapp.Commands.MyFillCommand.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  nameWithType: MyFillCommand.Execute(ExecutionContext)
+- uid: BOOSEapp.Commands.MyFillCommand.Execute*
+  name: Execute
+  href: api/BOOSEapp.Commands.MyFillCommand.html#BOOSEapp_Commands_MyFillCommand_Execute_
+  commentId: Overload:BOOSEapp.Commands.MyFillCommand.Execute
+  isSpec: "True"
+  fullName: BOOSEapp.Commands.MyFillCommand.Execute
+  nameWithType: MyFillCommand.Execute
+- uid: BOOSEapp.Commands.MyIntAssignCommand
+  name: MyIntAssignCommand
+  href: api/BOOSEapp.Commands.MyIntAssignCommand.html
+  commentId: T:BOOSEapp.Commands.MyIntAssignCommand
+  fullName: BOOSEapp.Commands.MyIntAssignCommand
+  nameWithType: MyIntAssignCommand
+- uid: BOOSEapp.Commands.MyIntAssignCommand.#ctor(System.String,System.String)
+  name: MyIntAssignCommand(string, string)
+  href: api/BOOSEapp.Commands.MyIntAssignCommand.html#BOOSEapp_Commands_MyIntAssignCommand__ctor_System_String_System_String_
+  commentId: M:BOOSEapp.Commands.MyIntAssignCommand.#ctor(System.String,System.String)
+  name.vb: New(String, String)
+  fullName: BOOSEapp.Commands.MyIntAssignCommand.MyIntAssignCommand(string, string)
+  fullName.vb: BOOSEapp.Commands.MyIntAssignCommand.New(String, String)
+  nameWithType: MyIntAssignCommand.MyIntAssignCommand(string, string)
+  nameWithType.vb: MyIntAssignCommand.New(String, String)
+- uid: BOOSEapp.Commands.MyIntAssignCommand.#ctor*
+  name: MyIntAssignCommand
+  href: api/BOOSEapp.Commands.MyIntAssignCommand.html#BOOSEapp_Commands_MyIntAssignCommand__ctor_
+  commentId: Overload:BOOSEapp.Commands.MyIntAssignCommand.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BOOSEapp.Commands.MyIntAssignCommand.MyIntAssignCommand
+  fullName.vb: BOOSEapp.Commands.MyIntAssignCommand.New
+  nameWithType: MyIntAssignCommand.MyIntAssignCommand
+  nameWithType.vb: MyIntAssignCommand.New
+- uid: BOOSEapp.Commands.MyIntAssignCommand.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  name: Execute(ExecutionContext)
+  href: api/BOOSEapp.Commands.MyIntAssignCommand.html#BOOSEapp_Commands_MyIntAssignCommand_Execute_BOOSEapp_Interpreter_ExecutionContext_
+  commentId: M:BOOSEapp.Commands.MyIntAssignCommand.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  fullName: BOOSEapp.Commands.MyIntAssignCommand.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  nameWithType: MyIntAssignCommand.Execute(ExecutionContext)
+- uid: BOOSEapp.Commands.MyIntAssignCommand.Execute*
+  name: Execute
+  href: api/BOOSEapp.Commands.MyIntAssignCommand.html#BOOSEapp_Commands_MyIntAssignCommand_Execute_
+  commentId: Overload:BOOSEapp.Commands.MyIntAssignCommand.Execute
+  isSpec: "True"
+  fullName: BOOSEapp.Commands.MyIntAssignCommand.Execute
+  nameWithType: MyIntAssignCommand.Execute
+- uid: BOOSEapp.Commands.MyRealAssignCommand
+  name: MyRealAssignCommand
+  href: api/BOOSEapp.Commands.MyRealAssignCommand.html
+  commentId: T:BOOSEapp.Commands.MyRealAssignCommand
+  fullName: BOOSEapp.Commands.MyRealAssignCommand
+  nameWithType: MyRealAssignCommand
+- uid: BOOSEapp.Commands.MyRealAssignCommand.#ctor(System.String,System.String)
+  name: MyRealAssignCommand(string, string)
+  href: api/BOOSEapp.Commands.MyRealAssignCommand.html#BOOSEapp_Commands_MyRealAssignCommand__ctor_System_String_System_String_
+  commentId: M:BOOSEapp.Commands.MyRealAssignCommand.#ctor(System.String,System.String)
+  name.vb: New(String, String)
+  fullName: BOOSEapp.Commands.MyRealAssignCommand.MyRealAssignCommand(string, string)
+  fullName.vb: BOOSEapp.Commands.MyRealAssignCommand.New(String, String)
+  nameWithType: MyRealAssignCommand.MyRealAssignCommand(string, string)
+  nameWithType.vb: MyRealAssignCommand.New(String, String)
+- uid: BOOSEapp.Commands.MyRealAssignCommand.#ctor*
+  name: MyRealAssignCommand
+  href: api/BOOSEapp.Commands.MyRealAssignCommand.html#BOOSEapp_Commands_MyRealAssignCommand__ctor_
+  commentId: Overload:BOOSEapp.Commands.MyRealAssignCommand.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BOOSEapp.Commands.MyRealAssignCommand.MyRealAssignCommand
+  fullName.vb: BOOSEapp.Commands.MyRealAssignCommand.New
+  nameWithType: MyRealAssignCommand.MyRealAssignCommand
+  nameWithType.vb: MyRealAssignCommand.New
+- uid: BOOSEapp.Commands.MyRealAssignCommand.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  name: Execute(ExecutionContext)
+  href: api/BOOSEapp.Commands.MyRealAssignCommand.html#BOOSEapp_Commands_MyRealAssignCommand_Execute_BOOSEapp_Interpreter_ExecutionContext_
+  commentId: M:BOOSEapp.Commands.MyRealAssignCommand.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  fullName: BOOSEapp.Commands.MyRealAssignCommand.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  nameWithType: MyRealAssignCommand.Execute(ExecutionContext)
+- uid: BOOSEapp.Commands.MyRealAssignCommand.Execute*
+  name: Execute
+  href: api/BOOSEapp.Commands.MyRealAssignCommand.html#BOOSEapp_Commands_MyRealAssignCommand_Execute_
+  commentId: Overload:BOOSEapp.Commands.MyRealAssignCommand.Execute
+  isSpec: "True"
+  fullName: BOOSEapp.Commands.MyRealAssignCommand.Execute
+  nameWithType: MyRealAssignCommand.Execute
+- uid: BOOSEapp.Commands.MyTriangleCommand
+  name: MyTriangleCommand
+  href: api/BOOSEapp.Commands.MyTriangleCommand.html
+  commentId: T:BOOSEapp.Commands.MyTriangleCommand
+  fullName: BOOSEapp.Commands.MyTriangleCommand
+  nameWithType: MyTriangleCommand
+- uid: BOOSEapp.Commands.MyTriangleCommand.#ctor(System.String)
+  name: MyTriangleCommand(string)
+  href: api/BOOSEapp.Commands.MyTriangleCommand.html#BOOSEapp_Commands_MyTriangleCommand__ctor_System_String_
+  commentId: M:BOOSEapp.Commands.MyTriangleCommand.#ctor(System.String)
+  name.vb: New(String)
+  fullName: BOOSEapp.Commands.MyTriangleCommand.MyTriangleCommand(string)
+  fullName.vb: BOOSEapp.Commands.MyTriangleCommand.New(String)
+  nameWithType: MyTriangleCommand.MyTriangleCommand(string)
+  nameWithType.vb: MyTriangleCommand.New(String)
+- uid: BOOSEapp.Commands.MyTriangleCommand.#ctor*
+  name: MyTriangleCommand
+  href: api/BOOSEapp.Commands.MyTriangleCommand.html#BOOSEapp_Commands_MyTriangleCommand__ctor_
+  commentId: Overload:BOOSEapp.Commands.MyTriangleCommand.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BOOSEapp.Commands.MyTriangleCommand.MyTriangleCommand
+  fullName.vb: BOOSEapp.Commands.MyTriangleCommand.New
+  nameWithType: MyTriangleCommand.MyTriangleCommand
+  nameWithType.vb: MyTriangleCommand.New
+- uid: BOOSEapp.Commands.MyTriangleCommand.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  name: Execute(ExecutionContext)
+  href: api/BOOSEapp.Commands.MyTriangleCommand.html#BOOSEapp_Commands_MyTriangleCommand_Execute_BOOSEapp_Interpreter_ExecutionContext_
+  commentId: M:BOOSEapp.Commands.MyTriangleCommand.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  fullName: BOOSEapp.Commands.MyTriangleCommand.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  nameWithType: MyTriangleCommand.Execute(ExecutionContext)
+- uid: BOOSEapp.Commands.MyTriangleCommand.Execute*
+  name: Execute
+  href: api/BOOSEapp.Commands.MyTriangleCommand.html#BOOSEapp_Commands_MyTriangleCommand_Execute_
+  commentId: Overload:BOOSEapp.Commands.MyTriangleCommand.Execute
+  isSpec: "True"
+  fullName: BOOSEapp.Commands.MyTriangleCommand.Execute
+  nameWithType: MyTriangleCommand.Execute
+- uid: BOOSEapp.FileTypeChoice
+  name: FileTypeChoice
+  href: api/BOOSEapp.FileTypeChoice.html
+  commentId: T:BOOSEapp.FileTypeChoice
+  fullName: BOOSEapp.FileTypeChoice
+  nameWithType: FileTypeChoice
+- uid: BOOSEapp.FileTypeChoice.Cancel
+  name: Cancel
+  href: api/BOOSEapp.FileTypeChoice.html#BOOSEapp_FileTypeChoice_Cancel
+  commentId: F:BOOSEapp.FileTypeChoice.Cancel
+  fullName: BOOSEapp.FileTypeChoice.Cancel
+  nameWithType: FileTypeChoice.Cancel
+- uid: BOOSEapp.FileTypeChoice.Code
+  name: Code
+  href: api/BOOSEapp.FileTypeChoice.html#BOOSEapp_FileTypeChoice_Code
+  commentId: F:BOOSEapp.FileTypeChoice.Code
+  fullName: BOOSEapp.FileTypeChoice.Code
+  nameWithType: FileTypeChoice.Code
+- uid: BOOSEapp.FileTypeChoice.Image
+  name: Image
+  href: api/BOOSEapp.FileTypeChoice.html#BOOSEapp_FileTypeChoice_Image
+  commentId: F:BOOSEapp.FileTypeChoice.Image
+  fullName: BOOSEapp.FileTypeChoice.Image
+  nameWithType: FileTypeChoice.Image
+- uid: BOOSEapp.FileTypeDialog
+  name: FileTypeDialog
+  href: api/BOOSEapp.FileTypeDialog.html
+  commentId: T:BOOSEapp.FileTypeDialog
+  fullName: BOOSEapp.FileTypeDialog
+  nameWithType: FileTypeDialog
+- uid: BOOSEapp.FileTypeDialog.#ctor(System.String)
+  name: FileTypeDialog(string)
+  href: api/BOOSEapp.FileTypeDialog.html#BOOSEapp_FileTypeDialog__ctor_System_String_
+  commentId: M:BOOSEapp.FileTypeDialog.#ctor(System.String)
+  name.vb: New(String)
+  fullName: BOOSEapp.FileTypeDialog.FileTypeDialog(string)
+  fullName.vb: BOOSEapp.FileTypeDialog.New(String)
+  nameWithType: FileTypeDialog.FileTypeDialog(string)
+  nameWithType.vb: FileTypeDialog.New(String)
+- uid: BOOSEapp.FileTypeDialog.#ctor*
+  name: FileTypeDialog
+  href: api/BOOSEapp.FileTypeDialog.html#BOOSEapp_FileTypeDialog__ctor_
+  commentId: Overload:BOOSEapp.FileTypeDialog.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BOOSEapp.FileTypeDialog.FileTypeDialog
+  fullName.vb: BOOSEapp.FileTypeDialog.New
+  nameWithType: FileTypeDialog.FileTypeDialog
+  nameWithType.vb: FileTypeDialog.New
+- uid: BOOSEapp.FileTypeDialog.SelectedChoice
+  name: SelectedChoice
+  href: api/BOOSEapp.FileTypeDialog.html#BOOSEapp_FileTypeDialog_SelectedChoice
+  commentId: P:BOOSEapp.FileTypeDialog.SelectedChoice
+  fullName: BOOSEapp.FileTypeDialog.SelectedChoice
+  nameWithType: FileTypeDialog.SelectedChoice
+- uid: BOOSEapp.FileTypeDialog.SelectedChoice*
+  name: SelectedChoice
+  href: api/BOOSEapp.FileTypeDialog.html#BOOSEapp_FileTypeDialog_SelectedChoice_
+  commentId: Overload:BOOSEapp.FileTypeDialog.SelectedChoice
+  isSpec: "True"
+  fullName: BOOSEapp.FileTypeDialog.SelectedChoice
+  nameWithType: FileTypeDialog.SelectedChoice
+- uid: BOOSEapp.FilledDrawStrategy
+  name: FilledDrawStrategy
+  href: api/BOOSEapp.FilledDrawStrategy.html
+  commentId: T:BOOSEapp.FilledDrawStrategy
+  fullName: BOOSEapp.FilledDrawStrategy
+  nameWithType: FilledDrawStrategy
+- uid: BOOSEapp.FilledDrawStrategy.DrawCircle(BOOSEapp.AppCanvas,System.Int32)
+  name: DrawCircle(AppCanvas, int)
+  href: api/BOOSEapp.FilledDrawStrategy.html#BOOSEapp_FilledDrawStrategy_DrawCircle_BOOSEapp_AppCanvas_System_Int32_
+  commentId: M:BOOSEapp.FilledDrawStrategy.DrawCircle(BOOSEapp.AppCanvas,System.Int32)
+  name.vb: DrawCircle(AppCanvas, Integer)
+  fullName: BOOSEapp.FilledDrawStrategy.DrawCircle(BOOSEapp.AppCanvas, int)
+  fullName.vb: BOOSEapp.FilledDrawStrategy.DrawCircle(BOOSEapp.AppCanvas, Integer)
+  nameWithType: FilledDrawStrategy.DrawCircle(AppCanvas, int)
+  nameWithType.vb: FilledDrawStrategy.DrawCircle(AppCanvas, Integer)
+- uid: BOOSEapp.FilledDrawStrategy.DrawCircle*
+  name: DrawCircle
+  href: api/BOOSEapp.FilledDrawStrategy.html#BOOSEapp_FilledDrawStrategy_DrawCircle_
+  commentId: Overload:BOOSEapp.FilledDrawStrategy.DrawCircle
+  isSpec: "True"
+  fullName: BOOSEapp.FilledDrawStrategy.DrawCircle
+  nameWithType: FilledDrawStrategy.DrawCircle
+- uid: BOOSEapp.FilledDrawStrategy.DrawRect(BOOSEapp.AppCanvas,System.Int32,System.Int32)
+  name: DrawRect(AppCanvas, int, int)
+  href: api/BOOSEapp.FilledDrawStrategy.html#BOOSEapp_FilledDrawStrategy_DrawRect_BOOSEapp_AppCanvas_System_Int32_System_Int32_
+  commentId: M:BOOSEapp.FilledDrawStrategy.DrawRect(BOOSEapp.AppCanvas,System.Int32,System.Int32)
+  name.vb: DrawRect(AppCanvas, Integer, Integer)
+  fullName: BOOSEapp.FilledDrawStrategy.DrawRect(BOOSEapp.AppCanvas, int, int)
+  fullName.vb: BOOSEapp.FilledDrawStrategy.DrawRect(BOOSEapp.AppCanvas, Integer, Integer)
+  nameWithType: FilledDrawStrategy.DrawRect(AppCanvas, int, int)
+  nameWithType.vb: FilledDrawStrategy.DrawRect(AppCanvas, Integer, Integer)
+- uid: BOOSEapp.FilledDrawStrategy.DrawRect*
+  name: DrawRect
+  href: api/BOOSEapp.FilledDrawStrategy.html#BOOSEapp_FilledDrawStrategy_DrawRect_
+  commentId: Overload:BOOSEapp.FilledDrawStrategy.DrawRect
+  isSpec: "True"
+  fullName: BOOSEapp.FilledDrawStrategy.DrawRect
+  nameWithType: FilledDrawStrategy.DrawRect
+- uid: BOOSEapp.Form1
+  name: Form1
+  href: api/BOOSEapp.Form1.html
+  commentId: T:BOOSEapp.Form1
+  fullName: BOOSEapp.Form1
+  nameWithType: Form1
+- uid: BOOSEapp.Form1.#ctor
+  name: Form1()
+  href: api/BOOSEapp.Form1.html#BOOSEapp_Form1__ctor
+  commentId: M:BOOSEapp.Form1.#ctor
+  name.vb: New()
+  fullName: BOOSEapp.Form1.Form1()
+  fullName.vb: BOOSEapp.Form1.New()
+  nameWithType: Form1.Form1()
+  nameWithType.vb: Form1.New()
+- uid: BOOSEapp.Form1.#ctor*
+  name: Form1
+  href: api/BOOSEapp.Form1.html#BOOSEapp_Form1__ctor_
+  commentId: Overload:BOOSEapp.Form1.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BOOSEapp.Form1.Form1
+  fullName.vb: BOOSEapp.Form1.New
+  nameWithType: Form1.Form1
+  nameWithType.vb: Form1.New
+- uid: BOOSEapp.Form1.Dispose(System.Boolean)
+  name: Dispose(bool)
+  href: api/BOOSEapp.Form1.html#BOOSEapp_Form1_Dispose_System_Boolean_
+  commentId: M:BOOSEapp.Form1.Dispose(System.Boolean)
+  name.vb: Dispose(Boolean)
+  fullName: BOOSEapp.Form1.Dispose(bool)
+  fullName.vb: BOOSEapp.Form1.Dispose(Boolean)
+  nameWithType: Form1.Dispose(bool)
+  nameWithType.vb: Form1.Dispose(Boolean)
+- uid: BOOSEapp.Form1.Dispose*
+  name: Dispose
+  href: api/BOOSEapp.Form1.html#BOOSEapp_Form1_Dispose_
+  commentId: Overload:BOOSEapp.Form1.Dispose
+  isSpec: "True"
+  fullName: BOOSEapp.Form1.Dispose
+  nameWithType: Form1.Dispose
+- uid: BOOSEapp.Form1.OnFormClosing(System.Windows.Forms.FormClosingEventArgs)
+  name: OnFormClosing(FormClosingEventArgs)
+  href: api/BOOSEapp.Form1.html#BOOSEapp_Form1_OnFormClosing_System_Windows_Forms_FormClosingEventArgs_
+  commentId: M:BOOSEapp.Form1.OnFormClosing(System.Windows.Forms.FormClosingEventArgs)
+  fullName: BOOSEapp.Form1.OnFormClosing(System.Windows.Forms.FormClosingEventArgs)
+  nameWithType: Form1.OnFormClosing(FormClosingEventArgs)
+- uid: BOOSEapp.Form1.OnFormClosing*
+  name: OnFormClosing
+  href: api/BOOSEapp.Form1.html#BOOSEapp_Form1_OnFormClosing_
+  commentId: Overload:BOOSEapp.Form1.OnFormClosing
+  isSpec: "True"
+  fullName: BOOSEapp.Form1.OnFormClosing
+  nameWithType: Form1.OnFormClosing
+- uid: BOOSEapp.IDrawStrategy
+  name: IDrawStrategy
+  href: api/BOOSEapp.IDrawStrategy.html
+  commentId: T:BOOSEapp.IDrawStrategy
+  fullName: BOOSEapp.IDrawStrategy
+  nameWithType: IDrawStrategy
+- uid: BOOSEapp.IDrawStrategy.DrawCircle(BOOSEapp.AppCanvas,System.Int32)
+  name: DrawCircle(AppCanvas, int)
+  href: api/BOOSEapp.IDrawStrategy.html#BOOSEapp_IDrawStrategy_DrawCircle_BOOSEapp_AppCanvas_System_Int32_
+  commentId: M:BOOSEapp.IDrawStrategy.DrawCircle(BOOSEapp.AppCanvas,System.Int32)
+  name.vb: DrawCircle(AppCanvas, Integer)
+  fullName: BOOSEapp.IDrawStrategy.DrawCircle(BOOSEapp.AppCanvas, int)
+  fullName.vb: BOOSEapp.IDrawStrategy.DrawCircle(BOOSEapp.AppCanvas, Integer)
+  nameWithType: IDrawStrategy.DrawCircle(AppCanvas, int)
+  nameWithType.vb: IDrawStrategy.DrawCircle(AppCanvas, Integer)
+- uid: BOOSEapp.IDrawStrategy.DrawCircle*
+  name: DrawCircle
+  href: api/BOOSEapp.IDrawStrategy.html#BOOSEapp_IDrawStrategy_DrawCircle_
+  commentId: Overload:BOOSEapp.IDrawStrategy.DrawCircle
+  isSpec: "True"
+  fullName: BOOSEapp.IDrawStrategy.DrawCircle
+  nameWithType: IDrawStrategy.DrawCircle
+- uid: BOOSEapp.IDrawStrategy.DrawRect(BOOSEapp.AppCanvas,System.Int32,System.Int32)
+  name: DrawRect(AppCanvas, int, int)
+  href: api/BOOSEapp.IDrawStrategy.html#BOOSEapp_IDrawStrategy_DrawRect_BOOSEapp_AppCanvas_System_Int32_System_Int32_
+  commentId: M:BOOSEapp.IDrawStrategy.DrawRect(BOOSEapp.AppCanvas,System.Int32,System.Int32)
+  name.vb: DrawRect(AppCanvas, Integer, Integer)
+  fullName: BOOSEapp.IDrawStrategy.DrawRect(BOOSEapp.AppCanvas, int, int)
+  fullName.vb: BOOSEapp.IDrawStrategy.DrawRect(BOOSEapp.AppCanvas, Integer, Integer)
+  nameWithType: IDrawStrategy.DrawRect(AppCanvas, int, int)
+  nameWithType.vb: IDrawStrategy.DrawRect(AppCanvas, Integer, Integer)
+- uid: BOOSEapp.IDrawStrategy.DrawRect*
+  name: DrawRect
+  href: api/BOOSEapp.IDrawStrategy.html#BOOSEapp_IDrawStrategy_DrawRect_
+  commentId: Overload:BOOSEapp.IDrawStrategy.DrawRect
+  isSpec: "True"
+  fullName: BOOSEapp.IDrawStrategy.DrawRect
+  nameWithType: IDrawStrategy.DrawRect
+- uid: BOOSEapp.Interpreter
+  name: BOOSEapp.Interpreter
+  href: api/BOOSEapp.Interpreter.html
+  commentId: N:BOOSEapp.Interpreter
+  fullName: BOOSEapp.Interpreter
+  nameWithType: BOOSEapp.Interpreter
+- uid: BOOSEapp.Interpreter.AppCommandFactory
+  name: AppCommandFactory
+  href: api/BOOSEapp.Interpreter.AppCommandFactory.html
+  commentId: T:BOOSEapp.Interpreter.AppCommandFactory
+  fullName: BOOSEapp.Interpreter.AppCommandFactory
+  nameWithType: AppCommandFactory
+- uid: BOOSEapp.Interpreter.AppCommandFactory.Create(System.String,System.String)
+  name: Create(string, string)
+  href: api/BOOSEapp.Interpreter.AppCommandFactory.html#BOOSEapp_Interpreter_AppCommandFactory_Create_System_String_System_String_
+  commentId: M:BOOSEapp.Interpreter.AppCommandFactory.Create(System.String,System.String)
+  name.vb: Create(String, String)
+  fullName: BOOSEapp.Interpreter.AppCommandFactory.Create(string, string)
+  fullName.vb: BOOSEapp.Interpreter.AppCommandFactory.Create(String, String)
+  nameWithType: AppCommandFactory.Create(string, string)
+  nameWithType.vb: AppCommandFactory.Create(String, String)
+- uid: BOOSEapp.Interpreter.AppCommandFactory.Create*
+  name: Create
+  href: api/BOOSEapp.Interpreter.AppCommandFactory.html#BOOSEapp_Interpreter_AppCommandFactory_Create_
+  commentId: Overload:BOOSEapp.Interpreter.AppCommandFactory.Create
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.AppCommandFactory.Create
+  nameWithType: AppCommandFactory.Create
+- uid: BOOSEapp.Interpreter.AppCommandFactory.UnknownCommand
+  name: AppCommandFactory.UnknownCommand
+  href: api/BOOSEapp.Interpreter.AppCommandFactory.UnknownCommand.html
+  commentId: T:BOOSEapp.Interpreter.AppCommandFactory.UnknownCommand
+  fullName: BOOSEapp.Interpreter.AppCommandFactory.UnknownCommand
+  nameWithType: AppCommandFactory.UnknownCommand
+- uid: BOOSEapp.Interpreter.AppCommandFactory.UnknownCommand.#ctor(System.String)
+  name: UnknownCommand(string)
+  href: api/BOOSEapp.Interpreter.AppCommandFactory.UnknownCommand.html#BOOSEapp_Interpreter_AppCommandFactory_UnknownCommand__ctor_System_String_
+  commentId: M:BOOSEapp.Interpreter.AppCommandFactory.UnknownCommand.#ctor(System.String)
+  name.vb: New(String)
+  fullName: BOOSEapp.Interpreter.AppCommandFactory.UnknownCommand.UnknownCommand(string)
+  fullName.vb: BOOSEapp.Interpreter.AppCommandFactory.UnknownCommand.New(String)
+  nameWithType: AppCommandFactory.UnknownCommand.UnknownCommand(string)
+  nameWithType.vb: AppCommandFactory.UnknownCommand.New(String)
+- uid: BOOSEapp.Interpreter.AppCommandFactory.UnknownCommand.#ctor*
+  name: UnknownCommand
+  href: api/BOOSEapp.Interpreter.AppCommandFactory.UnknownCommand.html#BOOSEapp_Interpreter_AppCommandFactory_UnknownCommand__ctor_
+  commentId: Overload:BOOSEapp.Interpreter.AppCommandFactory.UnknownCommand.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: BOOSEapp.Interpreter.AppCommandFactory.UnknownCommand.UnknownCommand
+  fullName.vb: BOOSEapp.Interpreter.AppCommandFactory.UnknownCommand.New
+  nameWithType: AppCommandFactory.UnknownCommand.UnknownCommand
+  nameWithType.vb: AppCommandFactory.UnknownCommand.New
+- uid: BOOSEapp.Interpreter.AppCommandFactory.UnknownCommand.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  name: Execute(ExecutionContext)
+  href: api/BOOSEapp.Interpreter.AppCommandFactory.UnknownCommand.html#BOOSEapp_Interpreter_AppCommandFactory_UnknownCommand_Execute_BOOSEapp_Interpreter_ExecutionContext_
+  commentId: M:BOOSEapp.Interpreter.AppCommandFactory.UnknownCommand.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  fullName: BOOSEapp.Interpreter.AppCommandFactory.UnknownCommand.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  nameWithType: AppCommandFactory.UnknownCommand.Execute(ExecutionContext)
+- uid: BOOSEapp.Interpreter.AppCommandFactory.UnknownCommand.Execute*
+  name: Execute
+  href: api/BOOSEapp.Interpreter.AppCommandFactory.UnknownCommand.html#BOOSEapp_Interpreter_AppCommandFactory_UnknownCommand_Execute_
+  commentId: Overload:BOOSEapp.Interpreter.AppCommandFactory.UnknownCommand.Execute
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.AppCommandFactory.UnknownCommand.Execute
+  nameWithType: AppCommandFactory.UnknownCommand.Execute
+- uid: BOOSEapp.Interpreter.AppParser
+  name: AppParser
+  href: api/BOOSEapp.Interpreter.AppParser.html
+  commentId: T:BOOSEapp.Interpreter.AppParser
+  fullName: BOOSEapp.Interpreter.AppParser
+  nameWithType: AppParser
+- uid: BOOSEapp.Interpreter.AppParser.Parse(System.String[],BOOSEapp.Interpreter.AppCommandFactory)
+  name: Parse(string[], AppCommandFactory)
+  href: api/BOOSEapp.Interpreter.AppParser.html#BOOSEapp_Interpreter_AppParser_Parse_System_String___BOOSEapp_Interpreter_AppCommandFactory_
+  commentId: M:BOOSEapp.Interpreter.AppParser.Parse(System.String[],BOOSEapp.Interpreter.AppCommandFactory)
+  name.vb: Parse(String(), AppCommandFactory)
+  fullName: BOOSEapp.Interpreter.AppParser.Parse(string[], BOOSEapp.Interpreter.AppCommandFactory)
+  fullName.vb: BOOSEapp.Interpreter.AppParser.Parse(String(), BOOSEapp.Interpreter.AppCommandFactory)
+  nameWithType: AppParser.Parse(string[], AppCommandFactory)
+  nameWithType.vb: AppParser.Parse(String(), AppCommandFactory)
+- uid: BOOSEapp.Interpreter.AppParser.Parse*
+  name: Parse
+  href: api/BOOSEapp.Interpreter.AppParser.html#BOOSEapp_Interpreter_AppParser_Parse_
+  commentId: Overload:BOOSEapp.Interpreter.AppParser.Parse
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.AppParser.Parse
+  nameWithType: AppParser.Parse
+- uid: BOOSEapp.Interpreter.ExecutionContext
+  name: ExecutionContext
+  href: api/BOOSEapp.Interpreter.ExecutionContext.html
+  commentId: T:BOOSEapp.Interpreter.ExecutionContext
+  fullName: BOOSEapp.Interpreter.ExecutionContext
+  nameWithType: ExecutionContext
+- uid: BOOSEapp.Interpreter.ExecutionContext.CallStack
+  name: CallStack
+  href: api/BOOSEapp.Interpreter.ExecutionContext.html#BOOSEapp_Interpreter_ExecutionContext_CallStack
+  commentId: P:BOOSEapp.Interpreter.ExecutionContext.CallStack
+  fullName: BOOSEapp.Interpreter.ExecutionContext.CallStack
+  nameWithType: ExecutionContext.CallStack
+- uid: BOOSEapp.Interpreter.ExecutionContext.CallStack*
+  name: CallStack
+  href: api/BOOSEapp.Interpreter.ExecutionContext.html#BOOSEapp_Interpreter_ExecutionContext_CallStack_
+  commentId: Overload:BOOSEapp.Interpreter.ExecutionContext.CallStack
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.ExecutionContext.CallStack
+  nameWithType: ExecutionContext.CallStack
+- uid: BOOSEapp.Interpreter.ExecutionContext.Canvas
+  name: Canvas
+  href: api/BOOSEapp.Interpreter.ExecutionContext.html#BOOSEapp_Interpreter_ExecutionContext_Canvas
+  commentId: P:BOOSEapp.Interpreter.ExecutionContext.Canvas
+  fullName: BOOSEapp.Interpreter.ExecutionContext.Canvas
+  nameWithType: ExecutionContext.Canvas
+- uid: BOOSEapp.Interpreter.ExecutionContext.Canvas*
+  name: Canvas
+  href: api/BOOSEapp.Interpreter.ExecutionContext.html#BOOSEapp_Interpreter_ExecutionContext_Canvas_
+  commentId: Overload:BOOSEapp.Interpreter.ExecutionContext.Canvas
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.ExecutionContext.Canvas
+  nameWithType: ExecutionContext.Canvas
+- uid: BOOSEapp.Interpreter.ExecutionContext.HasErrors
+  name: HasErrors
+  href: api/BOOSEapp.Interpreter.ExecutionContext.html#BOOSEapp_Interpreter_ExecutionContext_HasErrors
+  commentId: P:BOOSEapp.Interpreter.ExecutionContext.HasErrors
+  fullName: BOOSEapp.Interpreter.ExecutionContext.HasErrors
+  nameWithType: ExecutionContext.HasErrors
+- uid: BOOSEapp.Interpreter.ExecutionContext.HasErrors*
+  name: HasErrors
+  href: api/BOOSEapp.Interpreter.ExecutionContext.html#BOOSEapp_Interpreter_ExecutionContext_HasErrors_
+  commentId: Overload:BOOSEapp.Interpreter.ExecutionContext.HasErrors
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.ExecutionContext.HasErrors
+  nameWithType: ExecutionContext.HasErrors
+- uid: BOOSEapp.Interpreter.ExecutionContext.LogError
+  name: LogError
+  href: api/BOOSEapp.Interpreter.ExecutionContext.html#BOOSEapp_Interpreter_ExecutionContext_LogError
+  commentId: P:BOOSEapp.Interpreter.ExecutionContext.LogError
+  fullName: BOOSEapp.Interpreter.ExecutionContext.LogError
+  nameWithType: ExecutionContext.LogError
+- uid: BOOSEapp.Interpreter.ExecutionContext.LogError*
+  name: LogError
+  href: api/BOOSEapp.Interpreter.ExecutionContext.html#BOOSEapp_Interpreter_ExecutionContext_LogError_
+  commentId: Overload:BOOSEapp.Interpreter.ExecutionContext.LogError
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.ExecutionContext.LogError
+  nameWithType: ExecutionContext.LogError
+- uid: BOOSEapp.Interpreter.ExecutionContext.LogInfo
+  name: LogInfo
+  href: api/BOOSEapp.Interpreter.ExecutionContext.html#BOOSEapp_Interpreter_ExecutionContext_LogInfo
+  commentId: P:BOOSEapp.Interpreter.ExecutionContext.LogInfo
+  fullName: BOOSEapp.Interpreter.ExecutionContext.LogInfo
+  nameWithType: ExecutionContext.LogInfo
+- uid: BOOSEapp.Interpreter.ExecutionContext.LogInfo*
+  name: LogInfo
+  href: api/BOOSEapp.Interpreter.ExecutionContext.html#BOOSEapp_Interpreter_ExecutionContext_LogInfo_
+  commentId: Overload:BOOSEapp.Interpreter.ExecutionContext.LogInfo
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.ExecutionContext.LogInfo
+  nameWithType: ExecutionContext.LogInfo
+- uid: BOOSEapp.Interpreter.ExecutionContext.MethodTable
+  name: MethodTable
+  href: api/BOOSEapp.Interpreter.ExecutionContext.html#BOOSEapp_Interpreter_ExecutionContext_MethodTable
+  commentId: P:BOOSEapp.Interpreter.ExecutionContext.MethodTable
+  fullName: BOOSEapp.Interpreter.ExecutionContext.MethodTable
+  nameWithType: ExecutionContext.MethodTable
+- uid: BOOSEapp.Interpreter.ExecutionContext.MethodTable*
+  name: MethodTable
+  href: api/BOOSEapp.Interpreter.ExecutionContext.html#BOOSEapp_Interpreter_ExecutionContext_MethodTable_
+  commentId: Overload:BOOSEapp.Interpreter.ExecutionContext.MethodTable
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.ExecutionContext.MethodTable
+  nameWithType: ExecutionContext.MethodTable
+- uid: BOOSEapp.Interpreter.ExecutionContext.PC
+  name: PC
+  href: api/BOOSEapp.Interpreter.ExecutionContext.html#BOOSEapp_Interpreter_ExecutionContext_PC
+  commentId: P:BOOSEapp.Interpreter.ExecutionContext.PC
+  fullName: BOOSEapp.Interpreter.ExecutionContext.PC
+  nameWithType: ExecutionContext.PC
+- uid: BOOSEapp.Interpreter.ExecutionContext.PC*
+  name: PC
+  href: api/BOOSEapp.Interpreter.ExecutionContext.html#BOOSEapp_Interpreter_ExecutionContext_PC_
+  commentId: Overload:BOOSEapp.Interpreter.ExecutionContext.PC
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.ExecutionContext.PC
+  nameWithType: ExecutionContext.PC
+- uid: BOOSEapp.Interpreter.ExecutionContext.Program
+  name: Program
+  href: api/BOOSEapp.Interpreter.ExecutionContext.html#BOOSEapp_Interpreter_ExecutionContext_Program
+  commentId: P:BOOSEapp.Interpreter.ExecutionContext.Program
+  fullName: BOOSEapp.Interpreter.ExecutionContext.Program
+  nameWithType: ExecutionContext.Program
+- uid: BOOSEapp.Interpreter.ExecutionContext.Program*
+  name: Program
+  href: api/BOOSEapp.Interpreter.ExecutionContext.html#BOOSEapp_Interpreter_ExecutionContext_Program_
+  commentId: Overload:BOOSEapp.Interpreter.ExecutionContext.Program
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.ExecutionContext.Program
+  nameWithType: ExecutionContext.Program
+- uid: BOOSEapp.Interpreter.ExecutionContext.Run
+  name: Run()
+  href: api/BOOSEapp.Interpreter.ExecutionContext.html#BOOSEapp_Interpreter_ExecutionContext_Run
+  commentId: M:BOOSEapp.Interpreter.ExecutionContext.Run
+  fullName: BOOSEapp.Interpreter.ExecutionContext.Run()
+  nameWithType: ExecutionContext.Run()
+- uid: BOOSEapp.Interpreter.ExecutionContext.Run*
+  name: Run
+  href: api/BOOSEapp.Interpreter.ExecutionContext.html#BOOSEapp_Interpreter_ExecutionContext_Run_
+  commentId: Overload:BOOSEapp.Interpreter.ExecutionContext.Run
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.ExecutionContext.Run
+  nameWithType: ExecutionContext.Run
+- uid: BOOSEapp.Interpreter.ExecutionContext.Step
+  name: Step()
+  href: api/BOOSEapp.Interpreter.ExecutionContext.html#BOOSEapp_Interpreter_ExecutionContext_Step
+  commentId: M:BOOSEapp.Interpreter.ExecutionContext.Step
+  fullName: BOOSEapp.Interpreter.ExecutionContext.Step()
+  nameWithType: ExecutionContext.Step()
+- uid: BOOSEapp.Interpreter.ExecutionContext.Step*
+  name: Step
+  href: api/BOOSEapp.Interpreter.ExecutionContext.html#BOOSEapp_Interpreter_ExecutionContext_Step_
+  commentId: Overload:BOOSEapp.Interpreter.ExecutionContext.Step
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.ExecutionContext.Step
+  nameWithType: ExecutionContext.Step
+- uid: BOOSEapp.Interpreter.ExecutionContext.Variables
+  name: Variables
+  href: api/BOOSEapp.Interpreter.ExecutionContext.html#BOOSEapp_Interpreter_ExecutionContext_Variables
+  commentId: P:BOOSEapp.Interpreter.ExecutionContext.Variables
+  fullName: BOOSEapp.Interpreter.ExecutionContext.Variables
+  nameWithType: ExecutionContext.Variables
+- uid: BOOSEapp.Interpreter.ExecutionContext.Variables*
+  name: Variables
+  href: api/BOOSEapp.Interpreter.ExecutionContext.html#BOOSEapp_Interpreter_ExecutionContext_Variables_
+  commentId: Overload:BOOSEapp.Interpreter.ExecutionContext.Variables
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.ExecutionContext.Variables
+  nameWithType: ExecutionContext.Variables
+- uid: BOOSEapp.Interpreter.ExpressionEvaluator
+  name: ExpressionEvaluator
+  href: api/BOOSEapp.Interpreter.ExpressionEvaluator.html
+  commentId: T:BOOSEapp.Interpreter.ExpressionEvaluator
+  fullName: BOOSEapp.Interpreter.ExpressionEvaluator
+  nameWithType: ExpressionEvaluator
+- uid: BOOSEapp.Interpreter.ExpressionEvaluator.EvaluateBoolean(System.String,BOOSEapp.Interpreter.IVariableStore)
+  name: EvaluateBoolean(string, IVariableStore)
+  href: api/BOOSEapp.Interpreter.ExpressionEvaluator.html#BOOSEapp_Interpreter_ExpressionEvaluator_EvaluateBoolean_System_String_BOOSEapp_Interpreter_IVariableStore_
+  commentId: M:BOOSEapp.Interpreter.ExpressionEvaluator.EvaluateBoolean(System.String,BOOSEapp.Interpreter.IVariableStore)
+  name.vb: EvaluateBoolean(String, IVariableStore)
+  fullName: BOOSEapp.Interpreter.ExpressionEvaluator.EvaluateBoolean(string, BOOSEapp.Interpreter.IVariableStore)
+  fullName.vb: BOOSEapp.Interpreter.ExpressionEvaluator.EvaluateBoolean(String, BOOSEapp.Interpreter.IVariableStore)
+  nameWithType: ExpressionEvaluator.EvaluateBoolean(string, IVariableStore)
+  nameWithType.vb: ExpressionEvaluator.EvaluateBoolean(String, IVariableStore)
+- uid: BOOSEapp.Interpreter.ExpressionEvaluator.EvaluateBoolean*
+  name: EvaluateBoolean
+  href: api/BOOSEapp.Interpreter.ExpressionEvaluator.html#BOOSEapp_Interpreter_ExpressionEvaluator_EvaluateBoolean_
+  commentId: Overload:BOOSEapp.Interpreter.ExpressionEvaluator.EvaluateBoolean
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.ExpressionEvaluator.EvaluateBoolean
+  nameWithType: ExpressionEvaluator.EvaluateBoolean
+- uid: BOOSEapp.Interpreter.ExpressionEvaluator.EvaluateNumeric(System.String,BOOSEapp.Interpreter.IVariableStore)
+  name: EvaluateNumeric(string, IVariableStore)
+  href: api/BOOSEapp.Interpreter.ExpressionEvaluator.html#BOOSEapp_Interpreter_ExpressionEvaluator_EvaluateNumeric_System_String_BOOSEapp_Interpreter_IVariableStore_
+  commentId: M:BOOSEapp.Interpreter.ExpressionEvaluator.EvaluateNumeric(System.String,BOOSEapp.Interpreter.IVariableStore)
+  name.vb: EvaluateNumeric(String, IVariableStore)
+  fullName: BOOSEapp.Interpreter.ExpressionEvaluator.EvaluateNumeric(string, BOOSEapp.Interpreter.IVariableStore)
+  fullName.vb: BOOSEapp.Interpreter.ExpressionEvaluator.EvaluateNumeric(String, BOOSEapp.Interpreter.IVariableStore)
+  nameWithType: ExpressionEvaluator.EvaluateNumeric(string, IVariableStore)
+  nameWithType.vb: ExpressionEvaluator.EvaluateNumeric(String, IVariableStore)
+- uid: BOOSEapp.Interpreter.ExpressionEvaluator.EvaluateNumeric*
+  name: EvaluateNumeric
+  href: api/BOOSEapp.Interpreter.ExpressionEvaluator.html#BOOSEapp_Interpreter_ExpressionEvaluator_EvaluateNumeric_
+  commentId: Overload:BOOSEapp.Interpreter.ExpressionEvaluator.EvaluateNumeric
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.ExpressionEvaluator.EvaluateNumeric
+  nameWithType: ExpressionEvaluator.EvaluateNumeric
+- uid: BOOSEapp.Interpreter.ICommand
+  name: ICommand
+  href: api/BOOSEapp.Interpreter.ICommand.html
+  commentId: T:BOOSEapp.Interpreter.ICommand
+  fullName: BOOSEapp.Interpreter.ICommand
+  nameWithType: ICommand
+- uid: BOOSEapp.Interpreter.ICommand.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  name: Execute(ExecutionContext)
+  href: api/BOOSEapp.Interpreter.ICommand.html#BOOSEapp_Interpreter_ICommand_Execute_BOOSEapp_Interpreter_ExecutionContext_
+  commentId: M:BOOSEapp.Interpreter.ICommand.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  fullName: BOOSEapp.Interpreter.ICommand.Execute(BOOSEapp.Interpreter.ExecutionContext)
+  nameWithType: ICommand.Execute(ExecutionContext)
+- uid: BOOSEapp.Interpreter.ICommand.Execute*
+  name: Execute
+  href: api/BOOSEapp.Interpreter.ICommand.html#BOOSEapp_Interpreter_ICommand_Execute_
+  commentId: Overload:BOOSEapp.Interpreter.ICommand.Execute
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.ICommand.Execute
+  nameWithType: ICommand.Execute
+- uid: BOOSEapp.Interpreter.IVariableStore
+  name: IVariableStore
+  href: api/BOOSEapp.Interpreter.IVariableStore.html
+  commentId: T:BOOSEapp.Interpreter.IVariableStore
+  fullName: BOOSEapp.Interpreter.IVariableStore
+  nameWithType: IVariableStore
+- uid: BOOSEapp.Interpreter.IVariableStore.ArrayExists(System.String)
+  name: ArrayExists(string)
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_ArrayExists_System_String_
+  commentId: M:BOOSEapp.Interpreter.IVariableStore.ArrayExists(System.String)
+  name.vb: ArrayExists(String)
+  fullName: BOOSEapp.Interpreter.IVariableStore.ArrayExists(string)
+  fullName.vb: BOOSEapp.Interpreter.IVariableStore.ArrayExists(String)
+  nameWithType: IVariableStore.ArrayExists(string)
+  nameWithType.vb: IVariableStore.ArrayExists(String)
+- uid: BOOSEapp.Interpreter.IVariableStore.ArrayExists*
+  name: ArrayExists
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_ArrayExists_
+  commentId: Overload:BOOSEapp.Interpreter.IVariableStore.ArrayExists
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.IVariableStore.ArrayExists
+  nameWithType: IVariableStore.ArrayExists
+- uid: BOOSEapp.Interpreter.IVariableStore.BoolExists(System.String)
+  name: BoolExists(string)
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_BoolExists_System_String_
+  commentId: M:BOOSEapp.Interpreter.IVariableStore.BoolExists(System.String)
+  name.vb: BoolExists(String)
+  fullName: BOOSEapp.Interpreter.IVariableStore.BoolExists(string)
+  fullName.vb: BOOSEapp.Interpreter.IVariableStore.BoolExists(String)
+  nameWithType: IVariableStore.BoolExists(string)
+  nameWithType.vb: IVariableStore.BoolExists(String)
+- uid: BOOSEapp.Interpreter.IVariableStore.BoolExists*
+  name: BoolExists
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_BoolExists_
+  commentId: Overload:BOOSEapp.Interpreter.IVariableStore.BoolExists
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.IVariableStore.BoolExists
+  nameWithType: IVariableStore.BoolExists
+- uid: BOOSEapp.Interpreter.IVariableStore.CreateIntArray(System.String,System.Int32,System.Int32)
+  name: CreateIntArray(string, int, int)
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_CreateIntArray_System_String_System_Int32_System_Int32_
+  commentId: M:BOOSEapp.Interpreter.IVariableStore.CreateIntArray(System.String,System.Int32,System.Int32)
+  name.vb: CreateIntArray(String, Integer, Integer)
+  fullName: BOOSEapp.Interpreter.IVariableStore.CreateIntArray(string, int, int)
+  fullName.vb: BOOSEapp.Interpreter.IVariableStore.CreateIntArray(String, Integer, Integer)
+  nameWithType: IVariableStore.CreateIntArray(string, int, int)
+  nameWithType.vb: IVariableStore.CreateIntArray(String, Integer, Integer)
+- uid: BOOSEapp.Interpreter.IVariableStore.CreateIntArray*
+  name: CreateIntArray
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_CreateIntArray_
+  commentId: Overload:BOOSEapp.Interpreter.IVariableStore.CreateIntArray
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.IVariableStore.CreateIntArray
+  nameWithType: IVariableStore.CreateIntArray
+- uid: BOOSEapp.Interpreter.IVariableStore.CreateRealArray(System.String,System.Int32,System.Int32)
+  name: CreateRealArray(string, int, int)
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_CreateRealArray_System_String_System_Int32_System_Int32_
+  commentId: M:BOOSEapp.Interpreter.IVariableStore.CreateRealArray(System.String,System.Int32,System.Int32)
+  name.vb: CreateRealArray(String, Integer, Integer)
+  fullName: BOOSEapp.Interpreter.IVariableStore.CreateRealArray(string, int, int)
+  fullName.vb: BOOSEapp.Interpreter.IVariableStore.CreateRealArray(String, Integer, Integer)
+  nameWithType: IVariableStore.CreateRealArray(string, int, int)
+  nameWithType.vb: IVariableStore.CreateRealArray(String, Integer, Integer)
+- uid: BOOSEapp.Interpreter.IVariableStore.CreateRealArray*
+  name: CreateRealArray
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_CreateRealArray_
+  commentId: Overload:BOOSEapp.Interpreter.IVariableStore.CreateRealArray
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.IVariableStore.CreateRealArray
+  nameWithType: IVariableStore.CreateRealArray
+- uid: BOOSEapp.Interpreter.IVariableStore.GetArrayType(System.String)
+  name: GetArrayType(string)
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_GetArrayType_System_String_
+  commentId: M:BOOSEapp.Interpreter.IVariableStore.GetArrayType(System.String)
+  name.vb: GetArrayType(String)
+  fullName: BOOSEapp.Interpreter.IVariableStore.GetArrayType(string)
+  fullName.vb: BOOSEapp.Interpreter.IVariableStore.GetArrayType(String)
+  nameWithType: IVariableStore.GetArrayType(string)
+  nameWithType.vb: IVariableStore.GetArrayType(String)
+- uid: BOOSEapp.Interpreter.IVariableStore.GetArrayType*
+  name: GetArrayType
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_GetArrayType_
+  commentId: Overload:BOOSEapp.Interpreter.IVariableStore.GetArrayType
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.IVariableStore.GetArrayType
+  nameWithType: IVariableStore.GetArrayType
+- uid: BOOSEapp.Interpreter.IVariableStore.GetBool(System.String)
+  name: GetBool(string)
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_GetBool_System_String_
+  commentId: M:BOOSEapp.Interpreter.IVariableStore.GetBool(System.String)
+  name.vb: GetBool(String)
+  fullName: BOOSEapp.Interpreter.IVariableStore.GetBool(string)
+  fullName.vb: BOOSEapp.Interpreter.IVariableStore.GetBool(String)
+  nameWithType: IVariableStore.GetBool(string)
+  nameWithType.vb: IVariableStore.GetBool(String)
+- uid: BOOSEapp.Interpreter.IVariableStore.GetBool*
+  name: GetBool
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_GetBool_
+  commentId: Overload:BOOSEapp.Interpreter.IVariableStore.GetBool
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.IVariableStore.GetBool
+  nameWithType: IVariableStore.GetBool
+- uid: BOOSEapp.Interpreter.IVariableStore.GetInt(System.String)
+  name: GetInt(string)
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_GetInt_System_String_
+  commentId: M:BOOSEapp.Interpreter.IVariableStore.GetInt(System.String)
+  name.vb: GetInt(String)
+  fullName: BOOSEapp.Interpreter.IVariableStore.GetInt(string)
+  fullName.vb: BOOSEapp.Interpreter.IVariableStore.GetInt(String)
+  nameWithType: IVariableStore.GetInt(string)
+  nameWithType.vb: IVariableStore.GetInt(String)
+- uid: BOOSEapp.Interpreter.IVariableStore.GetInt*
+  name: GetInt
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_GetInt_
+  commentId: Overload:BOOSEapp.Interpreter.IVariableStore.GetInt
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.IVariableStore.GetInt
+  nameWithType: IVariableStore.GetInt
+- uid: BOOSEapp.Interpreter.IVariableStore.GetIntArray(System.String,System.Int32)
+  name: GetIntArray(string, int)
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_GetIntArray_System_String_System_Int32_
+  commentId: M:BOOSEapp.Interpreter.IVariableStore.GetIntArray(System.String,System.Int32)
+  name.vb: GetIntArray(String, Integer)
+  fullName: BOOSEapp.Interpreter.IVariableStore.GetIntArray(string, int)
+  fullName.vb: BOOSEapp.Interpreter.IVariableStore.GetIntArray(String, Integer)
+  nameWithType: IVariableStore.GetIntArray(string, int)
+  nameWithType.vb: IVariableStore.GetIntArray(String, Integer)
+- uid: BOOSEapp.Interpreter.IVariableStore.GetIntArray(System.String,System.Int32,System.Int32)
+  name: GetIntArray(string, int, int)
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_GetIntArray_System_String_System_Int32_System_Int32_
+  commentId: M:BOOSEapp.Interpreter.IVariableStore.GetIntArray(System.String,System.Int32,System.Int32)
+  name.vb: GetIntArray(String, Integer, Integer)
+  fullName: BOOSEapp.Interpreter.IVariableStore.GetIntArray(string, int, int)
+  fullName.vb: BOOSEapp.Interpreter.IVariableStore.GetIntArray(String, Integer, Integer)
+  nameWithType: IVariableStore.GetIntArray(string, int, int)
+  nameWithType.vb: IVariableStore.GetIntArray(String, Integer, Integer)
+- uid: BOOSEapp.Interpreter.IVariableStore.GetIntArray*
+  name: GetIntArray
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_GetIntArray_
+  commentId: Overload:BOOSEapp.Interpreter.IVariableStore.GetIntArray
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.IVariableStore.GetIntArray
+  nameWithType: IVariableStore.GetIntArray
+- uid: BOOSEapp.Interpreter.IVariableStore.GetReal(System.String)
+  name: GetReal(string)
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_GetReal_System_String_
+  commentId: M:BOOSEapp.Interpreter.IVariableStore.GetReal(System.String)
+  name.vb: GetReal(String)
+  fullName: BOOSEapp.Interpreter.IVariableStore.GetReal(string)
+  fullName.vb: BOOSEapp.Interpreter.IVariableStore.GetReal(String)
+  nameWithType: IVariableStore.GetReal(string)
+  nameWithType.vb: IVariableStore.GetReal(String)
+- uid: BOOSEapp.Interpreter.IVariableStore.GetReal*
+  name: GetReal
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_GetReal_
+  commentId: Overload:BOOSEapp.Interpreter.IVariableStore.GetReal
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.IVariableStore.GetReal
+  nameWithType: IVariableStore.GetReal
+- uid: BOOSEapp.Interpreter.IVariableStore.GetRealArray(System.String,System.Int32)
+  name: GetRealArray(string, int)
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_GetRealArray_System_String_System_Int32_
+  commentId: M:BOOSEapp.Interpreter.IVariableStore.GetRealArray(System.String,System.Int32)
+  name.vb: GetRealArray(String, Integer)
+  fullName: BOOSEapp.Interpreter.IVariableStore.GetRealArray(string, int)
+  fullName.vb: BOOSEapp.Interpreter.IVariableStore.GetRealArray(String, Integer)
+  nameWithType: IVariableStore.GetRealArray(string, int)
+  nameWithType.vb: IVariableStore.GetRealArray(String, Integer)
+- uid: BOOSEapp.Interpreter.IVariableStore.GetRealArray(System.String,System.Int32,System.Int32)
+  name: GetRealArray(string, int, int)
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_GetRealArray_System_String_System_Int32_System_Int32_
+  commentId: M:BOOSEapp.Interpreter.IVariableStore.GetRealArray(System.String,System.Int32,System.Int32)
+  name.vb: GetRealArray(String, Integer, Integer)
+  fullName: BOOSEapp.Interpreter.IVariableStore.GetRealArray(string, int, int)
+  fullName.vb: BOOSEapp.Interpreter.IVariableStore.GetRealArray(String, Integer, Integer)
+  nameWithType: IVariableStore.GetRealArray(string, int, int)
+  nameWithType.vb: IVariableStore.GetRealArray(String, Integer, Integer)
+- uid: BOOSEapp.Interpreter.IVariableStore.GetRealArray*
+  name: GetRealArray
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_GetRealArray_
+  commentId: Overload:BOOSEapp.Interpreter.IVariableStore.GetRealArray
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.IVariableStore.GetRealArray
+  nameWithType: IVariableStore.GetRealArray
+- uid: BOOSEapp.Interpreter.IVariableStore.IntExists(System.String)
+  name: IntExists(string)
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_IntExists_System_String_
+  commentId: M:BOOSEapp.Interpreter.IVariableStore.IntExists(System.String)
+  name.vb: IntExists(String)
+  fullName: BOOSEapp.Interpreter.IVariableStore.IntExists(string)
+  fullName.vb: BOOSEapp.Interpreter.IVariableStore.IntExists(String)
+  nameWithType: IVariableStore.IntExists(string)
+  nameWithType.vb: IVariableStore.IntExists(String)
+- uid: BOOSEapp.Interpreter.IVariableStore.IntExists*
+  name: IntExists
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_IntExists_
+  commentId: Overload:BOOSEapp.Interpreter.IVariableStore.IntExists
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.IVariableStore.IntExists
+  nameWithType: IVariableStore.IntExists
+- uid: BOOSEapp.Interpreter.IVariableStore.RealExists(System.String)
+  name: RealExists(string)
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_RealExists_System_String_
+  commentId: M:BOOSEapp.Interpreter.IVariableStore.RealExists(System.String)
+  name.vb: RealExists(String)
+  fullName: BOOSEapp.Interpreter.IVariableStore.RealExists(string)
+  fullName.vb: BOOSEapp.Interpreter.IVariableStore.RealExists(String)
+  nameWithType: IVariableStore.RealExists(string)
+  nameWithType.vb: IVariableStore.RealExists(String)
+- uid: BOOSEapp.Interpreter.IVariableStore.RealExists*
+  name: RealExists
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_RealExists_
+  commentId: Overload:BOOSEapp.Interpreter.IVariableStore.RealExists
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.IVariableStore.RealExists
+  nameWithType: IVariableStore.RealExists
+- uid: BOOSEapp.Interpreter.IVariableStore.SetBool(System.String,System.Boolean)
+  name: SetBool(string, bool)
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_SetBool_System_String_System_Boolean_
+  commentId: M:BOOSEapp.Interpreter.IVariableStore.SetBool(System.String,System.Boolean)
+  name.vb: SetBool(String, Boolean)
+  fullName: BOOSEapp.Interpreter.IVariableStore.SetBool(string, bool)
+  fullName.vb: BOOSEapp.Interpreter.IVariableStore.SetBool(String, Boolean)
+  nameWithType: IVariableStore.SetBool(string, bool)
+  nameWithType.vb: IVariableStore.SetBool(String, Boolean)
+- uid: BOOSEapp.Interpreter.IVariableStore.SetBool*
+  name: SetBool
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_SetBool_
+  commentId: Overload:BOOSEapp.Interpreter.IVariableStore.SetBool
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.IVariableStore.SetBool
+  nameWithType: IVariableStore.SetBool
+- uid: BOOSEapp.Interpreter.IVariableStore.SetInt(System.String,System.Int32)
+  name: SetInt(string, int)
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_SetInt_System_String_System_Int32_
+  commentId: M:BOOSEapp.Interpreter.IVariableStore.SetInt(System.String,System.Int32)
+  name.vb: SetInt(String, Integer)
+  fullName: BOOSEapp.Interpreter.IVariableStore.SetInt(string, int)
+  fullName.vb: BOOSEapp.Interpreter.IVariableStore.SetInt(String, Integer)
+  nameWithType: IVariableStore.SetInt(string, int)
+  nameWithType.vb: IVariableStore.SetInt(String, Integer)
+- uid: BOOSEapp.Interpreter.IVariableStore.SetInt*
+  name: SetInt
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_SetInt_
+  commentId: Overload:BOOSEapp.Interpreter.IVariableStore.SetInt
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.IVariableStore.SetInt
+  nameWithType: IVariableStore.SetInt
+- uid: BOOSEapp.Interpreter.IVariableStore.SetIntArray(System.String,System.Int32,System.Int32,System.Int32)
+  name: SetIntArray(string, int, int, int)
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_SetIntArray_System_String_System_Int32_System_Int32_System_Int32_
+  commentId: M:BOOSEapp.Interpreter.IVariableStore.SetIntArray(System.String,System.Int32,System.Int32,System.Int32)
+  name.vb: SetIntArray(String, Integer, Integer, Integer)
+  fullName: BOOSEapp.Interpreter.IVariableStore.SetIntArray(string, int, int, int)
+  fullName.vb: BOOSEapp.Interpreter.IVariableStore.SetIntArray(String, Integer, Integer, Integer)
+  nameWithType: IVariableStore.SetIntArray(string, int, int, int)
+  nameWithType.vb: IVariableStore.SetIntArray(String, Integer, Integer, Integer)
+- uid: BOOSEapp.Interpreter.IVariableStore.SetIntArray*
+  name: SetIntArray
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_SetIntArray_
+  commentId: Overload:BOOSEapp.Interpreter.IVariableStore.SetIntArray
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.IVariableStore.SetIntArray
+  nameWithType: IVariableStore.SetIntArray
+- uid: BOOSEapp.Interpreter.IVariableStore.SetIntArrayElement(System.String,System.Int32,System.Int32,System.Int32)
+  name: SetIntArrayElement(string, int, int, int)
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_SetIntArrayElement_System_String_System_Int32_System_Int32_System_Int32_
+  commentId: M:BOOSEapp.Interpreter.IVariableStore.SetIntArrayElement(System.String,System.Int32,System.Int32,System.Int32)
+  name.vb: SetIntArrayElement(String, Integer, Integer, Integer)
+  fullName: BOOSEapp.Interpreter.IVariableStore.SetIntArrayElement(string, int, int, int)
+  fullName.vb: BOOSEapp.Interpreter.IVariableStore.SetIntArrayElement(String, Integer, Integer, Integer)
+  nameWithType: IVariableStore.SetIntArrayElement(string, int, int, int)
+  nameWithType.vb: IVariableStore.SetIntArrayElement(String, Integer, Integer, Integer)
+- uid: BOOSEapp.Interpreter.IVariableStore.SetIntArrayElement*
+  name: SetIntArrayElement
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_SetIntArrayElement_
+  commentId: Overload:BOOSEapp.Interpreter.IVariableStore.SetIntArrayElement
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.IVariableStore.SetIntArrayElement
+  nameWithType: IVariableStore.SetIntArrayElement
+- uid: BOOSEapp.Interpreter.IVariableStore.SetReal(System.String,System.Double)
+  name: SetReal(string, double)
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_SetReal_System_String_System_Double_
+  commentId: M:BOOSEapp.Interpreter.IVariableStore.SetReal(System.String,System.Double)
+  name.vb: SetReal(String, Double)
+  fullName: BOOSEapp.Interpreter.IVariableStore.SetReal(string, double)
+  fullName.vb: BOOSEapp.Interpreter.IVariableStore.SetReal(String, Double)
+  nameWithType: IVariableStore.SetReal(string, double)
+  nameWithType.vb: IVariableStore.SetReal(String, Double)
+- uid: BOOSEapp.Interpreter.IVariableStore.SetReal*
+  name: SetReal
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_SetReal_
+  commentId: Overload:BOOSEapp.Interpreter.IVariableStore.SetReal
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.IVariableStore.SetReal
+  nameWithType: IVariableStore.SetReal
+- uid: BOOSEapp.Interpreter.IVariableStore.SetRealArray(System.String,System.Int32,System.Int32,System.Double)
+  name: SetRealArray(string, int, int, double)
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_SetRealArray_System_String_System_Int32_System_Int32_System_Double_
+  commentId: M:BOOSEapp.Interpreter.IVariableStore.SetRealArray(System.String,System.Int32,System.Int32,System.Double)
+  name.vb: SetRealArray(String, Integer, Integer, Double)
+  fullName: BOOSEapp.Interpreter.IVariableStore.SetRealArray(string, int, int, double)
+  fullName.vb: BOOSEapp.Interpreter.IVariableStore.SetRealArray(String, Integer, Integer, Double)
+  nameWithType: IVariableStore.SetRealArray(string, int, int, double)
+  nameWithType.vb: IVariableStore.SetRealArray(String, Integer, Integer, Double)
+- uid: BOOSEapp.Interpreter.IVariableStore.SetRealArray*
+  name: SetRealArray
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_SetRealArray_
+  commentId: Overload:BOOSEapp.Interpreter.IVariableStore.SetRealArray
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.IVariableStore.SetRealArray
+  nameWithType: IVariableStore.SetRealArray
+- uid: BOOSEapp.Interpreter.IVariableStore.SetRealArrayElement(System.String,System.Int32,System.Int32,System.Double)
+  name: SetRealArrayElement(string, int, int, double)
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_SetRealArrayElement_System_String_System_Int32_System_Int32_System_Double_
+  commentId: M:BOOSEapp.Interpreter.IVariableStore.SetRealArrayElement(System.String,System.Int32,System.Int32,System.Double)
+  name.vb: SetRealArrayElement(String, Integer, Integer, Double)
+  fullName: BOOSEapp.Interpreter.IVariableStore.SetRealArrayElement(string, int, int, double)
+  fullName.vb: BOOSEapp.Interpreter.IVariableStore.SetRealArrayElement(String, Integer, Integer, Double)
+  nameWithType: IVariableStore.SetRealArrayElement(string, int, int, double)
+  nameWithType.vb: IVariableStore.SetRealArrayElement(String, Integer, Integer, Double)
+- uid: BOOSEapp.Interpreter.IVariableStore.SetRealArrayElement*
+  name: SetRealArrayElement
+  href: api/BOOSEapp.Interpreter.IVariableStore.html#BOOSEapp_Interpreter_IVariableStore_SetRealArrayElement_
+  commentId: Overload:BOOSEapp.Interpreter.IVariableStore.SetRealArrayElement
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.IVariableStore.SetRealArrayElement
+  nameWithType: IVariableStore.SetRealArrayElement
+- uid: BOOSEapp.Interpreter.VariableStore
+  name: VariableStore
+  href: api/BOOSEapp.Interpreter.VariableStore.html
+  commentId: T:BOOSEapp.Interpreter.VariableStore
+  fullName: BOOSEapp.Interpreter.VariableStore
+  nameWithType: VariableStore
+- uid: BOOSEapp.Interpreter.VariableStore.ArrayExists(System.String)
+  name: ArrayExists(string)
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_ArrayExists_System_String_
+  commentId: M:BOOSEapp.Interpreter.VariableStore.ArrayExists(System.String)
+  name.vb: ArrayExists(String)
+  fullName: BOOSEapp.Interpreter.VariableStore.ArrayExists(string)
+  fullName.vb: BOOSEapp.Interpreter.VariableStore.ArrayExists(String)
+  nameWithType: VariableStore.ArrayExists(string)
+  nameWithType.vb: VariableStore.ArrayExists(String)
+- uid: BOOSEapp.Interpreter.VariableStore.ArrayExists*
+  name: ArrayExists
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_ArrayExists_
+  commentId: Overload:BOOSEapp.Interpreter.VariableStore.ArrayExists
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.VariableStore.ArrayExists
+  nameWithType: VariableStore.ArrayExists
+- uid: BOOSEapp.Interpreter.VariableStore.BoolExists(System.String)
+  name: BoolExists(string)
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_BoolExists_System_String_
+  commentId: M:BOOSEapp.Interpreter.VariableStore.BoolExists(System.String)
+  name.vb: BoolExists(String)
+  fullName: BOOSEapp.Interpreter.VariableStore.BoolExists(string)
+  fullName.vb: BOOSEapp.Interpreter.VariableStore.BoolExists(String)
+  nameWithType: VariableStore.BoolExists(string)
+  nameWithType.vb: VariableStore.BoolExists(String)
+- uid: BOOSEapp.Interpreter.VariableStore.BoolExists*
+  name: BoolExists
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_BoolExists_
+  commentId: Overload:BOOSEapp.Interpreter.VariableStore.BoolExists
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.VariableStore.BoolExists
+  nameWithType: VariableStore.BoolExists
+- uid: BOOSEapp.Interpreter.VariableStore.CreateIntArray(System.String,System.Int32,System.Int32)
+  name: CreateIntArray(string, int, int)
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_CreateIntArray_System_String_System_Int32_System_Int32_
+  commentId: M:BOOSEapp.Interpreter.VariableStore.CreateIntArray(System.String,System.Int32,System.Int32)
+  name.vb: CreateIntArray(String, Integer, Integer)
+  fullName: BOOSEapp.Interpreter.VariableStore.CreateIntArray(string, int, int)
+  fullName.vb: BOOSEapp.Interpreter.VariableStore.CreateIntArray(String, Integer, Integer)
+  nameWithType: VariableStore.CreateIntArray(string, int, int)
+  nameWithType.vb: VariableStore.CreateIntArray(String, Integer, Integer)
+- uid: BOOSEapp.Interpreter.VariableStore.CreateIntArray*
+  name: CreateIntArray
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_CreateIntArray_
+  commentId: Overload:BOOSEapp.Interpreter.VariableStore.CreateIntArray
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.VariableStore.CreateIntArray
+  nameWithType: VariableStore.CreateIntArray
+- uid: BOOSEapp.Interpreter.VariableStore.CreateRealArray(System.String,System.Int32,System.Int32)
+  name: CreateRealArray(string, int, int)
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_CreateRealArray_System_String_System_Int32_System_Int32_
+  commentId: M:BOOSEapp.Interpreter.VariableStore.CreateRealArray(System.String,System.Int32,System.Int32)
+  name.vb: CreateRealArray(String, Integer, Integer)
+  fullName: BOOSEapp.Interpreter.VariableStore.CreateRealArray(string, int, int)
+  fullName.vb: BOOSEapp.Interpreter.VariableStore.CreateRealArray(String, Integer, Integer)
+  nameWithType: VariableStore.CreateRealArray(string, int, int)
+  nameWithType.vb: VariableStore.CreateRealArray(String, Integer, Integer)
+- uid: BOOSEapp.Interpreter.VariableStore.CreateRealArray*
+  name: CreateRealArray
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_CreateRealArray_
+  commentId: Overload:BOOSEapp.Interpreter.VariableStore.CreateRealArray
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.VariableStore.CreateRealArray
+  nameWithType: VariableStore.CreateRealArray
+- uid: BOOSEapp.Interpreter.VariableStore.GetArrayType(System.String)
+  name: GetArrayType(string)
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_GetArrayType_System_String_
+  commentId: M:BOOSEapp.Interpreter.VariableStore.GetArrayType(System.String)
+  name.vb: GetArrayType(String)
+  fullName: BOOSEapp.Interpreter.VariableStore.GetArrayType(string)
+  fullName.vb: BOOSEapp.Interpreter.VariableStore.GetArrayType(String)
+  nameWithType: VariableStore.GetArrayType(string)
+  nameWithType.vb: VariableStore.GetArrayType(String)
+- uid: BOOSEapp.Interpreter.VariableStore.GetArrayType*
+  name: GetArrayType
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_GetArrayType_
+  commentId: Overload:BOOSEapp.Interpreter.VariableStore.GetArrayType
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.VariableStore.GetArrayType
+  nameWithType: VariableStore.GetArrayType
+- uid: BOOSEapp.Interpreter.VariableStore.GetBool(System.String)
+  name: GetBool(string)
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_GetBool_System_String_
+  commentId: M:BOOSEapp.Interpreter.VariableStore.GetBool(System.String)
+  name.vb: GetBool(String)
+  fullName: BOOSEapp.Interpreter.VariableStore.GetBool(string)
+  fullName.vb: BOOSEapp.Interpreter.VariableStore.GetBool(String)
+  nameWithType: VariableStore.GetBool(string)
+  nameWithType.vb: VariableStore.GetBool(String)
+- uid: BOOSEapp.Interpreter.VariableStore.GetBool*
+  name: GetBool
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_GetBool_
+  commentId: Overload:BOOSEapp.Interpreter.VariableStore.GetBool
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.VariableStore.GetBool
+  nameWithType: VariableStore.GetBool
+- uid: BOOSEapp.Interpreter.VariableStore.GetInt(System.String)
+  name: GetInt(string)
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_GetInt_System_String_
+  commentId: M:BOOSEapp.Interpreter.VariableStore.GetInt(System.String)
+  name.vb: GetInt(String)
+  fullName: BOOSEapp.Interpreter.VariableStore.GetInt(string)
+  fullName.vb: BOOSEapp.Interpreter.VariableStore.GetInt(String)
+  nameWithType: VariableStore.GetInt(string)
+  nameWithType.vb: VariableStore.GetInt(String)
+- uid: BOOSEapp.Interpreter.VariableStore.GetInt*
+  name: GetInt
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_GetInt_
+  commentId: Overload:BOOSEapp.Interpreter.VariableStore.GetInt
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.VariableStore.GetInt
+  nameWithType: VariableStore.GetInt
+- uid: BOOSEapp.Interpreter.VariableStore.GetIntArray(System.String,System.Int32)
+  name: GetIntArray(string, int)
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_GetIntArray_System_String_System_Int32_
+  commentId: M:BOOSEapp.Interpreter.VariableStore.GetIntArray(System.String,System.Int32)
+  name.vb: GetIntArray(String, Integer)
+  fullName: BOOSEapp.Interpreter.VariableStore.GetIntArray(string, int)
+  fullName.vb: BOOSEapp.Interpreter.VariableStore.GetIntArray(String, Integer)
+  nameWithType: VariableStore.GetIntArray(string, int)
+  nameWithType.vb: VariableStore.GetIntArray(String, Integer)
+- uid: BOOSEapp.Interpreter.VariableStore.GetIntArray(System.String,System.Int32,System.Int32)
+  name: GetIntArray(string, int, int)
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_GetIntArray_System_String_System_Int32_System_Int32_
+  commentId: M:BOOSEapp.Interpreter.VariableStore.GetIntArray(System.String,System.Int32,System.Int32)
+  name.vb: GetIntArray(String, Integer, Integer)
+  fullName: BOOSEapp.Interpreter.VariableStore.GetIntArray(string, int, int)
+  fullName.vb: BOOSEapp.Interpreter.VariableStore.GetIntArray(String, Integer, Integer)
+  nameWithType: VariableStore.GetIntArray(string, int, int)
+  nameWithType.vb: VariableStore.GetIntArray(String, Integer, Integer)
+- uid: BOOSEapp.Interpreter.VariableStore.GetIntArray*
+  name: GetIntArray
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_GetIntArray_
+  commentId: Overload:BOOSEapp.Interpreter.VariableStore.GetIntArray
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.VariableStore.GetIntArray
+  nameWithType: VariableStore.GetIntArray
+- uid: BOOSEapp.Interpreter.VariableStore.GetReal(System.String)
+  name: GetReal(string)
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_GetReal_System_String_
+  commentId: M:BOOSEapp.Interpreter.VariableStore.GetReal(System.String)
+  name.vb: GetReal(String)
+  fullName: BOOSEapp.Interpreter.VariableStore.GetReal(string)
+  fullName.vb: BOOSEapp.Interpreter.VariableStore.GetReal(String)
+  nameWithType: VariableStore.GetReal(string)
+  nameWithType.vb: VariableStore.GetReal(String)
+- uid: BOOSEapp.Interpreter.VariableStore.GetReal*
+  name: GetReal
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_GetReal_
+  commentId: Overload:BOOSEapp.Interpreter.VariableStore.GetReal
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.VariableStore.GetReal
+  nameWithType: VariableStore.GetReal
+- uid: BOOSEapp.Interpreter.VariableStore.GetRealArray(System.String,System.Int32)
+  name: GetRealArray(string, int)
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_GetRealArray_System_String_System_Int32_
+  commentId: M:BOOSEapp.Interpreter.VariableStore.GetRealArray(System.String,System.Int32)
+  name.vb: GetRealArray(String, Integer)
+  fullName: BOOSEapp.Interpreter.VariableStore.GetRealArray(string, int)
+  fullName.vb: BOOSEapp.Interpreter.VariableStore.GetRealArray(String, Integer)
+  nameWithType: VariableStore.GetRealArray(string, int)
+  nameWithType.vb: VariableStore.GetRealArray(String, Integer)
+- uid: BOOSEapp.Interpreter.VariableStore.GetRealArray(System.String,System.Int32,System.Int32)
+  name: GetRealArray(string, int, int)
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_GetRealArray_System_String_System_Int32_System_Int32_
+  commentId: M:BOOSEapp.Interpreter.VariableStore.GetRealArray(System.String,System.Int32,System.Int32)
+  name.vb: GetRealArray(String, Integer, Integer)
+  fullName: BOOSEapp.Interpreter.VariableStore.GetRealArray(string, int, int)
+  fullName.vb: BOOSEapp.Interpreter.VariableStore.GetRealArray(String, Integer, Integer)
+  nameWithType: VariableStore.GetRealArray(string, int, int)
+  nameWithType.vb: VariableStore.GetRealArray(String, Integer, Integer)
+- uid: BOOSEapp.Interpreter.VariableStore.GetRealArray*
+  name: GetRealArray
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_GetRealArray_
+  commentId: Overload:BOOSEapp.Interpreter.VariableStore.GetRealArray
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.VariableStore.GetRealArray
+  nameWithType: VariableStore.GetRealArray
+- uid: BOOSEapp.Interpreter.VariableStore.IntExists(System.String)
+  name: IntExists(string)
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_IntExists_System_String_
+  commentId: M:BOOSEapp.Interpreter.VariableStore.IntExists(System.String)
+  name.vb: IntExists(String)
+  fullName: BOOSEapp.Interpreter.VariableStore.IntExists(string)
+  fullName.vb: BOOSEapp.Interpreter.VariableStore.IntExists(String)
+  nameWithType: VariableStore.IntExists(string)
+  nameWithType.vb: VariableStore.IntExists(String)
+- uid: BOOSEapp.Interpreter.VariableStore.IntExists*
+  name: IntExists
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_IntExists_
+  commentId: Overload:BOOSEapp.Interpreter.VariableStore.IntExists
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.VariableStore.IntExists
+  nameWithType: VariableStore.IntExists
+- uid: BOOSEapp.Interpreter.VariableStore.RealExists(System.String)
+  name: RealExists(string)
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_RealExists_System_String_
+  commentId: M:BOOSEapp.Interpreter.VariableStore.RealExists(System.String)
+  name.vb: RealExists(String)
+  fullName: BOOSEapp.Interpreter.VariableStore.RealExists(string)
+  fullName.vb: BOOSEapp.Interpreter.VariableStore.RealExists(String)
+  nameWithType: VariableStore.RealExists(string)
+  nameWithType.vb: VariableStore.RealExists(String)
+- uid: BOOSEapp.Interpreter.VariableStore.RealExists*
+  name: RealExists
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_RealExists_
+  commentId: Overload:BOOSEapp.Interpreter.VariableStore.RealExists
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.VariableStore.RealExists
+  nameWithType: VariableStore.RealExists
+- uid: BOOSEapp.Interpreter.VariableStore.SetBool(System.String,System.Boolean)
+  name: SetBool(string, bool)
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_SetBool_System_String_System_Boolean_
+  commentId: M:BOOSEapp.Interpreter.VariableStore.SetBool(System.String,System.Boolean)
+  name.vb: SetBool(String, Boolean)
+  fullName: BOOSEapp.Interpreter.VariableStore.SetBool(string, bool)
+  fullName.vb: BOOSEapp.Interpreter.VariableStore.SetBool(String, Boolean)
+  nameWithType: VariableStore.SetBool(string, bool)
+  nameWithType.vb: VariableStore.SetBool(String, Boolean)
+- uid: BOOSEapp.Interpreter.VariableStore.SetBool*
+  name: SetBool
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_SetBool_
+  commentId: Overload:BOOSEapp.Interpreter.VariableStore.SetBool
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.VariableStore.SetBool
+  nameWithType: VariableStore.SetBool
+- uid: BOOSEapp.Interpreter.VariableStore.SetInt(System.String,System.Int32)
+  name: SetInt(string, int)
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_SetInt_System_String_System_Int32_
+  commentId: M:BOOSEapp.Interpreter.VariableStore.SetInt(System.String,System.Int32)
+  name.vb: SetInt(String, Integer)
+  fullName: BOOSEapp.Interpreter.VariableStore.SetInt(string, int)
+  fullName.vb: BOOSEapp.Interpreter.VariableStore.SetInt(String, Integer)
+  nameWithType: VariableStore.SetInt(string, int)
+  nameWithType.vb: VariableStore.SetInt(String, Integer)
+- uid: BOOSEapp.Interpreter.VariableStore.SetInt*
+  name: SetInt
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_SetInt_
+  commentId: Overload:BOOSEapp.Interpreter.VariableStore.SetInt
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.VariableStore.SetInt
+  nameWithType: VariableStore.SetInt
+- uid: BOOSEapp.Interpreter.VariableStore.SetIntArray(System.String,System.Int32,System.Int32,System.Int32)
+  name: SetIntArray(string, int, int, int)
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_SetIntArray_System_String_System_Int32_System_Int32_System_Int32_
+  commentId: M:BOOSEapp.Interpreter.VariableStore.SetIntArray(System.String,System.Int32,System.Int32,System.Int32)
+  name.vb: SetIntArray(String, Integer, Integer, Integer)
+  fullName: BOOSEapp.Interpreter.VariableStore.SetIntArray(string, int, int, int)
+  fullName.vb: BOOSEapp.Interpreter.VariableStore.SetIntArray(String, Integer, Integer, Integer)
+  nameWithType: VariableStore.SetIntArray(string, int, int, int)
+  nameWithType.vb: VariableStore.SetIntArray(String, Integer, Integer, Integer)
+- uid: BOOSEapp.Interpreter.VariableStore.SetIntArray*
+  name: SetIntArray
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_SetIntArray_
+  commentId: Overload:BOOSEapp.Interpreter.VariableStore.SetIntArray
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.VariableStore.SetIntArray
+  nameWithType: VariableStore.SetIntArray
+- uid: BOOSEapp.Interpreter.VariableStore.SetIntArrayElement(System.String,System.Int32,System.Int32,System.Int32)
+  name: SetIntArrayElement(string, int, int, int)
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_SetIntArrayElement_System_String_System_Int32_System_Int32_System_Int32_
+  commentId: M:BOOSEapp.Interpreter.VariableStore.SetIntArrayElement(System.String,System.Int32,System.Int32,System.Int32)
+  name.vb: SetIntArrayElement(String, Integer, Integer, Integer)
+  fullName: BOOSEapp.Interpreter.VariableStore.SetIntArrayElement(string, int, int, int)
+  fullName.vb: BOOSEapp.Interpreter.VariableStore.SetIntArrayElement(String, Integer, Integer, Integer)
+  nameWithType: VariableStore.SetIntArrayElement(string, int, int, int)
+  nameWithType.vb: VariableStore.SetIntArrayElement(String, Integer, Integer, Integer)
+- uid: BOOSEapp.Interpreter.VariableStore.SetIntArrayElement*
+  name: SetIntArrayElement
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_SetIntArrayElement_
+  commentId: Overload:BOOSEapp.Interpreter.VariableStore.SetIntArrayElement
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.VariableStore.SetIntArrayElement
+  nameWithType: VariableStore.SetIntArrayElement
+- uid: BOOSEapp.Interpreter.VariableStore.SetReal(System.String,System.Double)
+  name: SetReal(string, double)
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_SetReal_System_String_System_Double_
+  commentId: M:BOOSEapp.Interpreter.VariableStore.SetReal(System.String,System.Double)
+  name.vb: SetReal(String, Double)
+  fullName: BOOSEapp.Interpreter.VariableStore.SetReal(string, double)
+  fullName.vb: BOOSEapp.Interpreter.VariableStore.SetReal(String, Double)
+  nameWithType: VariableStore.SetReal(string, double)
+  nameWithType.vb: VariableStore.SetReal(String, Double)
+- uid: BOOSEapp.Interpreter.VariableStore.SetReal*
+  name: SetReal
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_SetReal_
+  commentId: Overload:BOOSEapp.Interpreter.VariableStore.SetReal
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.VariableStore.SetReal
+  nameWithType: VariableStore.SetReal
+- uid: BOOSEapp.Interpreter.VariableStore.SetRealArray(System.String,System.Int32,System.Int32,System.Double)
+  name: SetRealArray(string, int, int, double)
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_SetRealArray_System_String_System_Int32_System_Int32_System_Double_
+  commentId: M:BOOSEapp.Interpreter.VariableStore.SetRealArray(System.String,System.Int32,System.Int32,System.Double)
+  name.vb: SetRealArray(String, Integer, Integer, Double)
+  fullName: BOOSEapp.Interpreter.VariableStore.SetRealArray(string, int, int, double)
+  fullName.vb: BOOSEapp.Interpreter.VariableStore.SetRealArray(String, Integer, Integer, Double)
+  nameWithType: VariableStore.SetRealArray(string, int, int, double)
+  nameWithType.vb: VariableStore.SetRealArray(String, Integer, Integer, Double)
+- uid: BOOSEapp.Interpreter.VariableStore.SetRealArray*
+  name: SetRealArray
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_SetRealArray_
+  commentId: Overload:BOOSEapp.Interpreter.VariableStore.SetRealArray
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.VariableStore.SetRealArray
+  nameWithType: VariableStore.SetRealArray
+- uid: BOOSEapp.Interpreter.VariableStore.SetRealArrayElement(System.String,System.Int32,System.Int32,System.Double)
+  name: SetRealArrayElement(string, int, int, double)
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_SetRealArrayElement_System_String_System_Int32_System_Int32_System_Double_
+  commentId: M:BOOSEapp.Interpreter.VariableStore.SetRealArrayElement(System.String,System.Int32,System.Int32,System.Double)
+  name.vb: SetRealArrayElement(String, Integer, Integer, Double)
+  fullName: BOOSEapp.Interpreter.VariableStore.SetRealArrayElement(string, int, int, double)
+  fullName.vb: BOOSEapp.Interpreter.VariableStore.SetRealArrayElement(String, Integer, Integer, Double)
+  nameWithType: VariableStore.SetRealArrayElement(string, int, int, double)
+  nameWithType.vb: VariableStore.SetRealArrayElement(String, Integer, Integer, Double)
+- uid: BOOSEapp.Interpreter.VariableStore.SetRealArrayElement*
+  name: SetRealArrayElement
+  href: api/BOOSEapp.Interpreter.VariableStore.html#BOOSEapp_Interpreter_VariableStore_SetRealArrayElement_
+  commentId: Overload:BOOSEapp.Interpreter.VariableStore.SetRealArrayElement
+  isSpec: "True"
+  fullName: BOOSEapp.Interpreter.VariableStore.SetRealArrayElement
+  nameWithType: VariableStore.SetRealArrayElement
+- uid: BOOSEapp.OutlineDrawStrategy
+  name: OutlineDrawStrategy
+  href: api/BOOSEapp.OutlineDrawStrategy.html
+  commentId: T:BOOSEapp.OutlineDrawStrategy
+  fullName: BOOSEapp.OutlineDrawStrategy
+  nameWithType: OutlineDrawStrategy
+- uid: BOOSEapp.OutlineDrawStrategy.DrawCircle(BOOSEapp.AppCanvas,System.Int32)
+  name: DrawCircle(AppCanvas, int)
+  href: api/BOOSEapp.OutlineDrawStrategy.html#BOOSEapp_OutlineDrawStrategy_DrawCircle_BOOSEapp_AppCanvas_System_Int32_
+  commentId: M:BOOSEapp.OutlineDrawStrategy.DrawCircle(BOOSEapp.AppCanvas,System.Int32)
+  name.vb: DrawCircle(AppCanvas, Integer)
+  fullName: BOOSEapp.OutlineDrawStrategy.DrawCircle(BOOSEapp.AppCanvas, int)
+  fullName.vb: BOOSEapp.OutlineDrawStrategy.DrawCircle(BOOSEapp.AppCanvas, Integer)
+  nameWithType: OutlineDrawStrategy.DrawCircle(AppCanvas, int)
+  nameWithType.vb: OutlineDrawStrategy.DrawCircle(AppCanvas, Integer)
+- uid: BOOSEapp.OutlineDrawStrategy.DrawCircle*
+  name: DrawCircle
+  href: api/BOOSEapp.OutlineDrawStrategy.html#BOOSEapp_OutlineDrawStrategy_DrawCircle_
+  commentId: Overload:BOOSEapp.OutlineDrawStrategy.DrawCircle
+  isSpec: "True"
+  fullName: BOOSEapp.OutlineDrawStrategy.DrawCircle
+  nameWithType: OutlineDrawStrategy.DrawCircle
+- uid: BOOSEapp.OutlineDrawStrategy.DrawRect(BOOSEapp.AppCanvas,System.Int32,System.Int32)
+  name: DrawRect(AppCanvas, int, int)
+  href: api/BOOSEapp.OutlineDrawStrategy.html#BOOSEapp_OutlineDrawStrategy_DrawRect_BOOSEapp_AppCanvas_System_Int32_System_Int32_
+  commentId: M:BOOSEapp.OutlineDrawStrategy.DrawRect(BOOSEapp.AppCanvas,System.Int32,System.Int32)
+  name.vb: DrawRect(AppCanvas, Integer, Integer)
+  fullName: BOOSEapp.OutlineDrawStrategy.DrawRect(BOOSEapp.AppCanvas, int, int)
+  fullName.vb: BOOSEapp.OutlineDrawStrategy.DrawRect(BOOSEapp.AppCanvas, Integer, Integer)
+  nameWithType: OutlineDrawStrategy.DrawRect(AppCanvas, int, int)
+  nameWithType.vb: OutlineDrawStrategy.DrawRect(AppCanvas, Integer, Integer)
+- uid: BOOSEapp.OutlineDrawStrategy.DrawRect*
+  name: DrawRect
+  href: api/BOOSEapp.OutlineDrawStrategy.html#BOOSEapp_OutlineDrawStrategy_DrawRect_
+  commentId: Overload:BOOSEapp.OutlineDrawStrategy.DrawRect
+  isSpec: "True"
+  fullName: BOOSEapp.OutlineDrawStrategy.DrawRect
+  nameWithType: OutlineDrawStrategy.DrawRect
 - uid: BOOSEappTests
   name: BOOSEappTests
   href: api/BOOSEappTests.html

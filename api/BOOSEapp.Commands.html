@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Namespace BOOSEapp.Commands | Pravesh Part 1 &amp; Part 2 xml </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Namespace BOOSEapp.Commands | Pravesh Part 1 &amp; Part 2 xml ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="Pravesh Part 1 &amp; Part 2 xml">
+            Pravesh Part 1 &amp; Part 2 xml
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="BOOSEapp.Commands">
+
+  <h1 id="BOOSEapp_Commands" data-uid="BOOSEapp.Commands" class="text-break">Namespace BOOSEapp.Commands</h1>
+  <div class="markdown level0 summary"></div>
+  <div class="markdown level0 conceptual"></div>
+  <div class="markdown level0 remarks"></div>
+
+    <h3 id="classes">
+Classes
+</h3>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BOOSEapp.Commands.AppBoolean.html">AppBoolean</a></dt>
+      <dd></dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BOOSEapp.Commands.AppCircle.html">AppCircle</a></dt>
+      <dd><p>BOOSE command that draws a circle using the current cursor position as the center.
+The radius can be given as a numeric literal or as an expression.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BOOSEapp.Commands.AppDrawTo.html">AppDrawTo</a></dt>
+      <dd><p>Draws a line from current position to (x,y) where x,y can be expressions.
+Example: drawto 200,300 or drawto x,y</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BOOSEapp.Commands.AppInt.html">AppInt</a></dt>
+      <dd><p>Declares or assigns an int variable.
+Examples:
+int radius = 50
+int width</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BOOSEapp.Commands.AppMoveTo.html">AppMoveTo</a></dt>
+      <dd><p>BOOSE command that moves the drawing cursor to a new position without drawing.
+The X and Y coordinates can be numeric literals or expressions.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BOOSEapp.Commands.AppPenColour.html">AppPenColour</a></dt>
+      <dd><p>Sets the pen colour using r,g,b expressions.
+Example: pencolour 255,0,0 or pencolour red,green,blue</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BOOSEapp.Commands.AppReal.html">AppReal</a></dt>
+      <dd><p>Declares or assigns a real (double) variable.
+Examples:
+real length = 15.5
+real width
+real area = length * width</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BOOSEapp.Commands.AppRect.html">AppRect</a></dt>
+      <dd><p>Draws a rectangle with width and height expressions.
+Example: rect 100,200 or rect width,height</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BOOSEapp.Commands.AppWrite.html">AppWrite</a></dt>
+      <dd><p>Writes text or expression result to the canvas as text.
+Examples:
+write length * width
+write circ
+write &quot;£&quot; + price</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BOOSEapp.Commands.Apparray.html">Apparray</a></dt>
+      <dd><p>Declares an array of ints or reals.
+Examples:
+array int nums 10
+array real prices 10,5</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BOOSEapp.Commands.Appelse.html">Appelse</a></dt>
+      <dd><p>ELSE command for BOOSE.
+Control flow:</p>
+<ul>
+<li>If IF condition is false, MyIfCommand jumps PC to the index
+of this ELSE, so the first line inside the else block executes.</li>
+<li>If IF condition is true, execution reaches this ELSE naturally
+after finishing the if-block; in that case we must skip the else
+block by jumping to EndIndex (the matching END).
+EndIndex is set in MyParser.ResolveNesting.</li>
+</ul>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BOOSEapp.Commands.Append.html">Append</a></dt>
+      <dd><p>Represents the generic END command used to close while/for loops, if/else blocks, and methods.
+Its behaviour depends on flags set by the parser during nesting resolution.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BOOSEapp.Commands.Appfor.html">Appfor</a></dt>
+      <dd><p>Implements the BOOSE FOR loop command, supporting ranges and optional step values.
+Example: for count = 1 to 10 step 2.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BOOSEapp.Commands.Appif.html">Appif</a></dt>
+      <dd></dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BOOSEapp.Commands.Apppeek.html">Apppeek</a></dt>
+      <dd><p>Copies an element from an array into a scalar variable.
+Syntax:
+peek x = nums 5
+peek y = prices 5,2</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BOOSEapp.Commands.Apppoke.html">Apppoke</a></dt>
+      <dd><p>Stores a value into an array element.
+Syntax:
+poke nums 5 = 99
+poke prices 5,2 = 99.99</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BOOSEapp.Commands.Appwhile.html">Appwhile</a></dt>
+      <dd><p>While command: if condition is false, skip to EndIndex (after matching end while).
+If condition is true, fall through and execute loop body.
+EndIndex is set by the parser when it matches while/endwhile pairs.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BOOSEapp.Commands.MyFillCommand.html">MyFillCommand</a></dt>
+      <dd><p>Toggles the fill mode used when drawing shapes by selecting the appropriate drawing strategy.
+Accepts modes such as &quot;on&quot;, &quot;off&quot;, &quot;true&quot;, &quot;false&quot;, &quot;1&quot;, and &quot;0&quot;.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BOOSEapp.Commands.MyIntAssignCommand.html">MyIntAssignCommand</a></dt>
+      <dd><p>Handles integer assignments like: width = 2 * radius
+(used by MyParser for non-declaration lines)</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BOOSEapp.Commands.MyRealAssignCommand.html">MyRealAssignCommand</a></dt>
+      <dd><p>Handles real assignments like: length = length * width
+(used by MyParser for non-declaration lines)</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="BOOSEapp.Commands.MyTriangleCommand.html">MyTriangleCommand</a></dt>
+      <dd><p>Custom TRI command that draws a triangle defined by three coordinate points.
+Accepts six numeric values or expressions: x1 y1 x2 y2 x3 y3.</p>
+</dd>
+    </dl>
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
