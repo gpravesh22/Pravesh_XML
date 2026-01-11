@@ -1,0 +1,508 @@
+{
+  "source_base_path": "C:/Users/Pravesh/Downloads/XML",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.AppBooleanTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.AppBooleanTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.AppBooleanTests",
+      "Summary": "<p sourcefile=\"api/BOOSEappTests.AppBooleanTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the AppBoolean command.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.AppCallTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.AppCallTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.AppCallTests",
+      "Summary": "<p sourcefile=\"api/BOOSEappTests.AppCallTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the AppCall command.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.AppCanvasTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.AppCanvasTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.AppCanvasTests",
+      "Summary": "<p sourcefile=\"api/BOOSEappTests.AppCanvasTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the AppCanvas class.\nTests cover bitmap initialization, drawing operations,\ncolour handling, clearing behaviour, and canvas resizing.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.AppCircleTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.AppCircleTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.AppCircleTests",
+      "Summary": "<p sourcefile=\"api/BOOSEappTests.AppCircleTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the AppCircle command.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.AppCommandFactoryTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.AppCommandFactoryTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.AppCommandFactoryTests",
+      "Summary": "<p sourcefile=\"api/BOOSEappTests.AppCommandFactoryTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the AppCommandFactory class.\nThese tests verify that correct command types are created\nand that unknown commands produce an UnknownCommand.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.AppDrawToTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.AppDrawToTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.AppDrawToTests",
+      "Summary": "<p sourcefile=\"api/BOOSEappTests.AppDrawToTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the AppDrawTo command.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.AppForTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.AppForTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.AppForTests",
+      "Summary": "<p sourcefile=\"api/BOOSEappTests.AppForTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the Appfor command.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.AppIfTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.AppIfTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.AppIfTests",
+      "Summary": "<p sourcefile=\"api/BOOSEappTests.AppIfTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the Appif command.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.AppIntTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.AppIntTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.AppIntTests",
+      "Summary": "<p sourcefile=\"api/BOOSEappTests.AppIntTests.yml\" sourcestartlinenumber=\"1\">Unit tests for AppInt and MyIntAssignCommand.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.AppLoggerTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.AppLoggerTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.AppLoggerTests",
+      "Summary": "<p sourcefile=\"api/BOOSEappTests.AppLoggerTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the AppLogger singleton.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.AppMethodTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.AppMethodTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.AppMethodTests",
+      "Summary": "<p sourcefile=\"api/BOOSEappTests.AppMethodTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the AppMethod command.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.AppMoveToTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.AppMoveToTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.AppMoveToTests",
+      "Summary": "<p sourcefile=\"api/BOOSEappTests.AppMoveToTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the AppMoveTo command.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.AppPenColourTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.AppPenColourTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.AppPenColourTests",
+      "Summary": "<p sourcefile=\"api/BOOSEappTests.AppPenColourTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the AppPenColour command.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.AppRectTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.AppRectTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.AppRectTests",
+      "Summary": "<p sourcefile=\"api/BOOSEappTests.AppRectTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the AppRect command.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.AppWhileTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.AppWhileTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.AppWhileTests",
+      "Summary": "<p sourcefile=\"api/BOOSEappTests.AppWhileTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the Appwhile command.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.AppWriteTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.AppWriteTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.AppWriteTests",
+      "Summary": "<p sourcefile=\"api/BOOSEappTests.AppWriteTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the AppWrite command.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.ApparrayTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.ApparrayTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.ApparrayTests",
+      "Summary": "<p sourcefile=\"api/BOOSEappTests.ApparrayTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the Apparray command.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.AppendTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.AppendTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.AppendTests",
+      "Summary": "<p sourcefile=\"api/BOOSEappTests.AppendTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the Append (end) command.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.ApppeekTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.ApppeekTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.ApppeekTests",
+      "Summary": "<p sourcefile=\"api/BOOSEappTests.ApppeekTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the Apppeek command.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.ApppokeTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.ApppokeTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.ApppokeTests",
+      "Summary": "<p sourcefile=\"api/BOOSEappTests.ApppokeTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the Apppoke command.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.AsciiCanvasViewTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.AsciiCanvasViewTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.AsciiCanvasViewTests",
+      "Summary": "<p sourcefile=\"api/BOOSEappTests.AsciiCanvasViewTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the AsciiCanvasView class.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.ExecutionContextTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.ExecutionContextTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.ExecutionContextTests",
+      "Summary": "<p sourcefile=\"api/BOOSEappTests.ExecutionContextTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the <xref href=\"BOOSEapp.Interpreter.ExecutionContext\" data-throw-if-not-resolved=\"false\"></xref> class.\nThese tests verify that Run and Step execute commands\nand update the program counter correctly.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.ExpressionEvaluatorTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.ExpressionEvaluatorTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.ExpressionEvaluatorTests",
+      "Summary": "<p sourcefile=\"api/BOOSEappTests.ExpressionEvaluatorTests.yml\" sourcestartlinenumber=\"1\">Unit tests for ExpressionEvaluator.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.FilledDrawStrategyTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.FilledDrawStrategyTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.FilledDrawStrategyTests",
+      "Summary": "<p sourcefile=\"api/BOOSEappTests.FilledDrawStrategyTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the FilledDrawStrategy class.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.MultilineProgramTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.MultilineProgramTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.MultilineProgramTests",
+      "Summary": "<p sourcefile=\"api/BOOSEappTests.MultilineProgramTests.yml\" sourcestartlinenumber=\"1\">Unit tests for multiline BOOSE program execution using the new ExecutionContext.\nThese tests verify that sequences of commands execute correctly\nand produce the expected canvas state.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.MyFillCommandTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.MyFillCommandTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.MyFillCommandTests",
+      "Summary": "<p sourcefile=\"api/BOOSEappTests.MyFillCommandTests.yml\" sourcestartlinenumber=\"1\">Unit tests for MyFillCommand.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.MyTriangleCommandTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.MyTriangleCommandTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.MyTriangleCommandTests",
+      "Summary": "<p sourcefile=\"api/BOOSEappTests.MyTriangleCommandTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the MyTriangleCommand class.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.OutlineDrawStrategyTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.OutlineDrawStrategyTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.OutlineDrawStrategyTests",
+      "Summary": "<p sourcefile=\"api/BOOSEappTests.OutlineDrawStrategyTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the OutlineDrawStrategy class.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.VariableStoreTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.VariableStoreTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests.VariableStoreTests",
+      "Summary": "<p sourcefile=\"api/BOOSEappTests.VariableStoreTests.yml\" sourcestartlinenumber=\"1\">Unit tests for the VariableStore class.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEappTests.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEappTests.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEappTests",
+      "Summary": null
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/getting-started.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/getting-started.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/introduction.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/introduction.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "docs/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "docs/toc.html"
+        },
+        ".json": {
+          "relative_path": "docs/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}
